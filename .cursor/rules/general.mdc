@@ -1,5 +1,5 @@
 ---
-description: Core coding principles and universal standards for XM Cloud starter applications
+description: Core coding principles for your Sitecore project
 alwaysApply: true
 globs: []
 ---
@@ -9,18 +9,20 @@ globs: []
 ## Universal Standards
 
 DRY Principle:
-- Don't Repeat Yourself - extract common functionality within a starter
+
+- Don't Repeat Yourself - extract common functionality
 - Create reusable utilities and helper functions
 - Use composition over inheritance
-- Share types and interfaces across components within the same starter
-- Apply DRY within each starter only; do not share code or packages across starters (each starter is self-contained; copy utilities as needed)
+- Share types and interfaces across modules
 
 SOLID Principles:
-- Single Responsibility: each function/component has one purpose
+
+- Single Responsibility: each function/class has one purpose
 - Open/Closed: extend functionality through composition
 - Dependency Inversion: depend on abstractions, not implementations
 
 Code Clarity:
+
 - Write self-documenting code with clear intent
 - Use meaningful names that express business concepts
 - Prefer explicit over implicit behavior
@@ -28,68 +30,51 @@ Code Clarity:
 
 ## Architecture Patterns
 
-Starter Independence:
-- Each starter under `examples/` is a standalone, self-contained application
-- Copy shared utilities and components into the starter when needed; do not create shared packages or symlinks across starters
-- This keeps each starter independently runnable and maintainable
-
 Modular Design:
-- Organize code into focused, cohesive components
+
+- Organize code into focused, cohesive modules
 - Minimize coupling between modules
 - Use clear interfaces between layers
-- Follow established Next.js and XM Cloud patterns consistently
+- Follow established patterns consistently
 
 Data Flow:
+
 - Prefer unidirectional data flow
-- Validate inputs at component boundaries
+- Validate inputs at system boundaries
 - Transform data at appropriate layers
 - Handle errors close to their source
 
 Testing:
+
 - Write testable code with minimal dependencies
 - Use dependency injection for better testability
-- Mock external services and XM Cloud APIs
+- Mock external services and side effects
 - Test behavior, not implementation details
 
 ## Development Standards
 
-Pull request scope (upstream vs fork):
-- If work may become a **PR** to the **official upstream** repository, read **Upstream repository, forks, and pull request scope** in `project-context` rules. Upstream welcomes **improvements, bug fixes, and broadly useful features** in **existing** starters; it does **not** accept **new example sites**, **additional** starters, or **bespoke extensions** meant for a single org—those belong in the user’s **own fork** or **template** copy. Always confirm which repository the user is targeting before planning those kinds of changes.
-
 Version Control:
+
 - Write descriptive commit messages
 - Keep commits focused and atomic
 - Use branching strategies appropriate to team size
-- Review code before merging to dev branch
+- Review code before merging
 
 Documentation:
-- Document public APIs and component interfaces
+
+- Document public APIs and interfaces
 - Include usage examples for complex functionality
 - Keep documentation close to code
 - Update documentation with code changes
 
 Performance:
+
 - Optimize for readability first, performance second
 - Profile before optimizing
 - Cache expensive operations appropriately
-- Consider memory usage and cleanup in React components
-
-## Quality Assurance
-
-Code Review:
-- Review for logic, readability, and maintainability
-- Check error handling and edge cases
-- Verify tests cover new functionality
-- Ensure documentation is updated
-
-Continuous Integration:
-- All tests must pass before merging
-- Linting and formatting checks must pass
-- Build process must complete successfully
-- No breaking changes without proper migration
+- Consider memory usage and cleanup
 
 Referenced:
-@examples/kit-nextjs-article-starter/src/components/
-@examples/kit-nextjs-location-finder/src/components/
-@examples/kit-nextjs-product-listing/src/components/
-@examples/basic-nextjs/src/components/
+@src/app/
+@src/components/
+@src/lib/
