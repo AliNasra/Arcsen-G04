@@ -1,0 +1,23 @@
+{
+  "$schema": "../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Arcsen-G04",
+  "items": {
+    "includes": [
+      {
+        "name": "templates",
+        "path": "/sitecore/templates/Project/CHU",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "workflow",
+        "path": "/sitecore/system/Workflows/G04 Approval Workflow",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "content",
+        "path": "/sitecore/content/CHU/chu",
+        "scope": "ItemAndDescendants"
+      }
+    ]
+  }
+}
