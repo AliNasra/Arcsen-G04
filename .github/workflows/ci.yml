@@ -1,0 +1,34 @@
+name: Sitecore CI
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: ${{ matrix.check }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    strategy:
+      fail-fast: false
+      matrix:
+        check: [lint, type-check, build]
+
+    steps:
+      - name: Download our project code
+        uses: actions/checkout@v6
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Installing Dependencies
+        run: npm ci
+
+      - name: Run ${{ matrix.check }}
+        run: npm run ${{ matrix.check }}
