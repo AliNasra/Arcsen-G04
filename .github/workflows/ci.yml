@@ -1,0 +1,56 @@
+name: Sitecore CI
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: ${{ matrix.check }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    strategy:
+      fail-fast: false
+      matrix:
+        check: [lint, type-check, build]
+
+    steps:
+      - name: Download our project code
+        uses: actions/checkout@v6
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Installing Dependencies
+        run: npm ci
+
+      - name: Generate Sitecore files
+        if: matrix.check == 'type-check'
+        env:
+          NODE_ENV: production
+          SITECORE_EDGE_CONTEXT_ID: ${{ secrets.SITECORE_EDGE_CONTEXT_ID }}
+          NEXT_PUBLIC_DEFAULT_SITE_NAME: ${{ vars.NEXT_PUBLIC_DEFAULT_SITE_NAME }}
+        run: |
+          npm run sitecore-tools:generate-map
+          npm run sitecore-tools:build
+
+      - name: Run lint
+        if: matrix.check == 'lint'
+        run: npm run lint
+
+      - name: Run type check
+        if: matrix.check == 'type-check'
+        run: npm run type-check
+
+      - name: Run build
+        if: matrix.check == 'build'
+        env:
+          SITECORE_EDGE_CONTEXT_ID: ${{ secrets.SITECORE_EDGE_CONTEXT_ID }}
+          NEXT_PUBLIC_DEFAULT_SITE_NAME: ${{ vars.NEXT_PUBLIC_DEFAULT_SITE_NAME }}
+        run: npm run build
