@@ -1,6 +1,6 @@
 'use client';
 import React, { useState, JSX } from 'react';
-import { LinkField, Text, TextField, useSitecore, FieldMetadata } from '@sitecore-content-sdk/nextjs';
+import { LinkField, Text, useSitecore, FieldMetadata } from '@sitecore-content-sdk/nextjs';
 import { CompatibleLink } from 'components/content-sdk/CompatibleLink';
 import { getFieldValue } from 'lib/component-props';
 import { NavigationFields as Fields, NavigationListItemProps, NavigationProps } from './navigation.props';
@@ -37,12 +37,12 @@ const NavigationListItem: React.FC<NavigationListItemProps> = ({
   handleClick,
   relativeLevel,
 }) => {
+  const [isActive, setIsActive] = useState(false);
+  const { page } = useSitecore();
+
   if (!fields) {
     return null;
   }
-
-  const [isActive, setIsActive] = useState(false);
-  const { page } = useSitecore();
 
   const classNames = [...fields.Styles, `rel-level${relativeLevel}`, isActive ? 'active' : ''].join(
     ' '
@@ -50,10 +50,10 @@ const NavigationListItem: React.FC<NavigationListItemProps> = ({
 
   const hasChildren = fields.Children?.length > 0;
   const children = hasChildren
-    ? fields.Children.map((fields, index) => (
+    ? fields.Children.map((childFields, index) => (
         <NavigationListItem
-          key={`${index}-${fields.Id}`}
-          fields={fields}
+          key={`${index}-${childFields.Id}`}
+          fields={childFields}
           handleClick={handleClick}
           relativeLevel={relativeLevel + 1}
         />
