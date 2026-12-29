@@ -1,6 +1,6 @@
 'use client';
 
-import React, { JSX, useState } from 'react';
+import React, { JSX, useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import {
@@ -13,8 +13,8 @@ import {
   HeroFields,
   HeroProps,
   RouteAncestor,
+  DroplinkField
 } from './Hero.props';
-
 
 /**
  * Resolves fields from an assigned datasource (HeroBanner / EntityPage)
@@ -26,6 +26,7 @@ function useResolvedFields(datasourceFields?: HeroFields): HeroFields {
   const routeFields = (route?.fields || {}) as HeroFields;
 
   return {
+    DataSource: datasourceFields?.DataSource ?? routeFields.DataSource,
     Eyebrow: datasourceFields?.Eyebrow ?? routeFields.Eyebrow,
     Title:
       datasourceFields?.Title ??
@@ -39,16 +40,26 @@ function useResolvedFields(datasourceFields?: HeroFields): HeroFields {
     FilterChips: datasourceFields?.FilterChips ?? routeFields.FilterChips,
     SearchPlaceholder:
       datasourceFields?.SearchPlaceholder ?? routeFields.SearchPlaceholder,
+
+    // Faculty
+    Tag: datasourceFields?.Tag ?? routeFields.Tag,
     StudentNumber: datasourceFields?.StudentNumber ?? routeFields.StudentNumber,
+    TeachingStaff: datasourceFields?.TeachingStaff ?? routeFields.TeachingStaff,
     IndustryPartners:
       datasourceFields?.IndustryPartners ?? routeFields.IndustryPartners,
-    TeachingStaff: datasourceFields?.TeachingStaff ?? routeFields.TeachingStaff,
+
+    // Program
+    Faculty: datasourceFields?.Faculty ?? routeFields.Faculty,
+    DegreeLevel: datasourceFields?.DegreeLevel ?? routeFields.DegreeLevel,
+    DurationYears: datasourceFields?.DurationYears ?? routeFields.DurationYears,
+    StudyMode: datasourceFields?.StudyMode ?? routeFields.StudyMode,
+    InstructionLanguage:
+      datasourceFields?.InstructionLanguage ?? routeFields.InstructionLanguage,
+    Intake: datasourceFields?.Intake ?? routeFields.Intake,
+    TuitionFees: datasourceFields?.TuitionFees ?? routeFields.TuitionFees,
   };
 }
 
-/**
- * Derives breadcrumb trail from route ancestry.
- */
 function useRouteBreadcrumbs(): BreadcrumbItem[] {
   const { page } = useSitecore();
   const route = page?.layout?.sitecore?.route as
@@ -100,10 +111,7 @@ const Breadcrumbs = ({ show }: { show: boolean }) => {
   );
 };
 
-/**
- * Default Variant — HomePage HeroBanner with optional background image
- * and white labeled 3-dropdown Program Finder bar.
- */
+
 export const PageHeaderWithFilter = (props: HeroProps): JSX.Element => {
   const router = useRouter();
   const { page } = useSitecore();
@@ -259,9 +267,7 @@ export const PageHeaderWithFilter = (props: HeroProps): JSX.Element => {
   );
 };
 
-/**
- * Interior Variant — PageHeader
- */
+
 export const PageHeader = (props: HeroProps): JSX.Element => {
   const fields = useResolvedFields(props.fields);
   const showBreadcrumbs = props.params?.ShowBreadcrumbs !== '0';
@@ -290,10 +296,7 @@ export const PageHeader = (props: HeroProps): JSX.Element => {
   );
 };
 
-/**
- * Interior Variant — PageHeaderWithSearch
- * Eyebrow, H1, subtitle, flush search bar + accent button, and filter chips.
- */
+
 export const PageHeaderWithSearch = (props: HeroProps): JSX.Element => {
   const router = useRouter();
   const fields = useResolvedFields(props.fields);
@@ -394,10 +397,7 @@ export const PageHeaderWithSearch = (props: HeroProps): JSX.Element => {
   );
 };
 
-/**
- * Interior Variant — SplitDetail
- * 2-column layout: media on start side, eyebrow + title + lead + 2x2 hairline metadata grid on end side.
- */
+
 export const SplitDetail = (props: HeroProps): JSX.Element => {
   const fields = useResolvedFields(props.fields);
   const showBreadcrumbs = props.params?.ShowBreadcrumbs !== '0';
@@ -477,25 +477,156 @@ export const SplitDetail = (props: HeroProps): JSX.Element => {
   );
 };
 
-/**
- * Interior Variant — AdmissionHero
- * 2-column layout: copy on start side, media on end side, 4-column hairline-topped stat strip below.
- */
+
+function getDroplinkLabel(item?: DroplinkField): string {
+  if (!item) return '';
+  return (
+    item.fields?.Title?.value ||
+    item.fields?.Label?.value ||
+    item.fields?.Name?.value ||
+    item.displayName ||
+    item.name ||
+    ''
+  );
+}
+
+function hasFieldValue(field?: { value?: string | number }): boolean {
+  return (
+    field?.value !== undefined && field?.value !== null && field?.value !== ''
+  );
+}
+
+function formatDuration(value?: string | number): string {
+  if (value === undefined || value === null || value === '') return '';
+  const num = Number(value);
+  if (!Number.isNaN(num)) {
+    return num === 1 ? '1 year' : `${num} years`;
+  }
+  return String(value);
+}
+
 export const Default = (props: HeroProps): JSX.Element => {
+  const { page } = useSitecore();
   const fields = useResolvedFields(props.fields);
+  const [programsCount, setProgramsCount] = useState<number | null>(null);
+  const [creditHours, setCreditHours] = useState<number | null>(null);
 
-  const fallbackStats = [
+  const routeFields = (page?.layout?.sitecore?.route?.fields || {}) as HeroFields;
+
+const extractIntake = (field: unknown): string | undefined => {
+  if (typeof field === 'string') return field.trim() || undefined;
+  const label = getDroplinkLabel(field as DroplinkField | undefined);
+  if (label) return label;
+  return hasFieldValue(field as { value?: string | number })
+    ? String((field as { value?: unknown }).value).trim() || undefined
+    : undefined;
+};
+
+  const intakeLabel =
+    extractIntake(fields.Intake) ??
+    extractIntake(routeFields.Intake) ??
+    extractIntake(props.fields?.Intake);
+
+  const isProgram =
+    hasFieldValue(fields.DurationYears) ||
+    Boolean(getDroplinkLabel(fields.InstructionLanguage)) ||
+    Boolean(intakeLabel);
+
+  // Resolve the Program or Faculty item ID from the assigned Hero datasource,
+  // or from the page's DataSource Droplink, before falling back to route.itemId
+  const entityId =
+    props.rendering?.dataSource ||
+    fields.DataSource?.id ||
+    routeFields.DataSource?.id ||
+    page?.layout?.sitecore?.route?.itemId ||
+    '';
+
+  const language = page?.locale || 'en';
+
+  useEffect(() => {
+    if (!entityId) {
+      setProgramsCount(null);
+      setCreditHours(null);
+      return;
+    }
+
+    let cancelled = false;
+    const type = isProgram ? 'credits' : 'programs';
+
+    fetch(
+      `/api/related-stats?type=${type}&targetId=${encodeURIComponent(entityId)}&language=${encodeURIComponent(language)}`
+    )
+      .then((res) => (res.ok ? res.json() : { total: null, sum: null }))
+      .then((data) => {
+        if (cancelled) return;
+        if (isProgram) {
+          setCreditHours(typeof data.sum === 'number' ? data.sum : null);
+          setProgramsCount(null);
+        } else {
+          setProgramsCount(typeof data.total === 'number' ? data.total : null);
+          setCreditHours(null);
+        }
+      })
+      .catch(() => {
+        if (!cancelled) {
+          setProgramsCount(null);
+          setCreditHours(null);
+        }
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [isProgram, entityId, language]);
+
+  const programStats = [
+    {
+      label: 'Duration',
+      value: hasFieldValue(fields.DurationYears)
+        ? { value: formatDuration(fields.DurationYears?.value) }
+        : undefined,
+    },
+    {
+      label: 'Language',
+      value: getDroplinkLabel(fields.InstructionLanguage)
+        ? { value: getDroplinkLabel(fields.InstructionLanguage) }
+        : undefined,
+    },
+    {
+      label: 'Intake',
+      value: intakeLabel ? { value: intakeLabel } : undefined,
+    },
+    {
+      label: 'Credit hours',
+      value: creditHours !== null ? { value: creditHours } : undefined,
+    },
+  ].filter((stat) => hasFieldValue(stat.value));
+
+  const facultyStats = [
+    {
+      label: 'Programs',
+      value: programsCount !== null ? { value: programsCount } : undefined,
+    },
     { label: 'Students', value: fields.StudentNumber },
-    { label: 'Industry Partners', value: fields.IndustryPartners },
-    { label: 'Teaching Staff', value: fields.TeachingStaff },
-  ].filter((stat) => stat.value?.value !== undefined && stat.value?.value !== '');
+    { label: 'Teaching staff', value: fields.TeachingStaff },
+    { label: 'Industry partners', value: fields.IndustryPartners },
+  ].filter((stat) => hasFieldValue(stat.value));
 
-  const stats = fields.Stats?.length
-    ? fields.Stats
-    : fallbackStats.map((stat) => ({
-        label: { value: stat.label },
-        value: stat.value,
-      }));
+  const dynamicStats = (isProgram ? programStats : facultyStats).map(
+    (stat) => ({
+      label: { value: stat.label },
+      value: stat.value,
+    })
+  );
+
+  const hasValidStats =
+    Array.isArray(fields.Stats) &&
+    fields.Stats.length > 0 &&
+    fields.Stats.every(
+      (stat) => hasFieldValue(stat.label) && hasFieldValue(stat.value)
+    );
+
+  const stats = hasValidStats ? fields.Stats! : dynamicStats;
 
   return (
     <section
@@ -532,12 +663,19 @@ export const Default = (props: HeroProps): JSX.Element => {
             {stats.length > 0 && (
               <div className="mt-8 grid grid-cols-2 gap-6">
                 {stats.map((stat, idx) => (
-                  <div key={idx} className="border-t border-border pt-4">
+                  <div
+                    key={`${String(stat.label?.value ?? idx)}-${idx}`}
+                    className="border-t border-border pt-4"
+                  >
                     <div className="text-xs leading-[1.4] text-ink-muted">
-                      {stat.label?.value && <ContentSdkText field={stat.label} />}
+                      {hasFieldValue(stat.label) && (
+                        <ContentSdkText field={stat.label} />
+                      )}
                     </div>
                     <div className="mt-1 text-base font-bold leading-[1.3] text-ink">
-                      {stat.value?.value && <ContentSdkText field={stat.value} />}
+                      {hasFieldValue(stat.value) && (
+                        <ContentSdkText field={stat.value} />
+                      )}
                     </div>
                   </div>
                 ))}
