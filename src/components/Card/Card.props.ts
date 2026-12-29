@@ -57,6 +57,12 @@ export interface CardProps {
   templateName?: string;
 }
 
+/** Translator helpers resolved from the dictionary in Card.tsx */
+export interface CardLabels {
+  years: (count: number | string) => string;
+  creditHours: string;
+}
+
 /** Normalized data consumed by every variant */
 export interface NormalizedCardData {
   title?: Field<string>;
@@ -103,67 +109,73 @@ function formatEventDate(raw?: string, locale = 'en'): string {
  */
 export function mapItemToCard(
   fields: CardableEntityFields,
-  templateName?: string,
-  locale = 'en'
+  templateName: string | undefined,
+  locale: string,
+  labels: CardLabels
 ): NormalizedCardData {
   const key = (templateName || '').toLowerCase();
 
   let tag = '';
   let meta = '';
   let date = '';
-  let ctaKey = 'card.cta.default';
+  let ctaKey = 'Common.ReadArticle';
 
   switch (key) {
     case 'program': {
       const faculty = getLabel(fields.Faculty);
       const duration = fields.DurationYears?.value
-        ? `${fields.DurationYears.value} ${locale === 'ar' ? 'سنوات' : 'years'}`
+        ? labels.years(fields.DurationYears.value)
         : '';
       tag = [faculty, duration].filter(Boolean).join(' · ');
       meta = tag;
-      ctaKey = 'card.cta.viewProgram';
+      ctaKey = 'Common.ViewProgram';
       break;
     }
 
     case 'faculty':
       tag = getLabel(fields.Tag);
-      ctaKey = 'card.cta.viewFaculty';
+      ctaKey = 'Common.Explore';
       break;
 
     case 'course': {
       tag = fields.CourseCode?.value || '';
-      meta = fields.CreditHours?.value ? `${fields.CreditHours.value} credits` : '';
-      ctaKey = 'card.cta.viewCourse';
+      meta = fields.CreditHours?.value
+        ? `${fields.CreditHours.value} ${labels.creditHours}`
+        : '';
+      ctaKey = 'Common.Explore';
       break;
     }
 
     case 'event':
       tag = getLabel(fields.Classification);
       date = formatEventDate(fields.EventDate?.value, locale);
-      ctaKey = 'card.cta.readArticle';
+      ctaKey = 'Common.ReadArticle';
       break;
 
     case 'office':
       meta = fields.WorkingSystem?.value || '';
-      ctaKey = 'card.cta.viewOffice';
+      ctaKey = 'Common.ContactAdmissions';
       break;
 
     case 'site':
       tag = getLabel(fields.Tag);
       meta = fields.AddressText?.value || fields.WorkingSystem?.value || '';
-      ctaKey = 'card.cta.viewSite';
+      ctaKey = 'Common.Directions';
       break;
 
     case 'club':
       meta = fields.ContactEmail?.value || '';
-      ctaKey = 'card.cta.viewClub';
+      ctaKey = 'Common.Explore';
       break;
 
     default:
-      // Fallback for standalone Card or when templateName isn't passed
-      tag = getLabel(fields.Tag) || getLabel(fields.Classification) || fields.CourseCode?.value || '';
+      tag =
+        getLabel(fields.Tag) ||
+        getLabel(fields.Classification) ||
+        fields.CourseCode?.value ||
+        '';
       date = formatEventDate(fields.EventDate?.value, locale);
-      ctaKey = 'card.cta.readArticle';
+      ctaKey = 'Common.ReadArticle';
       break;
   }
 

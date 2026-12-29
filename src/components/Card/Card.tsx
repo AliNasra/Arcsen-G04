@@ -6,31 +6,61 @@ import {
   Image as SitecoreImage,
   Link as SitecoreLink,
 } from '@sitecore-content-sdk/nextjs'; // Use '@sitecore-jss/sitecore-jss-nextjs' if your starter uses JSS
-import { useLocale, useTranslations } from 'next-intl';
+import { useLocale, useMessages } from 'next-intl';
 import { CardProps, mapItemToCard } from './Card.props';
 import styles from './Card.module.css';
 
+type MessagesMap = Record<string, unknown>;
+
+function lookupMessage(messages: MessagesMap, key: string): string {
+  if (!messages || !key) return '';
+
+  const scopes: MessagesMap[] = [messages];
+  if (messages.CHU && typeof messages.CHU === 'object') {
+    scopes.unshift(messages.CHU as MessagesMap);
+  }
+
+  for (const scope of scopes) {
+    // 1. Flat dotted key (e.g. scope["News.Badge.Featured"])
+    if (typeof scope[key] === 'string') {
+      return scope[key] as string;
+    }
+
+    // 2. Nested object path (e.g. scope.News.Badge.Featured)
+    const parts = key.split('.');
+    let current: unknown = scope;
+    for (const part of parts) {
+      if (current && typeof current === 'object' && part in (current as MessagesMap)) {
+        current = (current as MessagesMap)[part];
+      } else {
+        current = undefined;
+        break;
+      }
+    }
+    if (typeof current === 'string') {
+      return current;
+    }
+  }
+
+  return '';
+}
 
 function useCardData(props: CardProps) {
   const locale = useLocale();
-  const t = useTranslations();
-  const data = mapItemToCard(props.fields || {}, props.templateName, locale);
+  const messages = useMessages() as MessagesMap;
 
-  const ctaLabel = (() => {
-    try {
-      return t(data.ctaKey);
-    } catch {
-      return locale === 'ar' ? 'اقرأ المزيد' : 'Read more';
-    }
-  })();
+  const getDict = (key: string) => lookupMessage(messages, key);
 
-  const featuredLabel = (() => {
-    try {
-      return t('card.eyebrow.featured');
-    } catch {
-      return locale === 'ar' ? 'مميز' : 'FEATURED';
-    }
-  })();
+  const labels = {
+    years: (count: number | string) =>
+      getDict('Program.Meta.Years').replace('{0}', String(count)),
+    creditHours: getDict('Program.Meta.CreditHours'),
+  };
+
+  const data = mapItemToCard(props.fields || {}, props.templateName, locale, labels);
+
+  const ctaLabel = getDict(data.ctaKey);
+  const featuredLabel = getDict('News.Badge.Featured');
 
   return { ...data, ctaLabel, featuredLabel };
 }
@@ -124,7 +154,7 @@ export const Featured = (props: CardProps) => {
       </div>
 
       <div className={`${styles.body} ${styles.featuredBody}`}>
-        <span className="eyebrow">{featuredLabel}</span>
+        {featuredLabel && <span className="eyebrow">{featuredLabel}</span>}
         <h2 className={styles.featuredTitle}>
           <Text field={title} />
         </h2>
