@@ -571,11 +571,7 @@ export const Default = (props: HeroProps): JSX.Element => {
   const language = page?.locale || 'en';
 
   useEffect(() => {
-    if (!entityId) {
-      setProgramsCount(null);
-      setCreditHours(null);
-      return;
-    }
+    if (!entityId) return;
 
     let cancelled = false;
     const type = isProgram ? 'credits' : 'programs';
@@ -605,6 +601,9 @@ export const Default = (props: HeroProps): JSX.Element => {
       cancelled = true;
     };
   }, [isProgram, entityId, language]);
+
+  const effectiveProgramsCount = entityId ? programsCount : null;
+  const effectiveCreditHours = entityId ? creditHours : null;
 
   const programStats = [
     {
