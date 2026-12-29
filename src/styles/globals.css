@@ -1,49 +1,10 @@
 @import "tailwindcss";
 
 :root {
+  color-scheme: light;
   --font-sans-active: "Inter", sans-serif;
 }
 
-/* Switch font automatically for Arabic (RTL) */
-[dir="rtl"] {
-  --font-sans-active: "IBM Plex Sans Arabic", sans-serif;
-}
-
-@theme {
-  /* === Royal Academia colors: Light mode defaults === */
-  --color-bg: #F7F5F0;
-  --color-surface: #FFFFFF;
-  --color-surface-subtle: #EEEAE2;
-  --color-border: #E3DED4;
-  --color-ink: #142B45;
-  --color-ink-muted: #526477;
-  --color-primary: #142B45;
-  --color-primary-hover: #0D1E31;
-  --color-accent: #C5A46D;
-  --color-accent-hover: #A98750;
-
-  /* === Typography === */
-  --font-sans: var(--font-sans-active);
-
-  /* === Border Radius === */
-  --radius-none: 0px;
-  --radius-xs: 2px;
-
-  /* === Zero-Shadow Policy === */
-  --shadow-none: none;
-
-  /* === Spacing & Layout === */
-  --spacing-container: 80rem; /* 1280px */
-  --spacing-control: 2.75rem; /* 44px */
-}
-
-@import "tailwindcss";
-
-:root {
-  --font-sans-active: "Inter", sans-serif;
-}
-
-/* Switch font automatically for Arabic (RTL) */
 [dir="rtl"] {
   --font-sans-active: "IBM Plex Sans Arabic", sans-serif;
 }
@@ -79,7 +40,6 @@
 /* === Royal Academia: Dark Mode === */
 [data-theme="dark"] {
   color-scheme: dark;
-
   --color-bg: #101C2B;
   --color-surface: #1C2D42;
   --color-surface-subtle: #24384E;
@@ -92,10 +52,6 @@
   --color-accent-hover: #B9965B;
 }
 
-:root {
-  color-scheme: light;
-}
-
 @layer base {
   body {
     background-color: var(--color-bg);
@@ -104,7 +60,6 @@
     line-height: 1.55;
   }
 
-  /* Consistent accessible focus ring */
   :is(a, button, input, select, textarea):focus-visible {
     outline: 2px solid var(--color-primary);
     outline-offset: 0;
@@ -124,7 +79,6 @@
     @apply text-[12px] font-bold uppercase tracking-[0.08em] text-primary;
   }
 
-  /* Gold CTA with navy text */
   .btn-accent {
     @apply inline-flex items-center justify-center rounded-[2px] border-0 bg-accent px-5 py-3 text-sm font-semibold text-[#142B45] transition-colors hover:bg-accent-hover;
   }
