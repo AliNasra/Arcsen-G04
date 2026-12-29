@@ -457,29 +457,8 @@ export const PageHeaderWithSearch = (props: HeroProps): JSX.Element => {
 };
 
 export const SplitDetail = (props: HeroProps): JSX.Element => {
-  const t = useDictionary();
   const fields = useResolvedFields(props.fields);
   const showBreadcrumbs = props.params?.ShowBreadcrumbs !== '0';
-
-  const fallbackStats = [
-    { label: t('Faculty.Stat.Students'), value: fields.StudentNumber },
-    {
-      label: t('Faculty.Stat.IndustryPartners'),
-      value: fields.IndustryPartners,
-    },
-    { label: t('Faculty.Stat.TeachingStaff'), value: fields.TeachingStaff },
-  ].filter(
-    (stat) => stat.value?.value !== undefined && stat.value?.value !== ''
-  );
-
-  const metaItems = fields.MetaItems?.length
-    ? fields.MetaItems
-    : fields.Stats?.length
-      ? fields.Stats.map((stat) => ({
-          label: stat.label?.value ?? '',
-          value: stat.value,
-        }))
-      : fallbackStats;
 
   return (
     <section
@@ -516,24 +495,6 @@ export const SplitDetail = (props: HeroProps): JSX.Element => {
             )}
           </div>
         </div>
-
-        {metaItems.length > 0 && (
-          <dl className="mt-12 grid grid-cols-2 gap-6 md:grid-cols-4 md:gap-8">
-            {metaItems.map((item, idx) => (
-              <div
-                key={`${item.label}-${idx}`}
-                className="border-t border-border pt-4"
-              >
-                <dd className="text-[clamp(1.75rem,3vw,2.5rem)] font-bold leading-none text-primary">
-                  {item.value?.value !== undefined && (
-                    <ContentSdkText field={item.value} />
-                  )}
-                </dd>
-                <dt className="mt-2 text-sm text-ink-muted">{item.label}</dt>
-              </div>
-            ))}
-          </dl>
-        )}
       </div>
     </section>
   );
