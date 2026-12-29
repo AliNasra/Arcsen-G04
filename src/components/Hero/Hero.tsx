@@ -3,6 +3,7 @@
 import React, { JSX, useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
+import { useMessages } from 'next-intl';
 import {
   NextImage as ContentSdkImage,
   Text as ContentSdkText,
@@ -13,8 +14,65 @@ import {
   HeroFields,
   HeroProps,
   RouteAncestor,
-  DroplinkField
+  DroplinkField,
 } from './Hero.props';
+
+/**
+ * Reads dictionary phrases via next-intl's useMessages(), supporting both
+ * flat dotted keys and nested objects at root or inside any top-level
+ * site namespace wrapper (e.g. CHU / chu), plus {0} placeholder replacement.
+ */
+function useDictionary() {
+  const messages = useMessages() as Record<string, unknown> | undefined;
+
+  const lookup = (obj: Record<string, unknown>, key: string): unknown => {
+    if (Object.prototype.hasOwnProperty.call(obj, key)) {
+      return obj[key];
+    }
+
+    return key.split('.').reduce<unknown>((acc, part) => {
+      if (
+        acc &&
+        typeof acc === 'object' &&
+        part in (acc as Record<string, unknown>)
+      ) {
+        return (acc as Record<string, unknown>)[part];
+      }
+      return undefined;
+    }, obj);
+  };
+
+  return (key: string, params?: Record<string, string | number>): string => {
+    let raw: unknown;
+
+    if (messages) {
+      raw = lookup(messages, key);
+
+      // Check inside any top-level namespace wrapper (e.g. messages.CHU or messages.chu)
+      if (raw === undefined) {
+        for (const value of Object.values(messages)) {
+          if (value && typeof value === 'object' && !Array.isArray(value)) {
+            const found = lookup(value as Record<string, unknown>, key);
+            if (typeof found === 'string' && found.length > 0) {
+              raw = found;
+              break;
+            }
+          }
+        }
+      }
+    }
+
+    let text = typeof raw === 'string' && raw.length > 0 ? raw : key;
+
+    if (params) {
+      Object.entries(params).forEach(([k, v]) => {
+        text = text.replace(new RegExp(`\\{${k}\\}`, 'g'), String(v));
+      });
+    }
+
+    return text;
+  };
+}
 
 /**
  * Resolves fields from an assigned datasource (HeroBanner / EntityPage)
@@ -111,9 +169,9 @@ const Breadcrumbs = ({ show }: { show: boolean }) => {
   );
 };
 
-
 export const PageHeaderWithFilter = (props: HeroProps): JSX.Element => {
   const router = useRouter();
+  const t = useDictionary();
   const { page } = useSitecore();
   const fields = useResolvedFields(props.fields);
   const [faculty, setFaculty] = useState('');
@@ -188,7 +246,7 @@ export const PageHeaderWithFilter = (props: HeroProps): JSX.Element => {
               htmlFor="hero-faculty"
               className="text-[12px] font-semibold text-ink"
             >
-              Faculty
+              {t('Finder.Label.Faculty')}
             </label>
             <select
               id="hero-faculty"
@@ -196,7 +254,7 @@ export const PageHeaderWithFilter = (props: HeroProps): JSX.Element => {
               value={faculty}
               onChange={(e) => setFaculty(e.target.value)}
             >
-              <option value="">All faculties</option>
+              <option value="">{t('Finder.Placeholder.AllFaculties')}</option>
               <option value="engineering">Engineering</option>
               <option value="business">Business</option>
               <option value="computer-science">Computer Science</option>
@@ -209,7 +267,7 @@ export const PageHeaderWithFilter = (props: HeroProps): JSX.Element => {
               htmlFor="hero-degree"
               className="text-[12px] font-semibold text-ink"
             >
-              Degree level
+              {t('Finder.Label.DegreeLevel')}
             </label>
             <select
               id="hero-degree"
@@ -217,7 +275,7 @@ export const PageHeaderWithFilter = (props: HeroProps): JSX.Element => {
               value={degree}
               onChange={(e) => setDegree(e.target.value)}
             >
-              <option value="">Any level</option>
+              <option value="">{t('Finder.Placeholder.AnyLevel')}</option>
               <option value="undergraduate">Undergraduate</option>
               <option value="postgraduate">Postgraduate</option>
             </select>
@@ -228,7 +286,7 @@ export const PageHeaderWithFilter = (props: HeroProps): JSX.Element => {
               htmlFor="hero-language"
               className="text-[12px] font-semibold text-ink"
             >
-              Language of study
+              {t('Finder.Label.LanguageOfStudy')}
             </label>
             <select
               id="hero-language"
@@ -236,9 +294,9 @@ export const PageHeaderWithFilter = (props: HeroProps): JSX.Element => {
               value={language}
               onChange={(e) => setLanguage(e.target.value)}
             >
-              <option value="">Any language</option>
-              <option value="en">English</option>
-              <option value="ar">Arabic</option>
+              <option value="">{t('Finder.Placeholder.AnyLanguage')}</option>
+              <option value="en">{t('Header.Language.English')}</option>
+              <option value="ar">{t('Header.Language.Arabic')}</option>
             </select>
           </div>
 
@@ -259,14 +317,13 @@ export const PageHeaderWithFilter = (props: HeroProps): JSX.Element => {
               <circle cx="11" cy="11" r="8" />
               <path d="m21 21-4.3-4.3" />
             </svg>
-            Find programs
+            {t('Finder.Button.FindPrograms')}
           </button>
         </form>
       </div>
     </section>
   );
 };
-
 
 export const PageHeader = (props: HeroProps): JSX.Element => {
   const fields = useResolvedFields(props.fields);
@@ -296,9 +353,9 @@ export const PageHeader = (props: HeroProps): JSX.Element => {
   );
 };
 
-
 export const PageHeaderWithSearch = (props: HeroProps): JSX.Element => {
   const router = useRouter();
+  const t = useDictionary();
   const fields = useResolvedFields(props.fields);
   const [q, setQ] = useState('');
   const [activeChip, setActiveChip] = useState('all');
@@ -307,10 +364,13 @@ export const PageHeaderWithSearch = (props: HeroProps): JSX.Element => {
   const chips = fields.FilterChips?.length
     ? fields.FilterChips
     : [
-        { label: 'All', value: 'all' },
-        { label: 'Requirements', value: 'requirements' },
-        { label: 'Fees and scholarships', value: 'fees' },
-        { label: 'International students', value: 'international' },
+        { label: t('Filter.All'), value: 'all' },
+        { label: t('Faq.Tab.Requirements'), value: 'requirements' },
+        { label: t('Faq.Tab.FeesAndScholarships'), value: 'fees' },
+        {
+          label: t('Footer.Link.InternationalStudents'),
+          value: 'international',
+        },
       ];
 
   const onSearch = (e: React.FormEvent) => {
@@ -353,17 +413,16 @@ export const PageHeaderWithSearch = (props: HeroProps): JSX.Element => {
             value={q}
             onChange={(e) => setQ(e.target.value)}
             placeholder={
-              fields.SearchPlaceholder?.value ||
-              'Search questions, for example "scholarship"'
+              fields.SearchPlaceholder?.value || t('Faq.SearchPlaceholder')
             }
-            aria-label="Search"
+            aria-label={t('Common.Search')}
             className="input-field flex-1 rounded-none bg-surface sm:border-e-0"
           />
           <button
             type="submit"
             className="btn-accent h-[44px] rounded-none whitespace-nowrap px-7"
           >
-            Search
+            {t('Common.Search')}
           </button>
         </form>
 
@@ -397,15 +456,18 @@ export const PageHeaderWithSearch = (props: HeroProps): JSX.Element => {
   );
 };
 
-
 export const SplitDetail = (props: HeroProps): JSX.Element => {
+  const t = useDictionary();
   const fields = useResolvedFields(props.fields);
   const showBreadcrumbs = props.params?.ShowBreadcrumbs !== '0';
 
   const fallbackStats = [
-    { label: 'Students', value: fields.StudentNumber },
-    { label: 'Industry Partners', value: fields.IndustryPartners },
-    { label: 'Teaching Staff', value: fields.TeachingStaff },
+    { label: t('Faculty.Stat.Students'), value: fields.StudentNumber },
+    {
+      label: t('Faculty.Stat.IndustryPartners'),
+      value: fields.IndustryPartners,
+    },
+    { label: t('Faculty.Stat.TeachingStaff'), value: fields.TeachingStaff },
   ].filter(
     (stat) => stat.value?.value !== undefined && stat.value?.value !== ''
   );
@@ -477,7 +539,6 @@ export const SplitDetail = (props: HeroProps): JSX.Element => {
   );
 };
 
-
 function getDroplinkLabel(item?: DroplinkField): string {
   if (!item) return '';
   return (
@@ -496,31 +557,36 @@ function hasFieldValue(field?: { value?: string | number }): boolean {
   );
 }
 
-function formatDuration(value?: string | number): string {
+function formatDuration(
+  value: string | number | undefined,
+  t: (key: string, params?: Record<string, string | number>) => string
+): string {
   if (value === undefined || value === null || value === '') return '';
   const num = Number(value);
   if (!Number.isNaN(num)) {
-    return num === 1 ? '1 year' : `${num} years`;
+    return t('Program.Meta.Years', { 0: num });
   }
   return String(value);
 }
 
 export const Default = (props: HeroProps): JSX.Element => {
+  const t = useDictionary();
   const { page } = useSitecore();
   const fields = useResolvedFields(props.fields);
   const [programsCount, setProgramsCount] = useState<number | null>(null);
   const [creditHours, setCreditHours] = useState<number | null>(null);
 
-  const routeFields = (page?.layout?.sitecore?.route?.fields || {}) as HeroFields;
+  const routeFields = (page?.layout?.sitecore?.route?.fields ||
+    {}) as HeroFields;
 
-const extractIntake = (field: unknown): string | undefined => {
-  if (typeof field === 'string') return field.trim() || undefined;
-  const label = getDroplinkLabel(field as DroplinkField | undefined);
-  if (label) return label;
-  return hasFieldValue(field as { value?: string | number })
-    ? String((field as { value?: unknown }).value).trim() || undefined
-    : undefined;
-};
+  const extractIntake = (field: unknown): string | undefined => {
+    if (typeof field === 'string') return field.trim() || undefined;
+    const label = getDroplinkLabel(field as DroplinkField | undefined);
+    if (label) return label;
+    return hasFieldValue(field as { value?: string | number })
+      ? String((field as { value?: unknown }).value).trim() || undefined
+      : undefined;
+  };
 
   const intakeLabel =
     extractIntake(fields.Intake) ??
@@ -581,35 +647,38 @@ const extractIntake = (field: unknown): string | undefined => {
 
   const programStats = [
     {
-      label: 'Duration',
+      label: t('Program.Meta.Duration'),
       value: hasFieldValue(fields.DurationYears)
-        ? { value: formatDuration(fields.DurationYears?.value) }
+        ? { value: formatDuration(fields.DurationYears?.value, t) }
         : undefined,
     },
     {
-      label: 'Language',
+      label: t('Program.Meta.Language'),
       value: getDroplinkLabel(fields.InstructionLanguage)
         ? { value: getDroplinkLabel(fields.InstructionLanguage) }
         : undefined,
     },
     {
-      label: 'Intake',
+      label: t('Program.Meta.Intake'),
       value: intakeLabel ? { value: intakeLabel } : undefined,
     },
     {
-      label: 'Credit hours',
+      label: t('Program.Meta.CreditHours'),
       value: creditHours !== null ? { value: creditHours } : undefined,
     },
   ].filter((stat) => hasFieldValue(stat.value));
 
   const facultyStats = [
     {
-      label: 'Programs',
+      label: t('Nav.Programs'),
       value: programsCount !== null ? { value: programsCount } : undefined,
     },
-    { label: 'Students', value: fields.StudentNumber },
-    { label: 'Teaching staff', value: fields.TeachingStaff },
-    { label: 'Industry partners', value: fields.IndustryPartners },
+    { label: t('Faculty.Stat.Students'), value: fields.StudentNumber },
+    { label: t('Faculty.Stat.TeachingStaff'), value: fields.TeachingStaff },
+    {
+      label: t('Faculty.Stat.IndustryPartners'),
+      value: fields.IndustryPartners,
+    },
   ].filter((stat) => hasFieldValue(stat.value));
 
   const dynamicStats = (isProgram ? programStats : facultyStats).map(
