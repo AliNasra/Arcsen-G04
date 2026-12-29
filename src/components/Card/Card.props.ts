@@ -27,12 +27,23 @@ export interface CardableEntityFields {
   // Standalone Card
   Tag?: Field<string> | ReferencedItem | null;
 
+  // Faculty
+  StudentNumber?: Field<number | string>;
+  IndustryPartners?: Field<number | string>;
+  TeachingStaff?: Field<number | string>;
+  Departments?: Field<string>;
+
   // Program
   Faculty?: ReferencedItem | null;
   DegreeLevel?: ReferencedItem | null;
   DurationYears?: Field<number | string>;
+  StudyMode?: ReferencedItem | null;
+  InstructionLanguage?: ReferencedItem | null;
+  Intake?: ReferencedItem | null;
+  TuitionFees?: Field<string>;
 
   // Course
+  OfferedBy?: ReferencedItem | null;
   CourseCode?: Field<string>;
   CreditHours?: Field<number | string>;
 
@@ -40,10 +51,15 @@ export interface CardableEntityFields {
   Classification?: ReferencedItem | null;
   EventDate?: Field<string>;
   IsFeatured?: Field<boolean | number>;
+  Organizer?: ReferencedItem | null;
 
   // Office / Site
+  Email?: Field<string>;
+  Phone?: Field<string>;
   WorkingSystem?: Field<string>;
   AddressText?: Field<string>;
+  Latitude?: Field<number | string>;
+  Longitude?: Field<number | string>;
 
   // Club
   ContactEmail?: Field<string>;
@@ -88,7 +104,6 @@ function getLabel(field?: Field<string> | ReferencedItem | null): string {
 /** Formats Sitecore ISO date (e.g. 20270116T100000Z or 2027-01-16T10:00:00Z) */
 function formatEventDate(raw?: string, locale = 'en'): string {
   if (!raw) return '';
-  // Normalize Sitecore compact ISO format YYYYMMDDTHHMMSSZ -> YYYY-MM-DDTHH:MM:SSZ
   const normalized = /^\d{8}T\d{6}Z$/.test(raw)
     ? `${raw.slice(0, 4)}-${raw.slice(4, 6)}-${raw.slice(6, 8)}T${raw.slice(9, 11)}:${raw.slice(11, 13)}:${raw.slice(13, 15)}Z`
     : raw;
@@ -103,6 +118,37 @@ function formatEventDate(raw?: string, locale = 'en'): string {
   }).format(parsed);
 }
 
+/** Infers the Sitecore entity template when templateName is not passed */
+function detectTemplateName(fields: CardableEntityFields): string {
+  if ('DurationYears' in fields || 'DegreeLevel' in fields || 'StudyMode' in fields) {
+    return 'program';
+  }
+  if ('CourseCode' in fields || 'CreditHours' in fields || 'OfferedBy' in fields) {
+    return 'course';
+  }
+  if ('Classification' in fields || 'EventDate' in fields || 'IsFeatured' in fields) {
+    return 'event';
+  }
+  if ('Latitude' in fields || 'Longitude' in fields || 'AddressText' in fields) {
+    return 'site';
+  }
+  if ('ContactEmail' in fields) {
+    return 'club';
+  }
+  if ('Email' in fields || ('Phone' in fields && !('Latitude' in fields))) {
+    return 'office';
+  }
+  if (
+    'StudentNumber' in fields ||
+    'IndustryPartners' in fields ||
+    'TeachingStaff' in fields ||
+    'Departments' in fields
+  ) {
+    return 'faculty';
+  }
+  return '';
+}
+
 /**
  * Maps a standalone Card or any _CardableEntity (Faculty, Program, Course,
  * Office, Site, Event, Club) into a unified object for rendering.
@@ -113,7 +159,7 @@ export function mapItemToCard(
   locale: string,
   labels: CardLabels
 ): NormalizedCardData {
-  const key = (templateName || '').toLowerCase();
+  const key = (templateName || detectTemplateName(fields)).toLowerCase();
 
   let tag = '';
   let meta = '';

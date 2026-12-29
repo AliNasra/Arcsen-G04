@@ -16,9 +16,10 @@
   border-color: var(--color-ink);
 }
 
-/* Fixed-frame media container */
+/* Fixed 16:9 media container */
 .media {
   position: relative;
+  aspect-ratio: 16 / 9;
   background-color: var(--color-surface-subtle);
   overflow: hidden;
   flex-shrink: 0;
@@ -35,15 +36,15 @@
   display: block;
 }
 
-/* Text container — min-width: 0 forces wrapping inside flex/grid */
+/* Text container — clear padding between elements, no dead gaps */
 .body {
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
   min-width: 0;
   width: 100%;
-  gap: 0.5rem;
-  padding: 1rem 1.25rem;
+  gap: 0.75rem; /* 12px between elements */
+  padding: 1.125rem 1.25rem;
   flex: 1;
   overflow: hidden;
 }
@@ -55,16 +56,15 @@
 .meta {
   margin: 0;
   min-width: 0;
-  overflow-wrap: anywhere;
-  word-break: break-word;
+  overflow-wrap: break-word;
   text-align: start;
 }
 
-/* Title: 32px, heavy, dark ink */
+/* Title: 34px */
 .title {
-  font-size: 2rem; /* 32px */
+  font-size: 2.125rem; /* 34px */
   font-weight: 800;
-  line-height: 1.15;
+  line-height: 1.12;
   letter-spacing: -0.025em;
   color: var(--color-ink);
   display: -webkit-box;
@@ -73,23 +73,23 @@
   overflow: hidden;
 }
 
-/* Subtitle: 18px, regular, muted */
+/* Subtitle: 20px */
 .subtitle {
-  font-size: 1.125rem; /* 18px */
+  font-size: 1.25rem; /* 20px */
   font-weight: 400;
-  line-height: 1.4;
+  line-height: 1.35;
   color: var(--color-ink-muted);
   display: -webkit-box;
   -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
+  -webkit-line-clamp: 3;
   overflow: hidden;
 }
 
-/* Meta: 17px, regular, muted */
+/* Meta: 18px */
 .meta {
-  font-size: 1.0625rem; /* 17px */
+  font-size: 1.125rem; /* 18px */
   font-weight: 400;
-  line-height: 1.35;
+  line-height: 1.3;
   color: var(--color-ink-muted);
   display: -webkit-box;
   -webkit-box-orient: vertical;
@@ -105,17 +105,18 @@
   flex-shrink: 0;
 }
 
-/* Button / CTA: 20px, bold, primary */
+/* CTA: 22px — sits right under the text with breathing room */
 .ctaLink {
-  margin-block-start: auto;
-  padding-block-start: 0.375rem;
+  margin-block-start: 0.5rem;
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
-  font-size: 1.25rem; /* 20px */
+  gap: 0.4rem;
+  font-size: 1.375rem; /* 22px */
   font-weight: 700;
+  line-height: 1.2;
   color: var(--color-primary);
   text-decoration: none;
+  white-space: nowrap;
   width: fit-content;
 }
 
@@ -127,7 +128,7 @@
 
 .arrow {
   display: inline-block;
-  font-size: 1.25rem;
+  font-size: 1.375rem;
   transition: transform 0.15s ease;
 }
 
@@ -144,30 +145,29 @@
 }
 
 /* =========================================================
-   1. Default (Vertical) — compact card + fixed image
+   1. Default (Vertical) — tight height, 16:9 image
    ========================================================= */
 .default {
-  width: 300px;
-  height: 410px;
+  width: 340px;
+  height: auto;
 }
 
 .defaultMedia {
   width: 100%;
-  height: 156px;
   border-block-end: 1px solid var(--color-border);
 }
 
 /* =========================================================
-   2. Compact — Home page strip proportions
+   2. Compact — tight strip, 16:9 image
    ========================================================= */
 .compact {
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  width: 210px;
+  width: 240px;
   max-width: 100%;
   min-width: 0;
-  gap: 0.5rem;
+  gap: 0.75rem;
   background-color: transparent;
   border: 0;
   text-decoration: none;
@@ -176,13 +176,12 @@
 
 .compactMedia {
   width: 100%;
-  height: 136px;
 }
 
 .compactTitle {
   font-size: 1.625rem; /* 26px */
   font-weight: 800;
-  line-height: 1.2;
+  line-height: 1.18;
   letter-spacing: -0.02em;
   color: var(--color-ink);
   display: -webkit-box;
@@ -196,30 +195,30 @@
 }
 
 /* =========================================================
-   3. Featured — 50/50 split banner
+   3. Featured — 50/50 split, zero dead space between text & CTA
    ========================================================= */
 .featured {
   display: grid;
   grid-template-columns: 1fr;
   width: 100%;
-  max-width: 980px;
+  max-width: 960px;
 }
 
 @media (min-width: 768px) {
   .featured {
     grid-template-columns: 1fr 1fr;
-    height: 320px;
+    height: 270px;
   }
 }
 
 .featuredMedia {
   width: 100%;
-  height: 200px;
 }
 
 @media (min-width: 768px) {
   .featuredMedia {
-    height: 320px;
+    height: 100%;
+    aspect-ratio: 16 / 9;
     border-inline-end: 1px solid var(--color-border);
   }
 }
@@ -227,13 +226,13 @@
 .featuredBody {
   justify-content: center;
   padding: 1.5rem 2rem;
-  gap: 0.625rem;
+  gap: 0.75rem;
 }
 
 .featuredTitle {
   font-size: clamp(2.5rem, 4vw, 3.25rem); /* 40px–52px */
   font-weight: 800;
-  line-height: 1.1;
+  line-height: 1.08;
   letter-spacing: -0.03em;
   color: var(--color-ink);
   display: -webkit-box;
@@ -243,51 +242,51 @@
 }
 
 /* =========================================================
-   4. Horizontal — slim wide row + fixed thumbnail
+   4. Horizontal — tight row, 16:9 thumbnail
    ========================================================= */
 .horizontal {
   flex-direction: row;
   align-items: stretch;
   width: 100%;
   max-width: 680px;
-  height: 140px;
+  height: 132px;
 }
 
 .horizontalMedia {
-  width: 140px;
-  height: 140px;
+  width: 180px;
+  height: 100%;
+  aspect-ratio: 16 / 9;
   border-inline-end: 1px solid var(--color-border);
 }
 
 @media (min-width: 640px) {
   .horizontalMedia {
-    width: 156px;
+    width: 234px;
   }
 }
 
 .horizontalBody {
   padding: 0.75rem 1.25rem;
-  gap: 0.2rem;
+  gap: 0.5rem;
   justify-content: center;
 }
 
 .horizontal .title {
-  font-size: 1.75rem; /* 28px */
+  font-size: 1.875rem; /* 30px */
   -webkit-line-clamp: 1;
 }
 
 .horizontal .ctaLink {
-  margin-block-start: 0.125rem;
-  padding-block-start: 0;
-  font-size: 1.125rem; /* 18px */
+  margin-block-start: 0.375rem;
+  font-size: 1.25rem; /* 20px */
 }
 
 /* =========================================================
-   5. TextOnly — compact fixed card, no image
+   5. TextOnly — wraps tightly around text content
    ========================================================= */
 .textOnly {
-  width: 320px;
-  height: 260px;
+  width: 340px;
+  height: auto;
 }
 
 .textOnlyHeader {
@@ -299,14 +298,19 @@
   min-width: 0;
 }
 
-/* Tag pill & eyebrow scaled to match */
+/* Badge & eyebrow scaled up to match */
 .cardBase :global(.tag-pill) {
   font-size: 1rem; /* 16px */
   font-weight: 600;
   padding: 0.25rem 0.625rem;
+  white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .cardBase :global(.eyebrow) {
   font-size: 1rem; /* 16px */
   font-weight: 700;
+  letter-spacing: 0.06em;
 }
