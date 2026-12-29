@@ -12,8 +12,36 @@ import Layout from "src/Layout";
 import components from ".sitecore/component-map";
 import Providers from "src/Providers";
 import { NextIntlClientProvider } from "next-intl";
-import { setRequestLocale } from "next-intl/server";
+import { getMessages, setRequestLocale } from "next-intl/server";
 import { getBaseUrl } from "src/lib/utils";
+
+/**
+ * Converts flat dotted dictionary keys (e.g. { CHU: { "Program.Meta.Duration": "Duration" } })
+ * into the nested object structure next-intl requires.
+ */
+function nestMessages(obj: Record<string, unknown>): Record<string, unknown> {
+  const result: Record<string, unknown> = {};
+
+  for (const [key, value] of Object.entries(obj)) {
+    if (value && typeof value === "object" && !Array.isArray(value)) {
+      result[key] = nestMessages(value as Record<string, unknown>);
+      continue;
+    }
+
+    const parts = key.split(".");
+    let current: Record<string, unknown> = result;
+    for (let i = 0; i < parts.length - 1; i++) {
+      const part = parts[i];
+      if (!current[part] || typeof current[part] !== "object") {
+        current[part] = {};
+      }
+      current = current[part] as Record<string, unknown>;
+    }
+    current[parts[parts.length - 1]] = value;
+  }
+
+  return result;
+}
 
 type PageProps = {
   params: Promise<{
@@ -58,8 +86,12 @@ export default async function Page({ params }: PageProps) {
     components,
   );
 
+  // Fetch and nest dictionary messages so dotted keys work cleanly in next-intl
+  const rawMessages = await getMessages();
+  const nestedMessages = nestMessages(rawMessages as Record<string, unknown>);
+
   return (
-    <NextIntlClientProvider>
+    <NextIntlClientProvider locale={locale} messages={nestedMessages}>
       <Providers page={page} componentProps={componentProps}>
         <Layout page={page} baseUrl={baseUrl || undefined} />
       </Providers>
