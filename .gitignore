@@ -28,3 +28,4 @@
 !.sitecore/component-map.client.ts
 /coverage
 /.jest-cache
+/.agents

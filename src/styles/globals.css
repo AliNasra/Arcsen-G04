@@ -1,16 +1,16 @@
-@import "tailwindcss";
-
 :root {
-  --font-sans-active: "Inter", sans-serif;
+  --font-sans-active: var(--font-inter), "Inter", sans-serif;
+  color-scheme: light;
 }
 
 /* Switch font automatically for Arabic (RTL) */
 [dir="rtl"] {
-  --font-sans-active: "IBM Plex Sans Arabic", sans-serif;
+  --font-sans-active: var(--font-ibm-plex-arabic), "IBM Plex Sans Arabic", sans-serif;
+  font-family: var(--font-sans-active);
 }
 
 @theme {
-  /* === Royal Academia colors: Light mode defaults === */
+  /* === Royal Academia: Light Mode === */
   --color-bg: #F7F5F0;
   --color-surface: #FFFFFF;
   --color-surface-subtle: #EEEAE2;
@@ -21,6 +21,13 @@
   --color-primary-hover: #0D1E31;
   --color-accent: #C5A46D;
   --color-accent-hover: #A98750;
+  --color-accent-ink: #142B45;
+
+  /* === Institutional Dark Chrome (Utility Bar / Header / Footer) === */
+  --color-chrome-bg: #142B45;
+  --color-chrome-text: #F7F5F0;
+  --color-chrome-muted: #AAB8C7;
+  --color-chrome-border: #344457;
 
   /* === Typography === */
   --font-sans: var(--font-sans-active);
@@ -37,45 +44,6 @@
   --spacing-control: 2.75rem; /* 44px */
 }
 
-@import "tailwindcss";
-
-:root {
-  --font-sans-active: "Inter", sans-serif;
-}
-
-/* Switch font automatically for Arabic (RTL) */
-[dir="rtl"] {
-  --font-sans-active: "IBM Plex Sans Arabic", sans-serif;
-}
-
-@theme {
-  /* === Royal Academia: Light Mode === */
-  --color-bg: #F7F5F0;
-  --color-surface: #FFFFFF;
-  --color-surface-subtle: #EEEAE2;
-  --color-border: #E3DED4;
-  --color-ink: #142B45;
-  --color-ink-muted: #526477;
-  --color-primary: #142B45;
-  --color-primary-hover: #0D1E31;
-  --color-accent: #C5A46D;
-  --color-accent-hover: #A98750;
-
-  /* === Typography === */
-  --font-sans: var(--font-sans-active);
-
-  /* === Border Radius === */
-  --radius-none: 0px;
-  --radius-xs: 2px;
-
-  /* === Zero-Shadow Policy === */
-  --shadow-none: none;
-
-  /* === Spacing & Layout === */
-  --spacing-container: 80rem;
-  --spacing-control: 2.75rem;
-}
-
 /* === Royal Academia: Dark Mode === */
 [data-theme="dark"] {
   color-scheme: dark;
@@ -90,10 +58,10 @@
   --color-primary-hover: #E1C58F;
   --color-accent: #D2B477;
   --color-accent-hover: #B9965B;
-}
-
-:root {
-  color-scheme: light;
+  --color-chrome-bg: #0D1E31;
+  --color-chrome-text: #F7F5F0;
+  --color-chrome-muted: #AAB8C7;
+  --color-chrome-border: #344457;
 }
 
 @layer base {
@@ -126,7 +94,7 @@
 
   /* Gold CTA with navy text */
   .btn-accent {
-    @apply inline-flex items-center justify-center rounded-[2px] border-0 bg-accent px-5 py-3 text-sm font-semibold text-[#142B45] transition-colors hover:bg-accent-hover;
+    @apply inline-flex items-center justify-center rounded-[2px] border-0 bg-accent px-5 py-3 text-sm font-semibold text-accent-ink transition-colors hover:bg-accent-hover;
   }
 
   .btn-outline {
@@ -152,4 +120,16 @@
   .sidebar-box {
     @apply rounded-none border border-border bg-surface-subtle p-6;
   }
+}
+
+/* Keep Leaflet map tiles unaffected by Tailwind Preflight img resets */
+.leaflet-container .leaflet-pane img,
+.leaflet-container .leaflet-tile-pane img {
+  max-width: none !important;
+  max-height: none !important;
+}
+
+.campus-map-marker {
+  background: transparent;
+  border: 0;
 }

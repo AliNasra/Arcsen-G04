@@ -1,70 +1,68 @@
-html {
-  font-size: 62.5%;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  margin-bottom: 0px;
-  height: auto !important;
-}
-
-body {
-  font-family: 'Open Sans', Helvetica, Verdana, Tahoma, sans-serif;
-  position: relative;
-  overflow: auto;
-  color: var(--color-text-basic);
-  font-size: 16px;
-  line-height: 1.5;
-  background: var(--color-bg-basic-color);
-  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
-  height: auto !important;
-  &.on-page-editor {
-    background: var(--color-page-bg-editor) !important;
+@layer base {
+  html {
+    font-size: 100%;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    margin-bottom: 0px;
+    height: auto !important;
   }
-}
 
-a {
-  color: var(--color-text-basic);
-  cursor: pointer;
-  font-size: 0.85em;
-  &:hover {
-    color: var(--color-text-basic-active);
+  body {
+    position: relative;
+    overflow: auto;
+    color: var(--color-ink);
+    font-size: 16px;
+    line-height: 1.55;
+    background: var(--color-bg);
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    height: auto !important;
+    &.on-page-editor {
+      background: var(--color-page-bg-editor) !important;
+    }
   }
-}
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  font-weight: bold;
-}
+  a {
+    color: inherit;
+    cursor: pointer;
+    text-decoration: none;
+  }
 
-h1 {
-  font-size: 2em;
-}
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-weight: bold;
+  }
 
-h2 {
-  font-size: 1.5em;
-}
+  h1 {
+    font-size: 2em;
+  }
 
-h3 {
-  font-size: 1.2em;
-}
+  h2 {
+    font-size: 1.5em;
+  }
 
-h4 {
-  font-size: 1em;
-}
+  h3 {
+    font-size: 1.2em;
+  }
 
-h5 {
-  font-size: 0.83em;
-}
+  h4 {
+    font-size: 1em;
+  }
 
-h6 {
-  font-size: 0.67em;
-}
+  h5 {
+    font-size: 0.83em;
+  }
 
-ul li {
-  list-style-type: none;
+  h6 {
+    font-size: 0.67em;
+  }
+
+  ul li {
+    list-style-type: none;
+  }
 }
 
 .xa-variable {
@@ -93,7 +91,7 @@ ul li {
 .sc-jss-empty-placeholder {
   width: 100%;
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   position: relative;
 }
 
