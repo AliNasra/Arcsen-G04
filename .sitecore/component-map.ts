@@ -17,6 +17,7 @@ import * as PageContent from 'src/components/page-content/PageContent';
 import * as Navigation from 'src/components/navigation/Navigation';
 import * as LinkList from 'src/components/link-list/LinkList';
 import * as Image from 'src/components/image/Image';
+import * as Hero from 'src/components/Hero/Hero';
 import * as FieldRichText from 'src/components/FieldRichText/FieldRichText';
 import * as CTABlock from 'src/components/CTA-Block/CTA-Block';
 import * as ContentBlock from 'src/components/content-block/ContentBlock';
@@ -41,6 +42,7 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['Navigation', { ...Navigation, componentType: 'client' }],
   ['LinkList', { ...LinkList }],
   ['Image', { ...Image }],
+  ['Hero', { ...Hero, componentType: 'client' }],
   ['FieldRichText', { ...FieldRichText, componentType: 'client' }],
   ['CTA-Block', { ...CTABlock, componentType: 'client' }],
   ['ContentBlock', { ...ContentBlock, componentType: 'client' }],
