@@ -27,6 +27,7 @@ export default defineCliConfig({
       'src/components/ui/**',
       '**/*.props.ts',
       '**/*.props.tsx',
+      '**/*.dev.tsx',
       '**/*.schema.ts',
     ],
   },

@@ -1,12 +1,12 @@
 .prod-mode {
   #header {
-    @apply flex max-mobile-large:pb-0 max-mobile-large:flex-col-reverse;
+    @apply flex flex-col w-full max-mobile-large:pb-0;
   }
 }
 
 header {
   #header {
-    @apply max-mobile-large:py-0 max-mobile-large:flex-col-reverse;
+    @apply max-mobile-large:py-0;
 
     .bs-title {
       @apply pl-[50px] max-mobile-large:pl-0 max-mobile-large:text-center max-mobile-large:mt-[-5px];

@@ -72,6 +72,19 @@ export default async function Page({ params }: PageProps) {
     }
   } else {
     page = await client.getPage(path ?? [], { site, locale });
+
+    // If a non-default locale (e.g. ar-EG) doesn't have a published version of this page yet,
+    // fall back to the default locale layout while keeping the requested locale so bilingual
+    // chrome (UtilityBar, NavigationBar, Footer) and RTL direction still render cleanly.
+    if (!page && locale !== routing.defaultLocale) {
+      const fallbackPage = await client.getPage(path ?? [], {
+        site,
+        locale: routing.defaultLocale,
+      });
+      if (fallbackPage) {
+        page = { ...fallbackPage, locale };
+      }
+    }
   }
 
   // If the page is not found, return a 404

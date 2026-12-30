@@ -40,6 +40,8 @@ export interface RouteFields extends PageMetadataFields {
 const Layout = ({ page, baseUrl: baseUrlProp }: LayoutProps): JSX.Element => {
   const { layout, mode } = page;
   const { route } = layout.sitecore;
+  const activeLocale = page.locale || layout.sitecore.context.language || "en";
+  const isRtl = activeLocale.toLowerCase().startsWith("ar");
   const mainClassPageEditing = mode.isEditing ? "editing-mode" : "prod-mode";
   // Use request-derived baseUrl when provided so JSON-LD URLs match actual port/host
   const baseUrl = baseUrlProp ?? getBaseUrl();
@@ -65,7 +67,11 @@ const Layout = ({ page, baseUrl: baseUrlProp }: LayoutProps): JSX.Element => {
         data={organizationSchema as JsonLdValue}
       />
       {/* root placeholder for the app, which we add components to using route data */}
-      <div className={mainClassPageEditing}>
+      <div
+        className={mainClassPageEditing}
+        dir={isRtl ? "rtl" : "ltr"}
+        lang={activeLocale}
+      >
         {mode.isDesignLibrary ? (
           route && (
             <DesignLibraryApp

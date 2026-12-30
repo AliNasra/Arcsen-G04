@@ -1,12 +1,19 @@
-import '@/styles/globals.css';
+import "./globals.css";
+import { Inter, IBM_Plex_Sans_Arabic } from "next/font/google";
 import { Roboto } from "next/font/google";
 
-// Configure the font
-const roboto = Roboto({
-  subsets: ["latin"], // required subset
-  weight: ["300", "400", "500", "700"], // weights you need
-  display: "swap", // ensures non-blocking text rendering
-  variable: "--font-roboto", // optional CSS variable for easier usage
+const inter = Inter({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  display: "swap",
+  variable: "--font-inter",
+});
+
+const ibmPlexArabic = IBM_Plex_Sans_Arabic({
+  subsets: ["arabic"],
+  weight: ["400", "500", "600", "700"],
+  display: "swap",
+  variable: "--font-ibm-plex-arabic",
 });
 
 export default function RootLayout({
@@ -15,7 +22,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={roboto.variable}>
+    <html lang="en" className={`${inter.variable} ${ibmPlexArabic.variable}`}>
       <head>
         <link
           rel="preconnect"
