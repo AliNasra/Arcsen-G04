@@ -1,6 +1,12 @@
 'use client';
 
-import React, { useMemo, useState, useEffect, useCallback } from 'react';
+import React, {
+  Suspense,
+  useMemo,
+  useState,
+  useEffect,
+  useCallback,
+} from 'react';
 import { useSearchParams, useRouter, usePathname } from 'next/navigation';
 import {
   useSitecore,
@@ -693,7 +699,12 @@ const HorizontalRowListBase = ({ rendering, params, fields }: CardGalleryProps) 
   );
 };
 
-export const DirectoryGrid = DirectoryGridBase;
+export const DirectoryGrid = (props: CardGalleryProps) => (
+  <Suspense fallback={null}>
+    <DirectoryGridBase {...props} />
+  </Suspense>
+);
+
 export const FilterTabsWithSpotlight = FilterTabsWithSpotlightBase;
 export const HorizontalRowList = HorizontalRowListBase;
 
