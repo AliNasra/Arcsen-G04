@@ -7,7 +7,11 @@ import { Form } from '@sitecore-content-sdk/nextjs';
 
 // end of built-in import section
 import * as Navigation from 'src/components/navigation/Navigation';
+import * as FieldRichText from 'src/components/FieldRichText/FieldRichText';
+import * as CTABlock from 'src/components/CTA-Block/CTA-Block';
 import * as ContentBlock from 'src/components/content-block/ContentBlock';
+import * as CarouselBar from 'src/components/CarouselBar/CarouselBar';
+import * as CardGallery from 'src/components/CardGallery/CardGallery';
 import * as Card from 'src/components/Card/Card';
 
 export const componentMap = new Map<string, NextjsContentSdkComponent>([
@@ -15,7 +19,11 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['FEaaSWrapper', FEaaSClientWrapper],
   ['Form', Form],
   ['Navigation', { ...Navigation }],
+  ['FieldRichText', { ...FieldRichText }],
+  ['CTA-Block', { ...CTABlock }],
   ['ContentBlock', { ...ContentBlock }],
+  ['CarouselBar', { ...CarouselBar }],
+  ['CardGallery', { ...CardGallery }],
   ['Card', { ...Card }],
 ]);
 

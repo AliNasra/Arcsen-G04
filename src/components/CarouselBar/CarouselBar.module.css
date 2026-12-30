@@ -1,0 +1,179 @@
+/* Architectural CarouselBar Section (60-30-10 rule, 0px radius, zero shadow, logical RTL properties) */
+.section {
+  width: 100%;
+  padding-block: 2.5rem;
+  background-color: var(--color-bg);
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding-block: 4rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section {
+    padding-block: 5rem;
+  }
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-inline: 2rem;
+  }
+}
+
+/* Header Row: Eyebrow + H2 Title on start, Square Prev/Next Arrows on end */
+.headerRow {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+@media (min-width: 640px) {
+  .headerRow {
+    flex-direction: row;
+    align-items: flex-end;
+  }
+}
+
+.headingGroup {
+  max-width: 44rem;
+  text-align: start;
+}
+
+/* Brand Eyebrow uses Deep Teal (--color-primary) to preserve --color-accent strictly for primary CTAs */
+.eyebrow {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.header {
+  margin: 0;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-ink);
+}
+
+/* Square Architectural Navigation Controls (0px radius, 1px hairline border, zero shadow) */
+.controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.navButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.navButton:hover:not(:disabled) {
+  background-color: var(--color-surface-subtle);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.navButton:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 0;
+}
+
+.navButton:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+:global([dir='rtl']) .navArrow {
+  display: inline-block;
+  transform: rotate(180deg);
+}
+
+/* Base Horizontal Scroll Track (Default / Vertical Cards: 4 visible on desktop) */
+.track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(16rem, 1fr);
+  gap: 1.5rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.track::-webkit-scrollbar {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .track {
+    grid-auto-columns: calc((100% - (3 * 1.5rem)) / 4);
+  }
+}
+
+/* Compact / TextOnly Track: 5 narrower columns on desktop */
+.trackCompact {
+  grid-auto-columns: minmax(13.5rem, 1fr);
+}
+
+@media (min-width: 1024px) {
+  .trackCompact {
+    grid-auto-columns: calc((100% - (4 * 1.5rem)) / 5);
+  }
+}
+
+/* Horizontal / Featured Track: 2 wide columns on desktop */
+.trackWide {
+  grid-auto-columns: minmax(20rem, 85%);
+}
+
+@media (min-width: 1024px) {
+  .trackWide {
+    grid-auto-columns: calc((100% - 1.5rem) / 2);
+  }
+}
+
+/* Slide wrapper preserves each Card variant's natural shape */
+.slide {
+  scroll-snap-align: start;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.slide > * {
+  width: 100%;
+  flex: 1;
+}
+
+/* FeaturedSpotlight Variant Band */
+.spotlightBand {
+  background-color: var(--color-surface-subtle);
+  border-block: 1px solid var(--color-border);
+}

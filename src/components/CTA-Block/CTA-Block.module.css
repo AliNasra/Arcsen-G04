@@ -1,0 +1,450 @@
+/* Shared Architectural Container & Tokens (0px radius, zero shadow, logical RTL properties) */
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-inline: 2rem;
+  }
+}
+
+.eyebrow {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.eyebrowMuted {
+  color: var(--color-ink-muted);
+}
+
+.eyebrowUppercase {
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.eyebrowPrimary {
+  color: var(--color-primary);
+}
+
+.eyebrowLight {
+  color: color-mix(in srgb, var(--color-bg) 85%, transparent);
+}
+
+/* Primary Conversion CTA Button (Terracotta --color-accent, 2px max radius, zero shadow) */
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 2px;
+  border: 1px solid var(--color-accent);
+  background-color: var(--color-accent);
+  color: var(--color-bg) !important;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-decoration: none !important;
+  cursor: pointer;
+  transition: background-color 0.16s ease, border-color 0.16s ease;
+}
+
+.ctaButton:hover {
+  background-color: var(--color-accent-hover);
+  border-color: var(--color-accent-hover);
+  text-decoration: none !important;
+}
+
+.ctaButton:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 0;
+}
+
+.ctaButtonFull {
+  width: 100%;
+}
+
+/* High-Contrast White CTA Button (Used inside Full-Width Terracotta Default Banner) */
+.ctaButtonInverse {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  border-radius: 2px;
+  border: 1px solid var(--color-bg);
+  background-color: var(--color-bg);
+  color: var(--color-ink) !important;
+  padding: 0.875rem 1.75rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-decoration: none !important;
+  cursor: pointer;
+  transition: background-color 0.16s ease, border-color 0.16s ease;
+}
+
+.ctaButtonInverse:hover {
+  background-color: var(--color-surface-subtle);
+  border-color: var(--color-surface-subtle);
+  text-decoration: none !important;
+}
+
+.ctaButtonInverse:focus-visible {
+  outline: 2px solid var(--color-bg);
+  outline-offset: 0;
+}
+
+/* Inline Accent Action Link */
+.inlineLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  flex-shrink: 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-accent) !important;
+  text-decoration: none !important;
+  transition: color 0.15s ease, gap 0.15s ease;
+}
+
+.inlineLink:hover {
+  color: var(--color-accent-hover) !important;
+  gap: 0.55rem;
+}
+
+/* RTL-Aware Directional Arrow */
+.arrow {
+  display: inline-block;
+  transition: transform 0.15s ease;
+}
+
+:global([dir='rtl']) .arrow {
+  transform: rotate(180deg);
+}
+
+/* RichText & Checklist Formatting (Terracotta checkmarks) */
+.checklist {
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+
+.checklist p + p {
+  margin-top: 0.5rem;
+}
+
+.checklist ul {
+  margin-top: 0.875rem;
+  padding-inline-start: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.checklist li {
+  position: relative;
+  padding-inline-start: 1.375rem;
+}
+
+.checklist li::before {
+  content: '✓';
+  position: absolute;
+  inset-inline-start: 0;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.checklistInverse li::before {
+  color: var(--color-bg);
+}
+
+/* 1. Default — Full-Width Terracotta Promo Banner */
+.defaultBand {
+  width: 100%;
+  padding-block: 2.5rem;
+  border-block: 1px solid var(--color-accent-hover);
+  background-color: var(--color-accent);
+  color: var(--color-bg);
+}
+
+@media (min-width: 768px) {
+  .defaultBand {
+    padding-block: 4rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .defaultBand {
+    padding-block: 5rem;
+  }
+}
+
+.defaultInner {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .defaultInner {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.defaultCopy {
+  max-width: 44rem;
+}
+
+.defaultEyebrow {
+  margin-bottom: 0.5rem;
+}
+
+.defaultTitle {
+  margin: 0;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-bg);
+}
+
+.defaultBody {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: color-mix(in srgb, var(--color-bg) 90%, transparent);
+}
+
+.defaultActions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  .defaultActions {
+    align-items: flex-end;
+  }
+}
+
+/* Shared Centered SideBox Wrapper */
+.sideBoxWrapper {
+  width: 100%;
+  max-width: 24rem;
+  margin-block: 1.5rem;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .sideBoxWrapper {
+    margin-block: 2rem;
+    padding-inline: 0;
+  }
+}
+
+/* Inside an explicit sidebar grid column, fill the column cleanly while keeping vertical buffer */
+:global(aside) .sideBoxWrapper,
+:global([class*='sidebar']) .sideBoxWrapper {
+  max-width: 100%;
+  padding-inline: 0;
+}
+
+/* 2. SideBox — Clean Architectural Sidebar Card (uniform 1px border, no left strip) */
+.sideBox {
+  width: 100%;
+  border-radius: 0;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface-subtle);
+  padding: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .sideBox {
+    padding: 2rem;
+  }
+}
+
+.sideBoxEyebrow {
+  margin-bottom: 0.375rem;
+}
+
+.sideBoxTitle {
+  margin: 0;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-ink);
+}
+
+.sideBoxBody {
+  margin-top: 0.875rem;
+  color: var(--color-ink-muted);
+}
+
+.sideBoxFooter {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.sideBoxEndText {
+  margin: 0.75rem 0 0 0;
+  text-align: start;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: var(--color-ink-muted);
+}
+
+/* 3. DarkSideBox — Grounded Ink Sidebar Card (uniform 1px border, no left strip) */
+.darkSideBox {
+  width: 100%;
+  border-radius: 0;
+  border: 1px solid var(--color-ink);
+  background-color: var(--color-ink);
+  padding: 1.5rem;
+  color: var(--color-bg);
+}
+
+@media (min-width: 768px) {
+  .darkSideBox {
+    padding: 2rem;
+  }
+}
+
+.darkSideBoxTitle {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--color-bg);
+}
+
+.darkSideBoxBody {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: color-mix(in srgb, var(--color-bg) 82%, transparent);
+}
+
+.darkSideBoxFooter {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid color-mix(in srgb, var(--color-bg) 16%, transparent);
+}
+
+.darkSideBoxEndText {
+  margin: 0.75rem 0 0 0;
+  text-align: start;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: color-mix(in srgb, var(--color-bg) 75%, transparent);
+}
+
+/* 4. SmallInline — Centered Editorial Inline Callout Strip (uniform 1px border) */
+.smallInlineOuter {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+  margin-block: 2rem;
+}
+
+@media (min-width: 768px) {
+  .smallInlineOuter {
+    padding-inline: 2rem;
+  }
+}
+
+.smallInline {
+  width: 100%;
+  max-width: 52rem;
+  margin-inline: auto;
+  border-radius: 0;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface-subtle);
+  padding: 1.125rem 1.5rem;
+}
+
+.smallInlineInner {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .smallInlineInner {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.smallInlineEyebrow {
+  margin-bottom: 0.25rem;
+}
+
+.smallInlineTitle {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--color-ink);
+}
+
+.smallInlineBody {
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: var(--color-ink-muted);
+}
+
+/* 5. Line — Compact Top/Bottom Hairline Strip */
+.lineBand {
+  width: 100%;
+  border-block: 1px solid var(--color-border);
+  background-color: var(--color-surface-subtle);
+  padding-block: 1rem;
+}
+
+.lineInner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.lineLeft {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.linePill {
+  border-radius: 2px;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-bg);
+  padding: 0.25rem 0.625rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.lineTitle {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-ink);
+}
