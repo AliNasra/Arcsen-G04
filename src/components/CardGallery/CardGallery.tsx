@@ -47,9 +47,15 @@ function useGalleryContext() {
   const { page } = useSitecore();
   const intlLocale = useLocale();
   const messages = useMessages() as MessagesMap;
-  const [liveDict, setLiveDict] = useState<MessagesMap>({});
+  const [liveDictState, setLiveDictState] = useState<{
+    locale: string;
+    data: MessagesMap;
+  }>({ locale: '', data: {} });
 
   const targetLocale = page?.locale || intlLocale || 'en';
+  const needsLiveFetch =
+    Boolean(targetLocale) &&
+    targetLocale.toLowerCase() !== intlLocale.toLowerCase();
   const isRtl = targetLocale.toLowerCase().startsWith('ar');
   const isEditing = Boolean(page?.mode?.isEditing);
   const siteName =
@@ -57,10 +63,7 @@ function useGalleryContext() {
       ?.name || 'chu';
 
   useEffect(() => {
-    if (!targetLocale || targetLocale.toLowerCase() === intlLocale.toLowerCase()) {
-      setLiveDict({});
-      return;
-    }
+    if (!needsLiveFetch) return;
 
     let cancelled = false;
     (async () => {
@@ -78,7 +81,7 @@ function useGalleryContext() {
             raw[siteName] && typeof raw[siteName] === 'object'
               ? (raw[siteName] as MessagesMap)
               : (raw as MessagesMap);
-          setLiveDict(unwrapped);
+          setLiveDictState({ locale: targetLocale, data: unwrapped });
         }
       } catch {
         // Fall back to next-intl messages
@@ -88,18 +91,22 @@ function useGalleryContext() {
     return () => {
       cancelled = true;
     };
-  }, [targetLocale, intlLocale, siteName]);
+  }, [needsLiveFetch, targetLocale, siteName]);
 
   const dictionary = useMemo<MessagesMap>(() => {
     const contextDict = (
       page?.layout?.sitecore?.context as { dictionary?: MessagesMap } | undefined
     )?.dictionary;
+    const activeLiveDict =
+      needsLiveFetch && liveDictState.locale === targetLocale
+        ? liveDictState.data
+        : {};
     return {
       ...messages,
       ...(contextDict || {}),
-      ...liveDict,
+      ...activeLiveDict,
     };
-  }, [messages, page, liveDict]);
+  }, [messages, page, needsLiveFetch, liveDictState, targetLocale]);
 
   const t = useCallback(
     (key: string, fallback: string) => lookupMessage(dictionary, key) || fallback,
@@ -263,9 +270,11 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
   const isTextOnly = (params?.CardStyle || '').toLowerCase() === 'textonly';
   const pageSize = Number(params?.PageSize) > 0 ? Number(params.PageSize) : 6;
 
-  const [query, setQuery] = useState('');
+  const [queryOverride, setQueryOverride] = useState<string | null>(null);
   const [sortOrder, setSortOrder] = useState<'asc' | 'desc'>('asc');
-  const [selectedFacets, setSelectedFacets] = useState<Record<string, string[]>>({});
+  const [facetsOverride, setFacetsOverride] = useState<Record<string, string[]> | null>(
+    null
+  );
   const [pageIndex, setPageIndex] = useState(1);
 
   const availableFacets = useDiscoveredDroplinkFacets(items, showFilters);
@@ -287,9 +296,13 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
     [dictionary]
   );
 
-  useEffect(() => {
-    if (isEditing || !searchParams || availableFacets.length === 0) return;
+  const urlQuery = useMemo(
+    () => (!isEditing && searchParams ? searchParams.get('q') || '' : ''),
+    [isEditing, searchParams]
+  );
 
+  const urlFacets = useMemo<Record<string, string[]>>(() => {
+    if (isEditing || !searchParams || availableFacets.length === 0) return {};
     const initial: Record<string, string[]> = {};
     for (const facet of availableFacets) {
       const paramVal = searchParams.get(facet.queryKey);
@@ -297,11 +310,11 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
         initial[facet.fieldKey] = paramVal.split(',').map(normalizeToken);
       }
     }
+    return initial;
+  }, [isEditing, searchParams, availableFacets]);
 
-    const qParam = searchParams.get('q');
-    if (qParam) setQuery(qParam);
-    if (Object.keys(initial).length > 0) setSelectedFacets(initial);
-  }, [searchParams, isEditing, availableFacets]);
+  const query = queryOverride !== null ? queryOverride : urlQuery;
+  const selectedFacets = facetsOverride !== null ? facetsOverride : urlFacets;
 
   const filteredItems = useMemo(() => {
     const q = normalizeToken(query);
@@ -354,18 +367,19 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
 
   const toggleFacetOption = (fieldKey: string, token: string) => {
     setPageIndex(1);
-    setSelectedFacets((prev) => {
-      const current = prev[fieldKey] || [];
+    setFacetsOverride((prev) => {
+      const base = prev !== null ? prev : urlFacets;
+      const current = base[fieldKey] || [];
       const next = current.includes(token)
         ? current.filter((x) => x !== token)
         : [...current, token];
-      return { ...prev, [fieldKey]: next };
+      return { ...base, [fieldKey]: next };
     });
   };
 
   const clearAll = () => {
-    setQuery('');
-    setSelectedFacets({});
+    setQueryOverride('');
+    setFacetsOverride({});
     setPageIndex(1);
     if (!isEditing && pathname) router.replace(pathname);
   };
@@ -448,7 +462,7 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
                   autoComplete="off"
                   value={query}
                   onChange={(e) => {
-                    setQuery(e.target.value);
+                    setQueryOverride(e.target.value);
                     setPageIndex(1);
                   }}
                   placeholder={t(

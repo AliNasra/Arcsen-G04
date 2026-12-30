@@ -22,7 +22,7 @@ import type {
 } from './CarouselBar.props';
 import styles from './CarouselBar.module.css';
 
-const CARD_COMPONENTS: Record<CardVariantName, React.ComponentType<any>> = {
+const CARD_COMPONENTS: Record<CardVariantName, typeof DefaultCard> = {
   Default: DefaultCard,
   Compact: CompactCard,
   Featured: FeaturedCard,
@@ -156,7 +156,11 @@ const CarouselBase = ({
   const isRtl = useIsRtl();
   const isEditing = Boolean(page?.mode?.isEditing);
 
-  const mergedParams = { ...rendering?.params, ...params };
+  const mergedParams = useMemo(
+    () => ({ ...rendering?.params, ...params }),
+    [rendering?.params, params]
+  );
+
   const rawCardVariant = resolveParamCaseInsensitive(mergedParams, 'CardVariant');
 
   const eyebrowField = fields?.Eyebrow as Field<string> | undefined;
@@ -239,13 +243,18 @@ const CarouselBase = ({
     });
   };
 
+  const cardParams = useMemo(
+    () => ({ ...mergedParams, FieldNames: activeCardVariant }),
+    [mergedParams, activeCardVariant]
+  );
+
   const cardRendering = useMemo(
     () => ({
       ...rendering,
       uid: undefined,
-      params: { ...mergedParams, FieldNames: activeCardVariant },
+      params: cardParams,
     }),
-    [rendering, mergedParams, activeCardVariant]
+    [rendering, cardParams]
   );
 
   if (items.length === 0 && !isEditing) return null;
@@ -327,10 +336,9 @@ const CarouselBase = ({
               <div key={item.id || idx} className={styles.slide}>
                 <SelectedCard
                   rendering={cardRendering}
-                  params={{ ...mergedParams, FieldNames: activeCardVariant }}
+                  params={cardParams}
                   fields={cardFields}
                   templateName={item.templateName}
-                  item={item}
                 />
               </div>
             );
