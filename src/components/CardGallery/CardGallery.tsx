@@ -1,11 +1,11 @@
 'use client';
 
-import React, { useMemo, useState, useEffect } from 'react';
+import React, { useMemo, useState, useEffect, useCallback } from 'react';
 import { useSearchParams, useRouter, usePathname } from 'next/navigation';
 import {
   useSitecore,
-  withDatasourceCheck,
   type ComponentParams,
+  type ComponentRendering,
 } from '@sitecore-content-sdk/nextjs';
 import { useMessages, useLocale } from 'next-intl';
 import client from 'src/lib/sitecore-client';
@@ -21,48 +21,37 @@ import {
   type EntityItem,
   type ExtendedReferencedItem,
   type MessagesMap,
+  safeText,
+  normalizeId,
+  normalizeToken,
+  humanizeFieldKey,
+  getItemTitle,
   lookupMessage,
   getRefLabel,
   isDroplinkFieldValue,
   extractDroplinkLabels,
-  humanizeFieldKey,
-  normalizeToken,
+  resolveCardableChildren,
   buildCardFields,
 } from './CardGallery.props';
 import styles from './CardGallery.module.css';
 
-function safeText(val: unknown): string {
-  if (typeof val === 'string') return val;
-  if (typeof val === 'number') return String(val);
-  return '';
+interface DiscoveredFacet {
+  fieldKey: string;
+  queryKey: string;
+  dictKeys: string[];
+  fallbackLabel: string;
+  options: Array<{ token: string; label: string }>;
 }
 
-function getItemTitle(item: EntityItem): string {
-  return (
-    safeText(item.fields?.Title?.value) ||
-    safeText(item.displayName) ||
-    safeText(item.name)
-  );
-}
-
-function useIsRtl(): boolean {
-  const { page } = useSitecore();
-  const intlLocale = useLocale();
-  const activeLocale = (page?.locale || intlLocale || '').toLowerCase();
-  return activeLocale === 'ar-eg' || activeLocale.startsWith('ar');
-}
-
-/**
- * Fetches the active Sitecore locale dictionary directly via Sitecore client
- * when Sitecore Pages switches language (e.g. ar-EG) while next-intl holds en.
- */
-function useActiveDictionary(): MessagesMap {
+function useGalleryContext() {
   const { page } = useSitecore();
   const intlLocale = useLocale();
   const messages = useMessages() as MessagesMap;
   const [liveDict, setLiveDict] = useState<MessagesMap>({});
 
   const targetLocale = page?.locale || intlLocale || 'en';
+  const isRtl = targetLocale.toLowerCase().startsWith('ar');
+  const isEditing = Boolean(page?.mode?.isEditing);
   const siteName =
     (page?.layout?.sitecore?.context as { site?: { name?: string } } | undefined)?.site
       ?.name || 'chu';
@@ -101,7 +90,7 @@ function useActiveDictionary(): MessagesMap {
     };
   }, [targetLocale, intlLocale, siteName]);
 
-  return useMemo<MessagesMap>(() => {
+  const dictionary = useMemo<MessagesMap>(() => {
     const contextDict = (
       page?.layout?.sitecore?.context as { dictionary?: MessagesMap } | undefined
     )?.dictionary;
@@ -111,59 +100,62 @@ function useActiveDictionary(): MessagesMap {
       ...liveDict,
     };
   }, [messages, page, liveDict]);
+
+  const t = useCallback(
+    (key: string, fallback: string) => lookupMessage(dictionary, key) || fallback,
+    [dictionary]
+  );
+
+  return { page, isRtl, isEditing, dictionary, t };
 }
 
-function useGalleryItems(fields: CardGalleryFields, params: ComponentParams): EntityItem[] {
+function useGalleryItems(
+  fields: CardGalleryFields | undefined,
+  rendering: (ComponentRendering & { fields?: CardGalleryFields }) | undefined,
+  params: ComponentParams
+): EntityItem[] {
   const { page } = useSitecore();
 
   return useMemo(() => {
-    const rawItems: EntityItem[] =
-      Array.isArray(fields?.Items) && fields.Items.length > 0
-        ? fields.Items
-        : Array.isArray(fields?.items)
-          ? fields.items
-          : [];
+    let scoped = resolveCardableChildren(fields, rendering);
 
-    const routeFields = page?.layout?.sitecore?.route?.fields as
-      | {
-          DataSource?: {
-            id?: string;
-            name?: string;
-            displayName?: string;
-            fields?: { Title?: { value?: string } };
-          };
-        }
-      | undefined;
+    const currentEntity = (
+      page?.layout?.sitecore?.route?.fields as
+        | {
+            DataSource?: {
+              id?: string;
+              name?: string;
+              displayName?: string;
+              fields?: { Title?: { value?: string } };
+            };
+          }
+        | undefined
+    )?.DataSource;
 
-    const currentEntity = routeFields?.DataSource;
-    const filterByCurrent = params?.FilterByCurrentEntity === '1';
-
-    let scoped = rawItems;
-
-    if (filterByCurrent && currentEntity) {
-      const currentId = currentEntity.id?.replace(/[{}]/g, '').toLowerCase();
+    if (params?.FilterByCurrentEntity === '1' && currentEntity) {
+      const currentId = normalizeId(currentEntity.id);
       const currentName = normalizeToken(
         safeText(currentEntity.fields?.Title?.value) ||
           safeText(currentEntity.displayName) ||
           safeText(currentEntity.name)
       );
 
-      scoped = rawItems.filter((item) => {
-        const itemId = item.id?.replace(/[{}]/g, '').toLowerCase();
+      scoped = scoped.filter((item) => {
+        const itemId = normalizeId(item.id);
         if (currentId && itemId && currentId === itemId) return false;
-
         if (!currentName) return true;
-        const f = item.fields;
-        if (!f) return false;
+        if (!item.fields) return false;
 
-        return Object.values(f).some((fieldVal) => {
+        return Object.values(item.fields).some((fieldVal) => {
           if (!isDroplinkFieldValue(fieldVal)) return false;
           const refs = Array.isArray(fieldVal) ? fieldVal : [fieldVal];
           return refs.some((ref) => {
             const refObj = ref as ExtendedReferencedItem;
-            const refId = refObj?.id?.replace(/[{}]/g, '').toLowerCase();
-            if (currentId && refId && currentId === refId) return true;
-            return normalizeToken(getRefLabel(refObj)) === currentName;
+            const refId = normalizeId(refObj?.id);
+            return (
+              (Boolean(currentId && refId) && currentId === refId) ||
+              normalizeToken(getRefLabel(refObj)) === currentName
+            );
           });
         });
       });
@@ -175,11 +167,13 @@ function useGalleryItems(fields: CardGalleryFields, params: ComponentParams): En
     }
 
     return scoped;
-  }, [fields, params, page]);
+  }, [fields, rendering, params, page]);
 }
 
-/** Discovers all Droplink / reference fields dynamically and resolves <Object>.<Field> dictionary keys */
-function useDiscoveredDroplinkFacets(items: EntityItem[], enabled: boolean) {
+function useDiscoveredDroplinkFacets(
+  items: EntityItem[],
+  enabled: boolean
+): DiscoveredFacet[] {
   return useMemo(() => {
     if (!enabled || items.length === 0) return [];
 
@@ -201,16 +195,12 @@ function useDiscoveredDroplinkFacets(items: EntityItem[], enabled: boolean) {
         const labels = extractDroplinkLabels(fieldValue);
         if (labels.length === 0) continue;
 
-        if (!fieldMap.has(fieldKey)) {
-          fieldMap.set(fieldKey, {
-            options: new Map<string, string>(),
-            templateNames: new Set<string>(),
-          });
+        let entry = fieldMap.get(fieldKey);
+        if (!entry) {
+          entry = { options: new Map(), templateNames: new Set() };
+          fieldMap.set(fieldKey, entry);
         }
-        const entry = fieldMap.get(fieldKey)!;
-        if (cleanTemplate) {
-          entry.templateNames.add(cleanTemplate);
-        }
+        if (cleanTemplate) entry.templateNames.add(cleanTemplate);
         for (const label of labels) {
           entry.options.set(normalizeToken(label), label);
         }
@@ -258,54 +248,48 @@ function useDiscoveredDroplinkFacets(items: EntityItem[], enabled: boolean) {
   }, [items, enabled]);
 }
 
-/** 1. DirectoryGrid — 100% Dynamic Droplink Filters + <Object>.<Field> Dictionary + RTL */
 const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
-  const { page } = useSitecore();
-  const isRtl = useIsRtl();
-  const items = useGalleryItems(fields, params);
-  const mergedMessages = useActiveDictionary();
+  const { isRtl, isEditing, dictionary, t } = useGalleryContext();
+  const items = useGalleryItems(fields, rendering, params);
   const searchParams = useSearchParams();
   const router = useRouter();
   const pathname = usePathname();
 
-  const cardRendering = useMemo(
-    () => ({ ...rendering, uid: undefined }),
-    [rendering]
-  );
+  const sharedCardLink = fields?.CardLink ?? rendering?.fields?.CardLink;
+  const cardRendering = useMemo(() => ({ ...rendering, uid: undefined }), [rendering]);
 
-  const t = (key: string, fallback: string) =>
-    lookupMessage(mergedMessages, key) || fallback;
-
-  const resolveFacetHeading = (
-    fieldKey: string,
-    dictKeys: string[],
-    fallbackLabel: string
-  ) => {
-    for (const key of dictKeys) {
-      if (key === 'Event.Label.OrganisedBy' && !/organiz|organis/i.test(fieldKey)) {
-        continue;
-      }
-      const found = lookupMessage(mergedMessages, key);
-      if (found) return found;
-    }
-    return fallbackLabel;
-  };
-
-  const isEditing = Boolean(page?.mode?.isEditing);
   const showSearch = params?.ShowSearch === '1';
   const showFilters = params?.ShowFilters === '1';
   const isTextOnly = (params?.CardStyle || '').toLowerCase() === 'textonly';
+  const pageSize = Number(params?.PageSize) > 0 ? Number(params.PageSize) : 6;
 
   const [query, setQuery] = useState('');
   const [sortOrder, setSortOrder] = useState<'asc' | 'desc'>('asc');
   const [selectedFacets, setSelectedFacets] = useState<Record<string, string[]>>({});
   const [pageIndex, setPageIndex] = useState(1);
-  const pageSize = Number(params?.PageSize) > 0 ? Number(params.PageSize) : 6;
 
   const availableFacets = useDiscoveredDroplinkFacets(items, showFilters);
 
+  const resolveFacetHeading = useCallback(
+    (facet: DiscoveredFacet) => {
+      for (const key of facet.dictKeys) {
+        if (
+          key === 'Event.Label.OrganisedBy' &&
+          !/organiz|organis/i.test(facet.fieldKey)
+        ) {
+          continue;
+        }
+        const found = lookupMessage(dictionary, key);
+        if (found) return found;
+      }
+      return facet.fallbackLabel;
+    },
+    [dictionary]
+  );
+
   useEffect(() => {
     if (isEditing || !searchParams || availableFacets.length === 0) return;
+
     const initial: Record<string, string[]> = {};
     for (const facet of availableFacets) {
       const paramVal = searchParams.get(facet.queryKey);
@@ -313,6 +297,7 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
         initial[facet.fieldKey] = paramVal.split(',').map(normalizeToken);
       }
     }
+
     const qParam = searchParams.get('q');
     if (qParam) setQuery(qParam);
     if (Object.keys(initial).length > 0) setSelectedFacets(initial);
@@ -320,25 +305,30 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
 
   const filteredItems = useMemo(() => {
     const q = normalizeToken(query);
-    const hasActiveFacets = Object.values(selectedFacets).some((arr) => arr && arr.length > 0);
+    const activeFacetEntries = Object.entries(selectedFacets).filter(
+      ([, tokens]) => tokens && tokens.length > 0
+    );
 
     const matching =
-      !q && !hasActiveFacets
+      !q && activeFacetEntries.length === 0
         ? [...items]
         : items.filter((item) => {
             if (q) {
               const title = normalizeToken(getItemTitle(item));
               const sub = normalizeToken(safeText(item.fields?.CardSubtitle?.value));
               const code = normalizeToken(safeText(item.fields?.CourseCode?.value));
-              if (!title.includes(q) && !sub.includes(q) && !code.includes(q)) return false;
+              if (!title.includes(q) && !sub.includes(q) && !code.includes(q)) {
+                return false;
+              }
             }
-            for (const [fieldKey, selectedTokens] of Object.entries(selectedFacets)) {
-              if (!selectedTokens || selectedTokens.length === 0) continue;
+
+            for (const [fieldKey, selectedTokens] of activeFacetEntries) {
               const itemTokens = extractDroplinkLabels(item.fields?.[fieldKey]).map(
                 normalizeToken
               );
-              const matchesFacet = selectedTokens.some((tok) => itemTokens.includes(tok));
-              if (!matchesFacet) return false;
+              if (!selectedTokens.some((tok) => itemTokens.includes(tok))) {
+                return false;
+              }
             }
             return true;
           });
@@ -354,7 +344,9 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
 
   const hasSidebar = showFilters && availableFacets.length > 0;
   const shouldPaginate = hasSidebar || showSearch;
-  const totalPages = shouldPaginate ? Math.max(1, Math.ceil(filteredItems.length / pageSize)) : 1;
+  const totalPages = shouldPaginate
+    ? Math.max(1, Math.ceil(filteredItems.length / pageSize))
+    : 1;
   const safePage = Math.min(pageIndex, totalPages);
   const displayItems = shouldPaginate
     ? filteredItems.slice((safePage - 1) * pageSize, safePage * pageSize)
@@ -385,6 +377,8 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
         ? styles.cardsGridTwo
         : styles.cardsGridDefault;
 
+  const CardComponent = isTextOnly ? TextOnlyCard : DefaultCard;
+
   return (
     <section
       dir={isRtl ? 'rtl' : 'ltr'}
@@ -396,7 +390,6 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
             hasSidebar ? styles.galleryLayoutWithSidebar : ''
           } ${isEditing ? 'pointer-events-none select-none' : ''}`}
         >
-          {/* SIDEBAR: Auto-Discovered Droplink Filters */}
           {hasSidebar && (
             <aside className={styles.filterSidebar}>
               <div className={styles.filterHeader}>
@@ -416,29 +409,22 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
                 {availableFacets.map((facet) => (
                   <fieldset key={facet.fieldKey} className={styles.facetGroup}>
                     <legend className={styles.facetLegend}>
-                      {resolveFacetHeading(
-                        facet.fieldKey,
-                        facet.dictKeys,
-                        facet.fallbackLabel
-                      )}
+                      {resolveFacetHeading(facet)}
                     </legend>
                     <div className="space-y-1.5">
-                      {facet.options.map((opt) => {
-                        const checked = (selectedFacets[facet.fieldKey] || []).includes(
-                          opt.token
-                        );
-                        return (
-                          <label key={opt.token} className={styles.facetOption}>
-                            <input
-                              type="checkbox"
-                              checked={checked}
-                              onChange={() => toggleFacetOption(facet.fieldKey, opt.token)}
-                              className={styles.facetCheckbox}
-                            />
-                            <span>{opt.label}</span>
-                          </label>
-                        );
-                      })}
+                      {facet.options.map((opt) => (
+                        <label key={opt.token} className={styles.facetOption}>
+                          <input
+                            type="checkbox"
+                            checked={(selectedFacets[facet.fieldKey] || []).includes(
+                              opt.token
+                            )}
+                            onChange={() => toggleFacetOption(facet.fieldKey, opt.token)}
+                            className={styles.facetCheckbox}
+                          />
+                          <span>{opt.label}</span>
+                        </label>
+                      ))}
                     </div>
                   </fieldset>
                 ))}
@@ -446,7 +432,6 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
             </aside>
           )}
 
-          {/* MAIN AREA: Top Search + Results */}
           <div className={styles.resultsPane}>
             {showSearch && (
               <form
@@ -503,29 +488,22 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
             )}
 
             <div className={`${styles.cardsGrid} ${gridVariantClass}`}>
-              {displayItems.map((item, idx) =>
-                isTextOnly ? (
-                  <TextOnlyCard
-                    key={item.id || `gallery-text-${idx}`}
-                    rendering={cardRendering}
-                    params={params}
-                    fields={buildCardFields(item, fields?.CardLink)}
-                    templateName={item.templateName}
-                  />
-                ) : (
-                  <DefaultCard
-                    key={item.id || `gallery-item-${idx}`}
-                    rendering={cardRendering}
-                    params={params}
-                    fields={buildCardFields(item, fields?.CardLink)}
-                    templateName={item.templateName}
-                  />
-                )
-              )}
+              {displayItems.map((item, idx) => (
+                <CardComponent
+                  key={item.id || `gallery-item-${idx}`}
+                  rendering={cardRendering}
+                  params={params}
+                  fields={buildCardFields(item, sharedCardLink)}
+                  templateName={item.templateName}
+                />
+              ))}
             </div>
 
             {totalPages > 1 && (
-              <nav aria-label="Pagination" className="mt-10 flex flex-wrap items-center justify-center gap-2">
+              <nav
+                aria-label="Pagination"
+                className="mt-10 flex flex-wrap items-center justify-center gap-2"
+              >
                 {Array.from({ length: totalPages }, (_, i) => i + 1).map((num) => (
                   <button
                     key={num}
@@ -559,25 +537,17 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
   );
 };
 
-/** 2. FilterTabsWithSpotlight — Prioritizes TabField / Faculty / Category + Centered Full-Width Spread */
 const FilterTabsWithSpotlightBase = ({
   rendering,
   params,
   fields,
 }: CardGalleryProps) => {
-  const { page } = useSitecore();
-  const isRtl = useIsRtl();
-  const items = useGalleryItems(fields, params);
-  const mergedMessages = useActiveDictionary();
+  const { isRtl, isEditing, t } = useGalleryContext();
+  const items = useGalleryItems(fields, rendering, params);
   const [activeCategory, setActiveCategory] = useState<string>('all');
-  const isEditing = Boolean(page?.mode?.isEditing);
 
-  const cardRendering = useMemo(
-    () => ({ ...rendering, uid: undefined }),
-    [rendering]
-  );
-
-  const allLabel = lookupMessage(mergedMessages, 'Filter.All') || 'All';
+  const sharedCardLink = fields?.CardLink ?? rendering?.fields?.CardLink;
+  const cardRendering = useMemo(() => ({ ...rendering, uid: undefined }), [rendering]);
 
   const discoveredFacets = useDiscoveredDroplinkFacets(items, true);
   const preferredTabField = (params?.TabField || '').trim().toLowerCase();
@@ -596,16 +566,18 @@ const FilterTabsWithSpotlightBase = ({
     [items]
   );
 
-  const visibleItems = useMemo(() => {
-    return items.filter((item) => {
-      if (featuredItem && item.id && item.id === featuredItem.id) return false;
-      if (activeCategory === 'all' || !primaryTabFacet) return true;
-      const itemTokens = extractDroplinkLabels(
-        item.fields?.[primaryTabFacet.fieldKey]
-      ).map(normalizeToken);
-      return itemTokens.includes(activeCategory);
-    });
-  }, [items, featuredItem, activeCategory, primaryTabFacet]);
+  const visibleItems = useMemo(
+    () =>
+      items.filter((item) => {
+        if (featuredItem && item.id && item.id === featuredItem.id) return false;
+        if (activeCategory === 'all' || !primaryTabFacet) return true;
+        const itemTokens = extractDroplinkLabels(
+          item.fields?.[primaryTabFacet.fieldKey]
+        ).map(normalizeToken);
+        return itemTokens.includes(activeCategory);
+      }),
+    [items, featuredItem, activeCategory, primaryTabFacet]
+  );
 
   return (
     <section
@@ -628,7 +600,7 @@ const FilterTabsWithSpotlightBase = ({
                   : 'border-border bg-surface text-ink hover:bg-surface-subtle'
               }`}
             >
-              {allLabel}
+              {t('Filter.All', 'All')}
             </button>
             {categories.map((cat) => (
               <button
@@ -652,7 +624,7 @@ const FilterTabsWithSpotlightBase = ({
             <FeaturedCard
               rendering={cardRendering}
               params={params}
-              fields={buildCardFields(featuredItem, fields?.CardLink)}
+              fields={buildCardFields(featuredItem, sharedCardLink)}
               templateName={featuredItem.templateName}
             />
           </div>
@@ -665,7 +637,7 @@ const FilterTabsWithSpotlightBase = ({
                 key={item.id || `spotlight-item-${idx}`}
                 rendering={cardRendering}
                 params={params}
-                fields={buildCardFields(item, fields?.CardLink)}
+                fields={buildCardFields(item, sharedCardLink)}
                 templateName={item.templateName}
               />
             ))}
@@ -676,17 +648,12 @@ const FilterTabsWithSpotlightBase = ({
   );
 };
 
-/** 3. HorizontalRowList — RTL-Aware Stacked Horizontal Rows */
 const HorizontalRowListBase = ({ rendering, params, fields }: CardGalleryProps) => {
-  const { page } = useSitecore();
-  const isRtl = useIsRtl();
-  const items = useGalleryItems(fields, params);
-  const isEditing = Boolean(page?.mode?.isEditing);
+  const { isRtl, isEditing } = useGalleryContext();
+  const items = useGalleryItems(fields, rendering, params);
 
-  const cardRendering = useMemo(
-    () => ({ ...rendering, uid: undefined }),
-    [rendering]
-  );
+  const sharedCardLink = fields?.CardLink ?? rendering?.fields?.CardLink;
+  const cardRendering = useMemo(() => ({ ...rendering, uid: undefined }), [rendering]);
 
   return (
     <section
@@ -703,7 +670,7 @@ const HorizontalRowListBase = ({ rendering, params, fields }: CardGalleryProps) 
             key={item.id || `row-item-${idx}`}
             rendering={cardRendering}
             params={params}
-            fields={buildCardFields(item, fields?.CardLink)}
+            fields={buildCardFields(item, sharedCardLink)}
             templateName={item.templateName}
           />
         ))}
@@ -712,12 +679,8 @@ const HorizontalRowListBase = ({ rendering, params, fields }: CardGalleryProps) 
   );
 };
 
-export const DirectoryGrid = withDatasourceCheck()<CardGalleryProps>(DirectoryGridBase);
-export const FilterTabsWithSpotlight = withDatasourceCheck()<CardGalleryProps>(
-  FilterTabsWithSpotlightBase
-);
-export const HorizontalRowList = withDatasourceCheck()<CardGalleryProps>(
-  HorizontalRowListBase
-);
+export const DirectoryGrid = DirectoryGridBase;
+export const FilterTabsWithSpotlight = FilterTabsWithSpotlightBase;
+export const HorizontalRowList = HorizontalRowListBase;
 
 export const Default = DirectoryGrid;

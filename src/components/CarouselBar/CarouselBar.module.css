@@ -114,7 +114,7 @@
   transform: rotate(180deg);
 }
 
-/* Base Horizontal Scroll Track (Default / Vertical Cards: 4 visible on desktop) */
+/* Default Variant: Horizontal Scroll Track (4 visible on desktop) */
 .track {
   display: grid;
   grid-auto-flow: column;
@@ -159,7 +159,21 @@
   }
 }
 
-/* Slide wrapper preserves each Card variant's natural shape */
+/* SideSingleColumn Variant: Vertical single-column stack */
+.singleColumnList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  width: 100%;
+  max-width: 48rem;
+}
+
+/* Constrain vertical card proportions when stacked inside SideSingleColumn */
+.singleColumnCompact {
+  max-width: 24rem;
+}
+
+/* Slide / Item wrapper preserves each Card variant's natural shape */
 .slide {
   scroll-snap-align: start;
   min-width: 0;
@@ -170,10 +184,4 @@
 .slide > * {
   width: 100%;
   flex: 1;
-}
-
-/* FeaturedSpotlight Variant Band */
-.spotlightBand {
-  background-color: var(--color-surface-subtle);
-  border-block: 1px solid var(--color-border);
 }

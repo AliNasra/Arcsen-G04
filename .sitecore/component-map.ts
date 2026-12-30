@@ -22,7 +22,6 @@ import * as CTABlock from 'src/components/CTA-Block/CTA-Block';
 import * as ContentBlock from 'src/components/content-block/ContentBlock';
 import * as Container from 'src/components/container/Container';
 import * as ColumnSplitter from 'src/components/column-splitter/ColumnSplitter';
-import * as CarouselBarclient from 'src/components/CarouselBar/CarouselBar.client';
 import * as CarouselBar from 'src/components/CarouselBar/CarouselBar';
 import * as CardGallery from 'src/components/CardGallery/CardGallery';
 import * as Card from 'src/components/Card/Card';
@@ -47,7 +46,7 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['ContentBlock', { ...ContentBlock, componentType: 'client' }],
   ['Container', { ...Container }],
   ['ColumnSplitter', { ...ColumnSplitter }],
-  ['CarouselBar', { ...CarouselBarclient, ...CarouselBar, componentType: 'client' }],
+  ['CarouselBar', { ...CarouselBar, componentType: 'client' }],
   ['CardGallery', { ...CardGallery, componentType: 'client' }],
   ['Card', { ...Card, componentType: 'client' }],
 ]);

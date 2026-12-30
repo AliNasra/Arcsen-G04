@@ -26,21 +26,52 @@ export interface EntityItem {
 }
 
 export interface CardGalleryFields {
-  /** Curated Treelist on CardGallery template */
-  Items?: EntityItem[];
-  /** Children array from Datasource Item Children Resolver */
+  /** Children array populated by Sitecore's Datasource Item Children Resolver */
   items?: EntityItem[];
-  /** Optional shared link override */
+  /** Optional shared link fallback if defined on the datasource */
   CardLink?: LinkField;
+  [key: string]: unknown;
 }
 
 export interface CardGalleryProps {
-  rendering: ComponentRendering & { params: ComponentParams };
+  rendering: ComponentRendering & {
+    params: ComponentParams;
+    fields?: CardGalleryFields;
+  };
   params: ComponentParams;
-  fields: CardGalleryFields;
+  fields?: CardGalleryFields;
 }
 
 export type MessagesMap = Record<string, unknown>;
+
+export function safeText(val: unknown): string {
+  if (typeof val === 'string') return val;
+  if (typeof val === 'number') return String(val);
+  return '';
+}
+
+export function normalizeId(id?: string): string {
+  return (id || '').replace(/[{}]/g, '').trim().toLowerCase();
+}
+
+export function normalizeToken(val: string): string {
+  return val.trim().toLowerCase();
+}
+
+export function humanizeFieldKey(fieldKey: string): string {
+  return fieldKey
+    .replace(/([a-z0-9])([A-Z])/g, '$1 $2')
+    .replace(/[_-]+/g, ' ')
+    .trim();
+}
+
+export function getItemTitle(item: EntityItem): string {
+  return (
+    safeText(item.fields?.Title?.value) ||
+    safeText(item.displayName) ||
+    safeText(item.name)
+  );
+}
 
 export function lookupMessage(messages: MessagesMap, key: string): string {
   if (!messages || !key) return '';
@@ -54,6 +85,7 @@ export function lookupMessage(messages: MessagesMap, key: string): string {
 
   for (const scope of scopes) {
     if (typeof scope[key] === 'string') return scope[key] as string;
+
     const parts = key.split('.');
     let current: unknown = scope;
     for (const part of parts) {
@@ -70,11 +102,6 @@ export function lookupMessage(messages: MessagesMap, key: string): string {
   return '';
 }
 
-/**
- * Resolves the display label for a Droplink target:
- * - LookupFolder / LookupItem -> reads `Label` (then `Key`)
- * - Site Folder items (Faculty, Club, Program, etc.) -> reads `Title` (then `Name`)
- */
 export function getRefLabel(ref?: ExtendedReferencedItem | ReferencedItem | null): string {
   if (!ref) return '';
   const extended = ref as ExtendedReferencedItem;
@@ -99,19 +126,11 @@ export function getRefLabel(ref?: ExtendedReferencedItem | ReferencedItem | null
   );
 }
 
-/**
- * Returns true if a Sitecore JSON field value is a Droplink (or array of referenced items),
- * distinguishing it from scalar fields ({ value: ... }), Image fields ({ value: { src } }),
- * and Link fields ({ value: { href } }).
- */
 export function isDroplinkFieldValue(fieldValue: unknown): boolean {
   if (!fieldValue) return false;
 
   if (Array.isArray(fieldValue)) {
-    return (
-      fieldValue.length > 0 &&
-      fieldValue.every((entry) => isDroplinkFieldValue(entry))
-    );
+    return fieldValue.length > 0 && fieldValue.every(isDroplinkFieldValue);
   }
 
   if (typeof fieldValue === 'object') {
@@ -128,7 +147,6 @@ export function isDroplinkFieldValue(fieldValue: unknown): boolean {
   return false;
 }
 
-/** Extracts 0..N labels from a Droplink object or Multilist/Treelist array */
 export function extractDroplinkLabels(fieldValue: unknown): string[] {
   if (!isDroplinkFieldValue(fieldValue)) return [];
 
@@ -138,20 +156,41 @@ export function extractDroplinkLabels(fieldValue: unknown): string[] {
       .filter(Boolean);
   }
 
-  const refLabel = getRefLabel(fieldValue as ExtendedReferencedItem);
-  return refLabel ? [refLabel] : [];
+  const label = getRefLabel(fieldValue as ExtendedReferencedItem);
+  return label ? [label] : [];
 }
 
-/** Converts PascalCase field names (e.g. "EventType") to readable fallback labels ("Event Type") */
-export function humanizeFieldKey(fieldKey: string): string {
-  return fieldKey
-    .replace(/([a-z0-9])([A-Z])/g, '$1 $2')
-    .replace(/[_-]+/g, ' ')
-    .trim();
+/**
+ * Ensures only child items inheriting from `_CardableEntity` are rendered
+ * (excludes nested subfolders or non-cardable items).
+ */
+export function isCardableEntityItem(item: EntityItem): boolean {
+  if (!item || typeof item !== 'object') return false;
+
+  if ((item.templateName || '').toLowerCase().includes('folder')) return false;
+
+  const f = item.fields;
+  if (!f || typeof f !== 'object') return false;
+
+  return (
+    'Title' in f ||
+    'CardSubtitle' in f ||
+    'CardImage' in f ||
+    'CardLink' in f ||
+    'Tag' in f
+  );
 }
 
-export function normalizeToken(val: string): string {
-  return val.trim().toLowerCase();
+export function resolveCardableChildren(
+  fields?: CardGalleryFields,
+  rendering?: ComponentRendering & { fields?: CardGalleryFields }
+): EntityItem[] {
+  const candidates =
+    (Array.isArray(fields?.items) ? fields.items : undefined) ??
+    (Array.isArray(rendering?.fields?.items) ? rendering.fields.items : undefined) ??
+    [];
+
+  return candidates.filter(isCardableEntityItem);
 }
 
 export function buildCardFields(

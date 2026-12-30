@@ -24,32 +24,14 @@ export interface CarouselCardFields {
   [key: string]: unknown;
 }
 
-export interface GraphQLFieldEntry {
-  name: string;
-  jsonValue: unknown;
-}
-
 export interface CarouselChildItem {
   id?: string;
   name?: string;
   displayName?: string;
   templateName?: string;
-  template?: { name?: string };
   url?: string;
-  fields?: CarouselCardFields | GraphQLFieldEntry[];
+  fields?: CarouselCardFields;
 }
-
-export type CarouselDataField =
-  | CarouselChildItem[]
-  | {
-      id?: string;
-      name?: string;
-      displayName?: string;
-      url?: string;
-      fields?: Record<string, unknown>;
-    }
-  | Field<string>
-  | string;
 
 export type CarouselBarParams = ComponentParams & {
   CardVariant?: CardVariantName | string;
@@ -67,9 +49,8 @@ export interface CarouselBarProps {
   fields?: {
     Eyebrow?: Field<string>;
     Header?: Field<string>;
-    CarouselData?: CarouselDataField;
-    items?: CarouselChildItem[];
-    children?: CarouselChildItem[];
+    CarouselData?: CarouselChildItem[];
+    Items?: CarouselChildItem[];
+    CardLink?: LinkField;
   };
-  resolvedItems?: CarouselChildItem[];
 }
