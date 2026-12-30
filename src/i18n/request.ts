@@ -1,31 +1,32 @@
 import { getRequestConfig, GetRequestConfigParams } from 'next-intl/server';
-import { hasLocale } from 'next-intl';
 import { routing } from './routing';
 import client from 'src/lib/sitecore-client';
 
-/**
- * Converts flat dot-delimited Sitecore dictionary keys (e.g. `"Footer.Legal.Privacy"`)
- * into nested objects expected by `next-intl` v4.
- */
-function unflattenMessages(flat: Record<string, unknown>): Record<string, unknown> {
-  const result: Record<string, unknown> = {};
+type NestedMessages = {
+  [key: string]: string | NestedMessages;
+};
 
-  for (const [rawKey, value] of Object.entries(flat)) {
-    const parts = rawKey.split('.').filter(Boolean);
-    if (parts.length === 0) continue;
+function unflattenMessages(flat: Record<string, unknown>): NestedMessages {
+  const result: NestedMessages = {};
 
-    let current = result;
-    for (let i = 0; i < parts.length - 1; i++) {
-      const part = parts[i];
-      const existing = current[part];
-      if (!existing || typeof existing !== 'object' || Array.isArray(existing)) {
-        current[part] = {};
-      }
-      current = current[part] as Record<string, unknown>;
+  for (const [key, value] of Object.entries(flat)) {
+    if (value && typeof value === 'object' && !Array.isArray(value)) {
+      result[key] = unflattenMessages(value as Record<string, unknown>);
+      continue;
     }
 
-    const leafKey = parts[parts.length - 1];
-    current[leafKey] = value;
+    const parts = key.split('.');
+    let current: NestedMessages = result;
+
+    for (let i = 0; i < parts.length - 1; i++) {
+      const part = parts[i];
+      if (typeof current[part] !== 'object' || current[part] === null) {
+        current[part] = {};
+      }
+      current = current[part] as NestedMessages;
+    }
+
+    current[parts[parts.length - 1]] = String(value ?? '');
   }
 
   return result;
@@ -36,13 +37,39 @@ export default getRequestConfig(async ({ requestLocale }: GetRequestConfigParams
   // to support SSG and multisite here we expect both site and locale in the format {site}_{locale}
   const requested = await requestLocale;
   const [parsedSite, parsedLocale] = requested?.split('_') || [];
-  const locale = hasLocale(routing.locales, parsedLocale) ? parsedLocale : routing.defaultLocale;
 
-  const messages: Record<string, object> = {};
-  const dictionary = await client.getDictionary({
-    locale,
-    site: parsedSite,
-  });
+  const matchedLocale = routing.locales.find(
+    (l) => l.toLowerCase() === (parsedLocale || '').toLowerCase()
+  );
+  const locale = matchedLocale || parsedLocale || routing.defaultLocale;
+
+  let rawDictionary = parsedSite
+    ? await client.getDictionary({
+        locale,
+        site: parsedSite,
+      })
+    : {};
+
+  if (
+    parsedSite &&
+    (!rawDictionary || Object.keys(rawDictionary).length === 0) &&
+    locale.includes('-')
+  ) {
+    const baseLocale = locale.split('-')[0];
+    rawDictionary = await client.getDictionary({
+      locale: baseLocale,
+      site: parsedSite,
+    });
+  }
+
+  const unflattened = unflattenMessages(
+    (rawDictionary ?? {}) as Record<string, unknown>
+  );
+
+  const messages: Record<string, NestedMessages | string> = {
+    ...unflattened,
+    ...(parsedSite ? { [parsedSite]: unflattened } : {}),
+  };
 
   messages[parsedSite] = unflattenMessages(dictionary as Record<string, unknown>);
 

@@ -40,14 +40,13 @@
   --shadow-none: none;
 
   /* === Spacing & Layout === */
-  --spacing-container: 80rem; /* 1280px */
-  --spacing-control: 2.75rem; /* 44px */
+  --spacing-container: 80rem;
+  --spacing-control: 2.75rem;
 }
 
 /* === Royal Academia: Dark Mode === */
 [data-theme="dark"] {
   color-scheme: dark;
-
   --color-bg: #101C2B;
   --color-surface: #1C2D42;
   --color-surface-subtle: #24384E;
@@ -72,7 +71,6 @@
     line-height: 1.55;
   }
 
-  /* Consistent accessible focus ring */
   :is(a, button, input, select, textarea):focus-visible {
     outline: 2px solid var(--color-primary);
     outline-offset: 0;
@@ -92,7 +90,6 @@
     @apply text-[12px] font-bold uppercase tracking-[0.08em] text-primary;
   }
 
-  /* Gold CTA with navy text */
   .btn-accent {
     @apply inline-flex items-center justify-center rounded-[2px] border-0 bg-accent px-5 py-3 text-sm font-semibold text-accent-ink transition-colors hover:bg-accent-hover;
   }

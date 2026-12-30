@@ -1,5 +1,4 @@
 import { defineRouting } from 'next-intl/routing';
-import sitecoreConfig from 'sitecore.config';
 
 export const routing = defineRouting({
   // Supported locales matching SitecoreAI languages (`en` and `ar-EG`)
@@ -9,5 +8,6 @@ export const routing = defineRouting({
   defaultLocale: sitecoreConfig.defaultLanguage,
 
   // No prefix is added for the default locale ("as-needed")
-  localePrefix: 'as-needed',
+  locales: ['en', 'ar-EG'],
+  defaultLocale: 'en',
 });

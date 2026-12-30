@@ -1,5 +1,6 @@
 import "./globals.css";
 import { Inter, IBM_Plex_Sans_Arabic } from "next/font/google";
+import { Roboto } from "next/font/google";
 
 const inter = Inter({
   subsets: ["latin"],
