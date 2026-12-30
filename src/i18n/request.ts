@@ -71,8 +71,6 @@ export default getRequestConfig(async ({ requestLocale }: GetRequestConfigParams
     ...(parsedSite ? { [parsedSite]: unflattened } : {}),
   };
 
-  messages[parsedSite] = unflattenMessages(dictionary as Record<string, unknown>);
-
   return {
     locale,
     messages,
