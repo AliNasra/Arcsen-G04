@@ -1,6 +1,7 @@
 'use client';
 
 import React, {
+  Suspense,
   useMemo,
   useState,
   useEffect,
@@ -208,7 +209,7 @@ function useDiscoveredDroplinkFacets(
 
 const PAGE_SIZE = 6;
 
-const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
+const DirectoryGridInner = ({ rendering, params, fields }: CardGalleryProps) => {
   const { isRtl, isEditing, dictionary, t } = useGalleryContext();
   const items = useGalleryItems(fields, rendering);
   const searchParams = useSearchParams();
@@ -502,6 +503,12 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
     </section>
   );
 };
+
+const DirectoryGridBase = (props: CardGalleryProps) => (
+  <Suspense fallback={null}>
+    <DirectoryGridInner {...props} />
+  </Suspense>
+);
 
 const FilterTabsWithSpotlightBase = ({
   rendering,
