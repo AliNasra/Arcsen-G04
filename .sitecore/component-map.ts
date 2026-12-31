@@ -19,12 +19,8 @@ import * as NavigationBar from 'src/components/navigation-bar/NavigationBar';
 import * as Navigation from 'src/components/navigation/Navigation';
 import * as LinkList from 'src/components/link-list/LinkList';
 import * as Image from 'src/components/image/Image';
-import * as Footer from 'src/components/footer/Footer';
-import * as ContentBlock from 'src/components/content-block/ContentBlock';
-import * as Container from 'src/components/container/Container';
-import * as ColumnSplitter from 'src/components/column-splitter/ColumnSplitter';
-import * as CampusMap from 'src/components/campus-map/CampusMap';
 import * as Hero from 'src/components/Hero/Hero';
+import * as Footer from 'src/components/footer/Footer';
 import * as FieldRichText from 'src/components/FieldRichText/FieldRichText';
 import * as CTABlock from 'src/components/CTA-Block/CTA-Block';
 import * as ContentBlock from 'src/components/content-block/ContentBlock';
@@ -33,6 +29,7 @@ import * as ColumnSplitter from 'src/components/column-splitter/ColumnSplitter';
 import * as CarouselBar from 'src/components/CarouselBar/CarouselBar';
 import * as CardGallery from 'src/components/CardGallery/CardGallery';
 import * as Card from 'src/components/Card/Card';
+import * as CampusMap from 'src/components/campus-map/CampusMap';
 
 export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['BYOCWrapper', BYOCServerWrapper],
@@ -51,12 +48,8 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['Navigation', { ...Navigation, componentType: 'client' }],
   ['LinkList', { ...LinkList }],
   ['Image', { ...Image }],
-  ['Footer', { ...Footer }],
-  ['ContentBlock', { ...ContentBlock, componentType: 'client' }],
-  ['Container', { ...Container }],
-  ['ColumnSplitter', { ...ColumnSplitter }],
-  ['CampusMap', { ...CampusMap, componentType: 'client' }],
   ['Hero', { ...Hero, componentType: 'client' }],
+  ['Footer', { ...Footer }],
   ['FieldRichText', { ...FieldRichText, componentType: 'client' }],
   ['CTA-Block', { ...CTABlock, componentType: 'client' }],
   ['ContentBlock', { ...ContentBlock, componentType: 'client' }],
@@ -65,6 +58,7 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['CarouselBar', { ...CarouselBar, componentType: 'client' }],
   ['CardGallery', { ...CardGallery, componentType: 'client' }],
   ['Card', { ...Card, componentType: 'client' }],
+  ['CampusMap', { ...CampusMap, componentType: 'client' }],
 ]);
 
 export default componentMap;

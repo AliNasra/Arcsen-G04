@@ -109,16 +109,18 @@
   cursor: not-allowed;
 }
 
+.section[dir='rtl'] .navArrow,
 :global([dir='rtl']) .navArrow {
   display: inline-block;
   transform: rotate(180deg);
 }
 
-/* Default Variant: Horizontal Scroll Track (4 visible on desktop) */
+/* Default Variant: Horizontal Scroll Track sized strictly to each Card's intrinsic dimensions */
 .track {
-  display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: minmax(16rem, 1fr);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: stretch;
   gap: 1.5rem;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
@@ -131,57 +133,26 @@
   display: none;
 }
 
-@media (min-width: 1024px) {
-  .track {
-    grid-auto-columns: calc((100% - (3 * 1.5rem)) / 4);
-  }
-}
-
-/* Compact / TextOnly Track: 5 narrower columns on desktop */
-.trackCompact {
-  grid-auto-columns: minmax(13.5rem, 1fr);
-}
-
-@media (min-width: 1024px) {
-  .trackCompact {
-    grid-auto-columns: calc((100% - (4 * 1.5rem)) / 5);
-  }
-}
-
-/* Horizontal / Featured Track: 2 wide columns on desktop */
-.trackWide {
-  grid-auto-columns: minmax(20rem, 85%);
-}
-
-@media (min-width: 1024px) {
-  .trackWide {
-    grid-auto-columns: calc((100% - 1.5rem) / 2);
-  }
-}
-
-/* SideSingleColumn Variant: Vertical single-column stack */
+/* SideSingleColumn Variant: Vertical stack preserving each Card's exact original width & height */
 .singleColumnList {
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
   gap: 1.25rem;
-  width: 100%;
-  max-width: 48rem;
+  width: fit-content;
+  max-width: 100%;
 }
 
-/* Constrain vertical card proportions when stacked inside SideSingleColumn */
-.singleColumnCompact {
-  max-width: 24rem;
-}
-
-/* Slide / Item wrapper preserves each Card variant's natural shape */
+/* Slide wrapper never stretches or shrinks the child Card's natural width */
 .slide {
+  flex: 0 0 auto;
   scroll-snap-align: start;
-  min-width: 0;
+  max-width: 100%;
   display: flex;
   flex-direction: column;
 }
 
 .slide > * {
-  width: 100%;
-  flex: 1;
+  flex: 1 0 auto;
+  max-width: 100%;
 }

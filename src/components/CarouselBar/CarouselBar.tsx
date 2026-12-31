@@ -38,6 +38,11 @@ const CARD_VARIANT_ALIASES: Record<string, CardVariantName> = {
   featured: 'Featured',
 };
 
+/**
+ * Automatically extracts and normalizes the Droplist item name
+ * from /sitecore/content/CHU/chu/Presentation/Headless Variants/Card
+ * (e.g., "Default", "Horizontal", "Compact", "TextOnly", "Text Only", "Featured").
+ */
 function normalizeCardVariant(rawParam: unknown): CardVariantName | undefined {
   if (!rawParam) return undefined;
 
@@ -62,11 +67,6 @@ function normalizeCardVariant(rawParam: unknown): CardVariantName | undefined {
       fields?: { Name?: { value?: string } };
     };
     extracted = obj.name || obj.displayName || obj.fields?.Name?.value || '';
-  }
-
-  const cleanGuid = extracted.replace(/[{}]/g, '').toLowerCase();
-  if (CARD_VARIANT_ALIASES[cleanGuid]) {
-    return CARD_VARIANT_ALIASES[cleanGuid];
   }
 
   const normalizedKey = extracted.replace(/[\s_-]+/g, '').toLowerCase();
@@ -161,6 +161,7 @@ const CarouselBase = ({
     [rendering?.params, params]
   );
 
+  // Droplist passes the selected Headless Variant item name directly
   const rawCardVariant = resolveParamCaseInsensitive(mergedParams, 'CardVariant');
 
   const eyebrowField = fields?.Eyebrow as Field<string> | undefined;
@@ -190,18 +191,10 @@ const CarouselBase = ({
 
   const SelectedCard = CARD_COMPONENTS[activeCardVariant] || DefaultCard;
   const isHorizontal = orientation === 'horizontal';
-  const isWideCard =
-    activeCardVariant === 'Horizontal' || activeCardVariant === 'Featured';
-  const isCompactCard =
-    activeCardVariant === 'Compact' || activeCardVariant === 'TextOnly';
 
   const containerLayoutClass = isHorizontal
-    ? `${styles.track} ${
-        isWideCard ? styles.trackWide : isCompactCard ? styles.trackCompact : ''
-      }`.trim()
-    : `${styles.singleColumnList} ${
-        !isWideCard ? styles.singleColumnCompact : ''
-      }`.trim();
+    ? styles.track
+    : styles.singleColumnList;
 
   const trackRef = useRef<HTMLDivElement>(null);
   const [canScrollPrev, setCanScrollPrev] = useState(false);
@@ -354,5 +347,5 @@ export const Default = (props: CarouselBarProps) => (
 );
 
 export const SideSingleColumn = (props: CarouselBarProps) => (
-  <CarouselBase {...props} orientation="vertical" defaultCardVariant="Horizontal" />
+  <CarouselBase {...props} orientation="vertical" defaultCardVariant="Default" />
 );

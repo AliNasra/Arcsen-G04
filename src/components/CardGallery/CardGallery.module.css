@@ -1,6 +1,6 @@
 .gallerySection {
   width: 100%;
-  padding-block: 3rem;
+  padding-block: clamp(2rem, 4vw, 3.5rem);
 }
 
 .galleryContainer {
@@ -13,16 +13,16 @@
 .galleryLayout {
   display: flex;
   flex-direction: column;
-  gap: 2rem;
+  gap: clamp(1.5rem, 3vw, 2.5rem);
   width: 100%;
 }
 
 @media (min-width: 1024px) {
   .galleryLayoutWithSidebar {
     display: grid;
-    grid-template-columns: 280px minmax(0, 1fr);
+    grid-template-columns: minmax(230px, 260px) minmax(0, 1fr);
     align-items: start;
-    gap: 2.5rem;
+    gap: 2rem;
   }
 }
 
@@ -31,7 +31,7 @@
   background-color: var(--color-surface, #ffffff);
   border: 1px solid var(--color-border, #e2e8f0);
   border-radius: 0.75rem;
-  padding: 1.5rem;
+  padding: clamp(1.125rem, 2vw, 1.5rem);
 }
 
 .filterHeader {
@@ -39,8 +39,8 @@
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding-bottom: 1rem;
-  margin-bottom: 1.25rem;
+  padding-bottom: 0.875rem;
+  margin-bottom: 1.125rem;
   border-bottom: 1px solid var(--color-border, #e2e8f0);
 }
 
@@ -54,8 +54,8 @@
 .facetGroup {
   border: 0;
   padding: 0;
-  margin: 0 0 1.25rem 0;
-  padding-bottom: 1.25rem;
+  margin: 0 0 1.125rem 0;
+  padding-bottom: 1.125rem;
   border-bottom: 1px solid var(--color-border, #e2e8f0);
 }
 
@@ -69,7 +69,7 @@
   font-size: 0.85rem;
   font-weight: 700;
   color: var(--color-ink, #0f172a);
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.625rem;
   display: block;
 }
 
@@ -97,10 +97,10 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: flex-start;
-  gap: 0.625rem;
+  gap: 0.5rem 0.625rem;
   width: 100%;
   padding-bottom: 1.25rem;
-  margin-bottom: 2rem;
+  margin-bottom: clamp(1.25rem, 2.5vw, 2rem);
   border-bottom: 1px solid var(--color-border, #e2e8f0);
 }
 
@@ -109,50 +109,54 @@
   min-width: 0;
 }
 
+/* Responsive 3-column grid:
+   Mobile (< 640px): 1 card per row
+   Tablet (640px - 1023px): 2 cards per row
+   Desktop (>= 1024px): 3 cards per row */
 .cardsGrid {
-  display: grid;
-  gap: 1.5rem;
-  width: 100%;
-}
+  --card-gap: clamp(1rem, 1.75vw, 1.5rem);
 
-.cardsGridDefault {
-  grid-template-columns: repeat(1, minmax(0, 1fr));
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--card-gap);
+  width: 100%;
+  align-items: stretch;
 }
 
 @media (min-width: 640px) {
-  .cardsGridDefault {
+  .cardsGrid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (min-width: 1024px) {
-  .cardsGridDefault {
+  .cardsGrid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
-.cardsGridTwo {
-  grid-template-columns: repeat(1, minmax(0, 1fr));
+/* Make every card fit its column cleanly without fixed-width overflow */
+.cardsGrid > * {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  height: 100%;
+  box-sizing: border-box;
 }
 
-@media (min-width: 768px) {
-  .cardsGridTwo {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+/* Restrict pill/badge spans to a clean single line with ellipsis so all cards align uniformly */
+.cardsGrid span {
+  display: block;
+  max-width: 100%;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
 }
 
-.cardsGridFour {
-  grid-template-columns: repeat(1, minmax(0, 1fr));
-}
-
-@media (min-width: 640px) {
-  .cardsGridFour {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (min-width: 1280px) {
-  .cardsGridFour {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
+/* Keep card titles and body copy multi-line and readable */
+.cardsGrid :is(p, h1, h2, h3, h4, a, div) {
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-break: break-word;
+  max-width: 100%;
 }
