@@ -25,15 +25,12 @@ import {
   type CardGalleryFields,
   type CardGalleryProps,
   type EntityItem,
-  type ExtendedReferencedItem,
   type MessagesMap,
   safeText,
-  normalizeId,
   normalizeToken,
   humanizeFieldKey,
   getItemTitle,
   lookupMessage,
-  getRefLabel,
   isDroplinkFieldValue,
   extractDroplinkLabels,
   resolveCardableChildren,
@@ -124,63 +121,12 @@ function useGalleryContext() {
 
 function useGalleryItems(
   fields: CardGalleryFields | undefined,
-  rendering: (ComponentRendering & { fields?: CardGalleryFields }) | undefined,
-  params: ComponentParams
+  rendering: (ComponentRendering & { fields?: CardGalleryFields }) | undefined
 ): EntityItem[] {
-  const { page } = useSitecore();
-
-  return useMemo(() => {
-    let scoped = resolveCardableChildren(fields, rendering);
-
-    const currentEntity = (
-      page?.layout?.sitecore?.route?.fields as
-        | {
-            DataSource?: {
-              id?: string;
-              name?: string;
-              displayName?: string;
-              fields?: { Title?: { value?: string } };
-            };
-          }
-        | undefined
-    )?.DataSource;
-
-    if (params?.FilterByCurrentEntity === '1' && currentEntity) {
-      const currentId = normalizeId(currentEntity.id);
-      const currentName = normalizeToken(
-        safeText(currentEntity.fields?.Title?.value) ||
-          safeText(currentEntity.displayName) ||
-          safeText(currentEntity.name)
-      );
-
-      scoped = scoped.filter((item) => {
-        const itemId = normalizeId(item.id);
-        if (currentId && itemId && currentId === itemId) return false;
-        if (!currentName) return true;
-        if (!item.fields) return false;
-
-        return Object.values(item.fields).some((fieldVal) => {
-          if (!isDroplinkFieldValue(fieldVal)) return false;
-          const refs = Array.isArray(fieldVal) ? fieldVal : [fieldVal];
-          return refs.some((ref) => {
-            const refObj = ref as ExtendedReferencedItem;
-            const refId = normalizeId(refObj?.id);
-            return (
-              (Boolean(currentId && refId) && currentId === refId) ||
-              normalizeToken(getRefLabel(refObj)) === currentName
-            );
-          });
-        });
-      });
-    }
-
-    const maxItems = Number(params?.MaxItems);
-    if (!Number.isNaN(maxItems) && maxItems > 0) {
-      scoped = scoped.slice(0, maxItems);
-    }
-
-    return scoped;
-  }, [fields, rendering, params, page]);
+  return useMemo(
+    () => resolveCardableChildren(fields, rendering),
+    [fields, rendering]
+  );
 }
 
 function useDiscoveredDroplinkFacets(
@@ -261,9 +207,11 @@ function useDiscoveredDroplinkFacets(
   }, [items, enabled]);
 }
 
-const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
+const PAGE_SIZE = 6;
+
+const DirectoryGridInner = ({ rendering, params, fields }: CardGalleryProps) => {
   const { isRtl, isEditing, dictionary, t } = useGalleryContext();
-  const items = useGalleryItems(fields, rendering, params);
+  const items = useGalleryItems(fields, rendering);
   const searchParams = useSearchParams();
   const router = useRouter();
   const pathname = usePathname();
@@ -271,10 +219,9 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
   const sharedCardLink = fields?.CardLink ?? rendering?.fields?.CardLink;
   const cardRendering = useMemo(() => ({ ...rendering, uid: undefined }), [rendering]);
 
+  // Driven by CardGallery Parameters: ShowSearch & ShowFilters
   const showSearch = params?.ShowSearch === '1';
   const showFilters = params?.ShowFilters === '1';
-  const isTextOnly = (params?.CardStyle || '').toLowerCase() === 'textonly';
-  const pageSize = Number(params?.PageSize) > 0 ? Number(params.PageSize) : 6;
 
   const [queryOverride, setQueryOverride] = useState<string | null>(null);
   const [sortOrder, setSortOrder] = useState<'asc' | 'desc'>('asc');
@@ -362,13 +309,13 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
   }, [items, query, selectedFacets, sortOrder, isRtl]);
 
   const hasSidebar = showFilters && availableFacets.length > 0;
-  const shouldPaginate = hasSidebar || showSearch;
+  const shouldPaginate = showSearch;
   const totalPages = shouldPaginate
-    ? Math.max(1, Math.ceil(filteredItems.length / pageSize))
+    ? Math.max(1, Math.ceil(filteredItems.length / PAGE_SIZE))
     : 1;
   const safePage = Math.min(pageIndex, totalPages);
   const displayItems = shouldPaginate
-    ? filteredItems.slice((safePage - 1) * pageSize, safePage * pageSize)
+    ? filteredItems.slice((safePage - 1) * PAGE_SIZE, safePage * PAGE_SIZE)
     : filteredItems;
 
   const toggleFacetOption = (fieldKey: string, token: string) => {
@@ -390,15 +337,6 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
     if (!isEditing && pathname) router.replace(pathname);
   };
 
-  const gridVariantClass =
-    params?.Columns === '4'
-      ? styles.cardsGridFour
-      : params?.Columns === '2'
-        ? styles.cardsGridTwo
-        : styles.cardsGridDefault;
-
-  const CardComponent = isTextOnly ? TextOnlyCard : DefaultCard;
-
   return (
     <section
       dir={isRtl ? 'rtl' : 'ltr'}
@@ -408,7 +346,7 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
         <div
           className={`${styles.galleryLayout} ${
             hasSidebar ? styles.galleryLayoutWithSidebar : ''
-          } ${isEditing ? 'pointer-events-none select-none' : ''}`}
+          }`}
         >
           {hasSidebar && (
             <aside className={styles.filterSidebar}>
@@ -464,7 +402,7 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
               >
                 <input
                   type="text"
-                  name="chu-program-search"
+                  name="chu-item-search"
                   autoComplete="off"
                   value={query}
                   onChange={(e) => {
@@ -472,8 +410,8 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
                     setPageIndex(1);
                   }}
                   placeholder={t(
-                    'Finder.SearchPlaceholder',
-                    'Search programs, e.g. software engineering'
+                    'Gallery.SearchPlaceholder',
+                    isRtl ? 'ابحث في العناصر...' : 'Search items...'
                   )}
                   className="input-field flex-1 rounded-lg bg-surface"
                 />
@@ -486,7 +424,10 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
             {shouldPaginate && (
               <div className="mb-6 flex flex-wrap items-center justify-between gap-4 border-b border-border pb-3 text-xs text-ink-muted">
                 <p>
-                  {t('Finder.ShowingCount', 'Showing {0} of {1} programs')
+                  {t(
+                    'Gallery.ShowingCount',
+                    isRtl ? 'عرض {0} من {1} عناصر' : 'Showing {0} of {1} items'
+                  )
                     .replace('{0}', String(displayItems.length))
                     .replace('{1}', String(filteredItems.length))}
                 </p>
@@ -507,17 +448,23 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
               </div>
             )}
 
-            <div className={`${styles.cardsGrid} ${gridVariantClass}`}>
-              {displayItems.map((item, idx) => (
-                <CardComponent
-                  key={item.id || `gallery-item-${idx}`}
-                  rendering={cardRendering}
-                  params={params}
-                  fields={buildCardFields(item, sharedCardLink)}
-                  templateName={item.templateName}
-                />
-              ))}
-            </div>
+            {displayItems.length === 0 && isEditing ? (
+              <div className="rounded-lg border border-dashed border-border bg-surface p-8 text-center text-sm text-ink-muted">
+                CardGallery — Assign a Datasource with child items to display content.
+              </div>
+            ) : (
+              <div className={styles.cardsGrid}>
+                {displayItems.map((item, idx) => (
+                  <DefaultCard
+                    key={item.id || `gallery-item-${idx}`}
+                    rendering={cardRendering}
+                    params={params}
+                    fields={buildCardFields(item, sharedCardLink)}
+                    templateName={item.templateName}
+                  />
+                ))}
+              </div>
+            )}
 
             {totalPages > 1 && (
               <nav
@@ -557,28 +504,29 @@ const DirectoryGridBase = ({ rendering, params, fields }: CardGalleryProps) => {
   );
 };
 
+const DirectoryGridBase = (props: CardGalleryProps) => (
+  <Suspense fallback={null}>
+    <DirectoryGridInner {...props} />
+  </Suspense>
+);
+
 const FilterTabsWithSpotlightBase = ({
   rendering,
   params,
   fields,
 }: CardGalleryProps) => {
   const { isRtl, isEditing, t } = useGalleryContext();
-  const items = useGalleryItems(fields, rendering, params);
+  const items = useGalleryItems(fields, rendering);
   const [activeCategory, setActiveCategory] = useState<string>('all');
 
   const sharedCardLink = fields?.CardLink ?? rendering?.fields?.CardLink;
   const cardRendering = useMemo(() => ({ ...rendering, uid: undefined }), [rendering]);
 
   const discoveredFacets = useDiscoveredDroplinkFacets(items, true);
-  const preferredTabField = (params?.TabField || '').trim().toLowerCase();
   const primaryTabFacet =
-    (preferredTabField
-      ? discoveredFacets.find((f) => f.fieldKey.toLowerCase() === preferredTabField)
-      : undefined) ||
     discoveredFacets.find((f) =>
       /^(faculty|category|eventtype|newscategory)$/i.test(f.fieldKey)
-    ) ||
-    discoveredFacets[0];
+    ) || discoveredFacets[0];
   const categories = primaryTabFacet?.options || [];
 
   const featuredItem = useMemo(
@@ -604,11 +552,7 @@ const FilterTabsWithSpotlightBase = ({
       dir={isRtl ? 'rtl' : 'ltr'}
       className={`section-band ${styles.gallerySection}`}
     >
-      <div
-        className={`container-page ${styles.galleryContainer} ${
-          isEditing ? 'pointer-events-none select-none' : ''
-        }`}
-      >
+      <div className={`container-page ${styles.galleryContainer}`}>
         {categories.length > 0 && (
           <div className={styles.tabsBar}>
             <button
@@ -650,19 +594,25 @@ const FilterTabsWithSpotlightBase = ({
           </div>
         )}
 
-        <div className={styles.resultsPane}>
-          <div className={`${styles.cardsGrid} ${styles.cardsGridDefault}`}>
-            {visibleItems.map((item, idx) => (
-              <TextOnlyCard
-                key={item.id || `spotlight-item-${idx}`}
-                rendering={cardRendering}
-                params={params}
-                fields={buildCardFields(item, sharedCardLink)}
-                templateName={item.templateName}
-              />
-            ))}
+        {visibleItems.length === 0 && !featuredItem && isEditing ? (
+          <div className="rounded-lg border border-dashed border-border bg-surface p-8 text-center text-sm text-ink-muted">
+            CardGallery (Filter Tabs) — Assign a Datasource with child items to display content.
           </div>
-        </div>
+        ) : (
+          <div className={styles.resultsPane}>
+            <div className={styles.cardsGrid}>
+              {visibleItems.map((item, idx) => (
+                <TextOnlyCard
+                  key={item.id || `spotlight-item-${idx}`}
+                  rendering={cardRendering}
+                  params={params}
+                  fields={buildCardFields(item, sharedCardLink)}
+                  templateName={item.templateName}
+                />
+              ))}
+            </div>
+          </div>
+        )}
       </div>
     </section>
   );
@@ -670,7 +620,7 @@ const FilterTabsWithSpotlightBase = ({
 
 const HorizontalRowListBase = ({ rendering, params, fields }: CardGalleryProps) => {
   const { isRtl, isEditing } = useGalleryContext();
-  const items = useGalleryItems(fields, rendering, params);
+  const items = useGalleryItems(fields, rendering);
 
   const sharedCardLink = fields?.CardLink ?? rendering?.fields?.CardLink;
   const cardRendering = useMemo(() => ({ ...rendering, uid: undefined }), [rendering]);
@@ -680,31 +630,28 @@ const HorizontalRowListBase = ({ rendering, params, fields }: CardGalleryProps) 
       dir={isRtl ? 'rtl' : 'ltr'}
       className={`section-band ${styles.gallerySection}`}
     >
-      <div
-        className={`container-page ${styles.galleryContainer} flex flex-col gap-4 ${
-          isEditing ? 'pointer-events-none select-none' : ''
-        }`}
-      >
-        {items.map((item, idx) => (
-          <HorizontalCard
-            key={item.id || `row-item-${idx}`}
-            rendering={cardRendering}
-            params={params}
-            fields={buildCardFields(item, sharedCardLink)}
-            templateName={item.templateName}
-          />
-        ))}
+      <div className={`container-page ${styles.galleryContainer} flex flex-col gap-4`}>
+        {items.length === 0 && isEditing ? (
+          <div className="rounded-lg border border-dashed border-border bg-surface p-8 text-center text-sm text-ink-muted">
+            CardGallery (Horizontal List) — Assign a Datasource with child items to display content.
+          </div>
+        ) : (
+          items.map((item, idx) => (
+            <HorizontalCard
+              key={item.id || `row-item-${idx}`}
+              rendering={cardRendering}
+              params={params}
+              fields={buildCardFields(item, sharedCardLink)}
+              templateName={item.templateName}
+            />
+          ))
+        )}
       </div>
     </section>
   );
 };
 
-export const DirectoryGrid = (props: CardGalleryProps) => (
-  <Suspense fallback={null}>
-    <DirectoryGridBase {...props} />
-  </Suspense>
-);
-
+export const DirectoryGrid = DirectoryGridBase;
 export const FilterTabsWithSpotlight = FilterTabsWithSpotlightBase;
 export const HorizontalRowList = HorizontalRowListBase;
 
