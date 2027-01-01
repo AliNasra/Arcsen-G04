@@ -1,0 +1,90 @@
+﻿---
+ID: "01e7d1cb-e0df-4ebf-ac62-d51cac849a6b"
+Parent: "bd76a6c4-9a1b-4e20-b1b4-b0965d1724e6"
+Template: "6c621b78-ad08-4027-95e2-af36446d3ce2"
+Path: /sitecore/content/CHU/chu/Data/Office/Registrar Office
+SharedFields:
+- ID: "62daa46a-c407-4de9-974b-9838401a13c6"
+  Hint: Email
+  Value: registrar@example.org
+- ID: "a0893e94-7476-4c13-8229-ebb6bb8f927c"
+  Hint: Phone
+  Value: 012 7285 0632
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "1df8e724-2f9e-46a6-955f-79c3d9344ce8"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0a844502-f520-4cb2-9ef6-f701ac274e2d"
+      Hint: WorkingSystem
+      Value: "ساعات العمل التوضيحية: الأحد إلى الخميس، من ٩ صباحًا إلى ٤ مساءً."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T103618Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: سجّل مقرراتك واطلب إفادات القيد أو كشوف الدرجات الرسمية.
+    - ID: "7fc989a1-1b67-48a1-8770-c2d5a8bdb115"
+      Hint: Title
+      Value: مكتب التسجيل
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c18dce4b-ebb7-4877-9872-09e528523031"
+    - ID: "935f5293-3b77-4c0d-9cc9-9d8ece323a53"
+      Hint: Description
+      Value: <p>يساعدك المكتب في تسجيل المقررات والحصول على إفادات القيد وكشوف الدرجات الرسمية.</p>
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T165519Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0a844502-f520-4cb2-9ef6-f701ac274e2d"
+      Hint: WorkingSystem
+      Value: "Sample office hours: Sunday–Thursday, 9:00–16:00."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T101440Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Register for courses and request enrollment letters or official transcripts.
+    - ID: "7fc989a1-1b67-48a1-8770-c2d5a8bdb115"
+      Hint: Title
+      Value: Registrar Office
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0b381ebc-7471-49bf-b1f9-6f21f9d2da24"
+    - ID: "935f5293-3b77-4c0d-9cc9-9d8ece323a53"
+      Hint: Description
+      Value: <p>Get help with registration, enrollment letters, and official transcripts.</p>
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T005301Z

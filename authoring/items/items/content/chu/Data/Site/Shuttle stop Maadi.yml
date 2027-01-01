@@ -1,0 +1,100 @@
+﻿---
+ID: "08565f36-fa35-4203-b4b3-bc2ffa439167"
+Parent: "c2cdcd09-b744-4de6-8e77-004af85c4152"
+Template: "5ce4dc84-35f4-4ada-b0e1-10d7261da56c"
+Path: /sitecore/content/CHU/chu/Data/Site/Shuttle stop Maadi
+SharedFields:
+- ID: "1f998ff9-f9eb-4361-9399-b09a8ab5d142"
+  Hint: Tag
+  Value: "{60E6D3C0-57AC-4080-BA37-E56112DDDBA0}"
+- ID: "32ad287a-af12-4898-acf2-10ead7a4c0fb"
+  Hint: Longitude
+  Value: 31.4050
+- ID: "4293dbe7-0b1f-4310-931f-0f9a39e0dbd9"
+  Hint: Latitude
+  Value: 29.9910
+- ID: "7727107d-632b-4090-a7d1-c3fcc5d047f7"
+  Hint: Phone
+  Value: +20 2 2615 0003
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "f70893bd-a371-4aee-a175-b781fed8b253"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20270101T010051Z
+    - ID: "48c0fbc4-9114-47be-a8c8-bef8efdb309e"
+      Hint: AddressText
+      Value: القطامية، شرق القاهرة
+    - ID: "519b1518-29ac-4470-a433-3b31672f4c62"
+      Hint: Title
+      Value: "محطة الحافلة الجامعية: القطامية"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: نقطة ركوب توضيحية في القطامية، على بُعد حوالي ١٠ كم من الحرم في خط مستقيم.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "2bf31050-7df1-415e-9a85-b50a26f7aa7c"
+    - ID: "b5f35bb4-7613-40ff-810e-8cabf59b5079"
+      Hint: WorkingSystem
+      Value: "مواعيد انطلاق توضيحية: ٦:٤٥ و٧:٤٥ صباحًا."
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T010100Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T200600Z
+    - ID: "48c0fbc4-9114-47be-a8c8-bef8efdb309e"
+      Hint: AddressText
+      Value: Katameya, east Cairo (illustrative pickup)
+    - ID: "519b1518-29ac-4470-a433-3b31672f4c62"
+      Hint: Title
+      Value: "Shuttle stop: Katameya"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Illustrative campus shuttle pickup in Katameya, about 10 km from campus in a straight line.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0eca8e7b-9824-4f58-86e4-c55df42d1460"
+    - ID: "b5f35bb4-7613-40ff-810e-8cabf59b5079"
+      Hint: WorkingSystem
+      Value: "Departs 6:45 and 7:45"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T165412Z
+    - ID: "fd55f454-c6ec-426a-968a-a66109b89284"
+      Hint: CardLink
+      Value: |
+        <link linktype="external" url="https://www.google.com/maps/search/?api=1&amp;query=29.9910%2C31.4050" text="View demo pickup on map" />

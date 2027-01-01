@@ -1,0 +1,91 @@
+﻿---
+ID: "b73b14a0-38f8-4f2a-a6c7-cb6a95752272"
+Parent: "f6ccb21a-43bd-47c4-9663-27266cdd7779"
+Template: "00b5d5f3-55e7-46d4-993e-485f8bae2489"
+Path: /sitecore/content/CHU/chu/Home/Programs/BA in Digital Media
+SharedFields:
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{1D221234-4B96-4B5F-A9D6-FBD4B0260284}" />
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "cc16ab9c-4c82-492c-8175-83e5bc8e9a1b"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: |
+    <r xmlns:p="p" xmlns:s="s"
+      p:p="1">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+        <r
+          uid="{B2A56366-962E-49E1-94F7-D4015EFA9C5C}"
+          p:before="*"
+          s:ds="2ce59465-6106-4942-878c-3ec428b5408c"
+          s:id="{FF529388-D53A-4A34-941D-2DA3B2B6F5FF}"
+          s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7B4F1478F7-B6DA-4907-8055-B97EAED66E09%7D&amp;Styles&amp;CSSStyles&amp;Include in schema"
+          s:ph="headless-main" />
+        <r
+          uid="{4AF3F895-DCA0-4319-9EA1-CFA77D18B7C3}"
+          p:after="*[1=2]"
+          s:ds="local:/Data/Text 1"
+          s:id="{B89D06C3-308D-465C-95F3-A5F4EB67C23A}"
+          s:par="Field&amp;HeadingDictionaryKey&amp;GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1&amp;Include in schema"
+          s:ph="headless-main" />
+      </d>
+    </r>
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{4AF3F895-DCA0-4319-9EA1-CFA77D18B7C3}">
+              <p:d />
+            </r>
+            <r
+              uid="{984305E8-211F-4442-85C5-F656A67E5418}"
+              p:after="*[1=2]"
+              s:ds="2ce59465-6106-4942-878c-3ec428b5408c"
+              s:id="{49B1D604-D6EF-4196-90D3-5260DA0C1229}"
+              s:par="ShowDivider=1&amp;GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7BD466EAEE-C09C-49C8-AE67-BEC630A1F210%7D&amp;Styles&amp;CSSStyles&amp;Include in schema"
+              s:ph="headless-main" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20270101T093327Z
+    - ID: "396bc1c4-a4a5-4e7d-85c6-6157c189db16"
+      Hint: Title
+      Value: BA in Digital Media
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: BA in Digital Media
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\roaa.m.lotfy@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\roaa.m.lotfy@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "cd8c4d3a-cbea-41dd-835f-e2be6ef3301e"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\roaa.m.lotfy@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T110123Z

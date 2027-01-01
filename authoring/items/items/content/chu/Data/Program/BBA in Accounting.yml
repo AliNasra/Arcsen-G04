@@ -1,0 +1,118 @@
+﻿---
+ID: "01269314-1c64-4939-af30-df8c3232ffff"
+Parent: "eb7e30e3-986e-4530-83ae-0e516e6d68b8"
+Template: "6d4c50a6-033e-448d-bbd0-977f813381e6"
+Path: /sitecore/content/CHU/chu/Data/Program/BBA in Accounting
+SharedFields:
+- ID: "28b016b3-391a-4158-b553-254e7e627000"
+  Hint: StudyMode
+  Value: "{2120E560-6309-4E06-A206-AEFBAC70CC42}"
+- ID: "4a1a2d3d-c4b0-4970-9e0d-73d1501c8554"
+  Hint: InstructionLanguage
+  Value: "{1E6ED926-1425-4948-A2D8-20E73195D852}"
+- ID: "73456a35-f226-4ecf-9006-b20611d48881"
+  Hint: DurationYears
+  Value: 4
+- ID: "98b8b311-07ca-4ccb-a9fa-cc8e3b09bdbf"
+  Hint: DegreeLevel
+  Value: "{D3952C1A-8061-4156-9245-CC2F32AD3901}"
+- ID: "b49d6e22-f43f-44b2-98b2-8e0a85ae4c76"
+  Hint: TuitionFeesEGP
+  Value: 57500
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "bc9c15b8-f103-4018-8492-82eca5fd3c82"
+- ID: "e4b6af67-5996-4a5e-a332-d7a3aa639f5b"
+  Hint: Faculty
+  Value: "{369FEF2D-E1D6-4F5B-93F2-BA2C10D25E2E}"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0c0b0ed2-906b-439f-8343-294cffdab972"
+      Hint: EntryRequirements
+      Value: |
+        <p>جهّز شهادة الثانوية العامة أو ما يعادلها، وبيان الدرجات، والرقم القومي أو جواز السفر، وشهادة الميلاد. احتفظ بالأصول للقيد، وراجع الشعب المقبولة وقواعد التصديق والترجمة وأي اختبار للإنجليزي أو المهارات العددية.</p><p><a href="https://knowledge.bue.edu.eg/knowledge/admission-requirements">دليل القبول بالجامعة البريطانية في مصر</a> مرجع للمقارنة. الحد الأدنى والاختبارات في CHU محتاجين تأكيد منفصل.</p>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T103314Z
+    - ID: "324edf54-6a5a-4d19-a393-6ff0d58d26f9"
+      Hint: Program Description
+      Value: |
+        <p>اتعلم إزاي المعاملات بتتحوّل لقوائم مالية وإزاي القوائم دي بتدعم القرارات. المحاسبة المالية تشرح دورة إعداد التقارير، والمحاسبة الإدارية بتطبّق تحليل التكاليف والموازنات على اختيارات التشغيل. الدراسة بدوام كامل من خلال المحاضرات والمسائل والجداول الإلكترونية وحالات الأعمال.</p><p>هتقدر تعدّ القوائم وتفسّرها، وتشرح فروق التكاليف والموازنة، وتقارن البدائل، وتحدد إزاي الرقابة الداخلية تقلّل مخاطر التقارير.</p><p><strong>رسوم سنوية توضيحية: ٥٧٬٥٠٠ جنيه مصري.</strong> تقدير مبني على متوسط رسوم برامج أعمال في <a href="https://www.nmu.edu.eg/en/students/tuition-fees">جامعة المنصورة الجديدة</a> و<a href="https://www.gu.edu.eg/administrative-sciences/business-information-systems-dual-degree/">جامعة الجلالة</a> لعام ٢٠٢٦–٢٠٢٧، مش رسوم معتمدة في CHU.</p>
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: ادرس إعداد التقارير المالية وتحليل التكاليف وأساسيات المراجعة.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b4858caf-7e32-4e84-8920-9e36c180df81"
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: تعلّم إعداد القوائم المالية وتفسيرها وتقييم الرقابة الداخلية.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235539Z
+    - ID: "f37f9ef7-fc43-4579-977d-90e19ccdc25e"
+      Hint: Title
+      Value: بكالوريوس إدارة الأعمال في المحاسبة
+    - ID: "f9eab4bf-33bf-41fe-b20f-762c5a7f152d"
+      Hint: Intake
+      Value: "موعد الالتحاق التوضيحي: الفصل الدراسي الخريفي."
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0c0b0ed2-906b-439f-8343-294cffdab972"
+      Hint: EntryRequirements
+      Value: |
+        <p>Gather your Egyptian secondary certificate or recognized equivalent, grade statement, ID or passport, and birth certificate. Keep originals for final registration. Confirm the eligible certificate tracks, authentication and translation rules, and any English or quantitative assessment required for the intake.</p><p>Compare the <a href="https://knowledge.bue.edu.eg/knowledge/admission-requirements">British University in Egypt’s admissions guidance</a>. CHU’s cutoff and tests require separate confirmation.</p>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T101250Z
+    - ID: "324edf54-6a5a-4d19-a393-6ff0d58d26f9"
+      Hint: Program Description
+      Value: |
+        <p>Learn how transactions become financial statements and how those statements inform decisions. Financial Accounting introduces the reporting cycle, while Managerial Accounting applies cost analysis and budgets to operating choices. Full-time instruction includes lectures, worked problems, spreadsheet exercises and business cases.</p><p>You’ll learn to prepare and interpret statements, explain cost and budget variances, compare business options and identify where internal controls can reduce reporting risk.</p><p><strong>Illustrative annual tuition: EGP 57,500.</strong> A comparison based on the rounded mean of 2026–27 business fees at <a href="https://www.nmu.edu.eg/en/students/tuition-fees">New Mansoura University</a> and <a href="https://www.gu.edu.eg/administrative-sciences/business-information-systems-dual-degree/">Galala University</a>, not an approved CHU fee.</p>
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Study financial reporting, cost analysis, and audit fundamentals.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "987338e2-aadf-4c16-8ceb-4645f29de322"
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: Learn to prepare and interpret financial statements and assess internal controls.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235525Z
+    - ID: "f37f9ef7-fc43-4579-977d-90e19ccdc25e"
+      Hint: Title
+      Value: BBA in Accounting
+    - ID: "f9eab4bf-33bf-41fe-b20f-762c5a7f152d"
+      Hint: Intake
+      Value: "Sample intake: fall semester."

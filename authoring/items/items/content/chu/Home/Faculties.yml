@@ -1,0 +1,91 @@
+﻿---
+ID: "141a841b-84ea-4bfe-85d8-bb17b11521e3"
+Parent: "51179d21-0732-4a5e-9664-d1cd2c89c90e"
+Template: "b852829a-ac3d-4b37-a73e-02db2fc5f3a1"
+Path: /sitecore/content/CHU/chu/Home/Faculties
+SharedFields:
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{6E3F3BAA-1A4D-47E9-8ABB-48A55D94A5CD}" />
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "7a0096a5-7d87-4b4e-8f6b-c665286d8b37"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: |
+    <r xmlns:p="p" xmlns:s="s"
+      p:p="1">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+        <r
+          uid="{29110E99-3F08-4D40-9F14-C61C78496CE0}"
+          p:before="*"
+          s:ds="local:/Data/Faculties Hero Banner"
+          s:id="{FF529388-D53A-4A34-941D-2DA3B2B6F5FF}"
+          s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7BB1C23809-9F0F-4E5B-B7AB-A574A1F887D5%7D&amp;Styles&amp;CSSStyles&amp;Include in schema"
+          s:ph="headless-main" />
+        <r
+          uid="{65A4FC14-9A48-4099-B525-021BB4A739DB}"
+          p:after="*[1=2]"
+          s:ds="{1D1DF79F-3ABB-405C-81BB-9D1C07A1F1B0}"
+          s:id="{E43450DA-DEA2-4653-99EF-23E44A599C29}"
+          s:par="ShowSearch&amp;ShowFilters&amp;GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;CSSStyles&amp;Include in schema"
+          s:ph="headless-main" />
+      </d>
+    </r>
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20270101T081635Z
+    - ID: "396bc1c4-a4a5-4e7d-85c6-6157c189db16"
+      Hint: Title
+      Value: الكليات
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "7d1a4af5-24e8-4ea0-ac0b-66a5b533dba0"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T081642Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261231T142513Z
+    - ID: "396bc1c4-a4a5-4e7d-85c6-6157c189db16"
+      Hint: Title
+      Value: Faculties
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Faculties
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "1a764706-d43e-4d0d-a89e-89fdc17f6adb"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T095443Z

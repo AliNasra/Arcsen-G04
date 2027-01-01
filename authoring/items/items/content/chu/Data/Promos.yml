@@ -3,6 +3,13 @@ ID: "0d438b07-3e96-49a7-abc2-4bf000b6ad6c"
 Parent: "8b14982d-9c82-4d5d-b41a-892d4f8bea1b"
 Template: "8fe7f8dc-cb5d-42c2-99f8-76608c243f10"
 Path: /sitecore/content/CHU/chu/Data/Promos
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 1200
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "b479e102-6f1a-49dd-9a71-0e22e3789d3e"
 Languages:
 - Language: en
   Versions:
@@ -21,11 +28,11 @@ Languages:
         sitecore\ali.nasra1894@gmail.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "12b2e7f5-6821-404a-83c5-4ee8eb25a679"
+      Value: "1e84d518-89e1-48ca-9e63-83ddce68db6f"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\ali.nasra1894@gmail.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20261221T104013Z
+      Value: 20261228T010011Z

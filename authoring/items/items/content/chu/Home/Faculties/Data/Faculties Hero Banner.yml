@@ -1,0 +1,74 @@
+﻿---
+ID: "cde96e98-acee-4760-a245-e636b46c22dc"
+Parent: "d72d4939-5dd4-400a-abfc-2aea4316ce9b"
+Template: "e280dd41-4b0a-448e-9dfd-0bd0d7d2355d"
+Path: /sitecore/content/CHU/chu/Home/Faculties/Data/Faculties Hero Banner
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20270101T095640Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "e6b1e545-f827-43fd-bb45-e10340307b2b"
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: لكل كلية معاملها الخاصة، وطاقمها الأكاديمي، وشركاؤها من قطاع الصناعة.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T095746Z
+    - ID: "f9315ff0-9a38-4030-b2bb-a3f3b9f4fb90"
+      Hint: Title
+      Value: الكليات
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20270101T095431Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "ba574f43-b355-45c6-aad9-27bf5a976a35"
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: Each faculty has its own labs, staff and industry partners.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T095607Z
+    - ID: "f9315ff0-9a38-4030-b2bb-a3f3b9f4fb90"
+      Hint: Title
+      Value: Faculties

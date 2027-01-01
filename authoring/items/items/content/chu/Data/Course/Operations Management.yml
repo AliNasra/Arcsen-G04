@@ -1,0 +1,87 @@
+﻿---
+ID: "69bb7cc5-2dc9-4b0a-9177-dcc88b39c6c5"
+Parent: "6a5ae340-1024-4d66-a7a9-0707728a1915"
+Template: "1689e750-4fe3-487e-872c-ab054145c590"
+Path: /sitecore/content/CHU/chu/Data/Course/Operations Management
+SharedFields:
+- ID: "52833d2e-ffaf-4bea-bc7a-e636cdb76f44"
+  Hint: OfferedBy
+  Value: "{AE151671-3F2C-4F77-BF55-7F8904D38433}"
+- ID: "aa901562-a703-4bab-b481-3a43ff47ca1c"
+  Hint: CreditHours
+  Value: 3
+- ID: "ba6e60dd-94e2-4e98-9411-db77ae2c3f2a"
+  Hint: CourseCode
+  Value: "MGT-230"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "961bccf3-7b07-48f4-857e-28a7f65c3598"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T104803Z
+    - ID: "48cf041d-9088-459c-9048-d673d6529e7c"
+      Hint: Description
+      Value: "<p>ادرس إزاي المؤسسات بتوازن بين الطلب والطاقة التشغيلية والمخزون وجودة الخدمة. اشتغل على حالات عملية توضّح أثر الجدولة وقرارات المخزون على الانتظار والتكاليف وانتظام الخدمة.</p><p><strong>نواتج التعلّم:</strong> تحدد قيود الطاقة، وتقارن بدائل الجدولة والمخزون، وتقترح تحسين مبني على افتراضات ومؤشرات أداء واضحة.</p><p><strong>تقييم توضيحي:</strong> تمارين كمية، وحالة عن تشغيل الخدمات، وامتحان تحريري. التوصيف المعتمد بيحدد الدرجات.</p>"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: استخدم نماذج الطاقة الاستيعابية والمخزون والجدولة لتحسين تقديم الخدمات.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "3324a5f5-8d5d-4e8f-b632-07a53daca87b"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "bf6533d8-e04d-4467-a591-f8ec329aec09"
+      Hint: Title
+      Value: إدارة العمليات
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235101Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T102330Z
+    - ID: "48cf041d-9088-459c-9048-d673d6529e7c"
+      Hint: Description
+      Value: "<p>Study how organizations balance demand, capacity, inventory and service quality. Use practical cases to see how scheduling or stock decisions affect waiting time, costs and the reliability of a service.</p><p><strong>Learning outcomes:</strong> Identify capacity constraints, compare scheduling and inventory options and recommend a change supported by assumptions and performance measures.</p><p><strong>Illustrative assessment:</strong> Quantitative exercises, a service operations case and a written exam. The approved syllabus sets grade weights.</p>"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Use capacity, inventory, and scheduling models to improve service operations.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "d9faeeea-b359-4a63-a749-5de30502161c"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "bf6533d8-e04d-4467-a591-f8ec329aec09"
+      Hint: Title
+      Value: Operations Management
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235048Z

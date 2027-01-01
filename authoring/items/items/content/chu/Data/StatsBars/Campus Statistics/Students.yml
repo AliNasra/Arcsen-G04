@@ -1,0 +1,68 @@
+﻿---
+ID: "357bf60c-cdcc-4471-a757-6b66fe33c572"
+Parent: "3a8b2b9f-012f-4191-bbe4-111be59e8627"
+Template: "b8e30566-c808-41c5-aa14-e2ddb748483b"
+Path: /sitecore/content/CHU/chu/Data/StatsBars/Campus Statistics/Students
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0d151f17-b687-48aa-97a4-1b1f768f0793"
+      Hint: Value
+      Value: 220
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20270101T010040Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "6f1c28e5-9100-44e3-913d-9377fc99eae8"
+      Hint: Label
+      Value: عدد الطلاب (رقم توضيحي)
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0ba9eb8c-00bd-4aeb-9fc7-07a093dda577"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T010052Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0d151f17-b687-48aa-97a4-1b1f768f0793"
+      Hint: Value
+      Value: 220
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T144036Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "6f1c28e5-9100-44e3-913d-9377fc99eae8"
+      Hint: Label
+      Value: Students (demo figure)
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "26590dd0-fade-42c1-9e9d-badf9c78ddb9"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T003811Z

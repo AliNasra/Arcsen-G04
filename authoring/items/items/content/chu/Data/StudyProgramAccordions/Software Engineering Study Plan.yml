@@ -1,0 +1,26 @@
+﻿---
+ID: "909e9fe6-1ac5-4ede-b420-c443bc024362"
+Parent: "9999c748-7c8d-4eca-9b08-f828d0c1dc96"
+Template: "a5e52b4f-3ec5-4030-803b-e141db7403a0"
+Path: /sitecore/content/CHU/chu/Data/StudyProgramAccordions/Software Engineering Study Plan
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261230T003109Z
+    - ID: "38e97a57-f953-45da-a347-8da3bda10ca9"
+      Hint: Title
+      Value: Study plan
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c287a05b-836c-48e1-8eab-8e43f7f27fb1"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261230T003125Z

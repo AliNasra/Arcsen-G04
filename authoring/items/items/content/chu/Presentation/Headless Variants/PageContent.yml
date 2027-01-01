@@ -8,9 +8,12 @@ SharedFields:
 - ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
   Hint: __Icon
   Value: Office/32x32/scroll.png
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 600
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-  Value: "ebd4b6fc-bb58-4287-b21a-a9b5cde39e67"
+  Value: "0973dcf5-fba6-4dac-bbe8-d4ee30f112ac"
 - ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
   Hint: __Originator
   Value: "{01E7C00F-89F4-4D2F-AEDF-F79DB531842E}"
@@ -39,11 +42,11 @@ Languages:
         sitecore\ali.nasra1894@gmail.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "ace8e10d-8384-4cbd-a4ef-6a73b1d0d613"
+      Value: "a2906bfa-2db7-413c-a2e5-9ed2d058b14e"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\ali.nasra1894@gmail.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20261221T104013Z
+      Value: 20261227T215940Z

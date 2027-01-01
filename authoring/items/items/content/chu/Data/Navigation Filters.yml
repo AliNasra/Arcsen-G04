@@ -3,6 +3,13 @@ ID: "b06c1398-3c3c-4112-b7d4-117c7e10aa66"
 Parent: "8b14982d-9c82-4d5d-b41a-892d4f8bea1b"
 Template: "9c2d0fdf-4daf-4494-bde7-f857f1924825"
 Path: /sitecore/content/CHU/chu/Data/Navigation Filters
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 1100
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "809aa8c9-26cd-4ddf-9069-47b604ade17a"
 Languages:
 - Language: en
   Versions:
@@ -21,11 +28,11 @@ Languages:
         sitecore\ali.nasra1894@gmail.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "72a871f0-060e-43e9-b1a6-0831ebc63c6f"
+      Value: "e36a6008-2b73-4151-9895-f9b7d5f27916"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\ali.nasra1894@gmail.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20261221T104010Z
+      Value: 20261228T010011Z

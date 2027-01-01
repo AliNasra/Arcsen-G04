@@ -1,0 +1,70 @@
+﻿---
+ID: "e23bd152-cfc8-4a69-a006-5176012c9a50"
+Parent: "677ac4d6-c16d-4bfa-ba2d-1062c56abcd0"
+Template: "b3f2b594-7bb0-4eeb-88a0-fb2b438f2c70"
+Path: /sitecore/content/CHU/chu/Data/Global/NavigationBar/News and events
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261229T084141Z
+    - ID: "333a71e9-6afd-4ddf-b590-37ac59eaf7b8"
+      Hint: Link
+      Value: |
+        <link text="الأخبار والفعاليات" linktype="external" url="/news" anchor="" target="" />
+    - ID: "4a4cd69e-c434-419b-a4d5-6327839bd992"
+      Hint: Label
+      Value: الأخبار والفعاليات
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "cb4f5af6-878d-462f-b46f-87517e518c35"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261229T084156Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261229T084217Z
+    - ID: "333a71e9-6afd-4ddf-b590-37ac59eaf7b8"
+      Hint: Link
+      Value: |
+        <link text="News and events" linktype="external" url="/news" anchor="" target="" />
+    - ID: "4a4cd69e-c434-419b-a4d5-6327839bd992"
+      Hint: Label
+      Value: News and events
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "429aae44-ebc0-4db1-963d-ee3ac614deca"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261229T084230Z

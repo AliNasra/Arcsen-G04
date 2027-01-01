@@ -1,0 +1,30 @@
+﻿---
+ID: "1d1df79f-3abb-405c-81bb-9d1c07a1f1b0"
+Parent: "8b14982d-9c82-4d5d-b41a-892d4f8bea1b"
+Template: "666ca4b7-ba0e-484c-9261-265fa32a9e54"
+Path: /sitecore/content/CHU/chu/Data/Faculty
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "6ecd1acf-d1b2-4e1b-a1f8-273afb3a30ef"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261222T205107Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c3fe1bea-6ec4-4c14-93ab-64364574b8f7"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261228T010010Z

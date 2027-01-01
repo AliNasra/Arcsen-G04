@@ -1,0 +1,38 @@
+﻿---
+ID: "c9799fc4-ce4b-4e38-87e6-91af523e6a76"
+Parent: "7ce42cdb-0d67-4700-ae5f-cc93cdedf29d"
+Template: "7ce42cdb-0d67-4700-ae5f-cc93cdedf29d"
+Path: /sitecore/templates/Project/CHU/Component Templates/CardGallery/CardGallery Folder/__Standard Values
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: "{7CE42CDB-0D67-4700-AE5F-CC93CDEDF29D}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "38bf6225-0df1-4a15-9727-20f99ae88096"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261227T205546Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "e8c6ae5a-63c8-4da1-b2c5-baa8fed09b5b"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261227T213851Z

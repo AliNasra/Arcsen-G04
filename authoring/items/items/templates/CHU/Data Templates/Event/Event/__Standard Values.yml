@@ -1,0 +1,26 @@
+﻿---
+ID: "1437b04a-1353-4886-ab6a-6e00f3c2cacb"
+Parent: "beafa3a4-a99c-4d83-b626-03a315278e3e"
+Template: "beafa3a4-a99c-4d83-b626-03a315278e3e"
+Path: /sitecore/templates/Project/CHU/Data Templates/Event/Event/__Standard Values
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261222T230304Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "58930262-5405-4486-8dd6-51fae2ecc0b4"
+    - ID: "b2d4c27b-8dab-4be5-9ee3-6d4c513efb32"
+      Hint: Title
+      Value: $name
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261228T004953Z

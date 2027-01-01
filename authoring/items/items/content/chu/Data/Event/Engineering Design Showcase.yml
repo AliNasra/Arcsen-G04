@@ -1,0 +1,84 @@
+﻿---
+ID: "a508cdc8-1971-4c5a-ba3d-d13bf480affb"
+Parent: "f935c8d9-d138-439d-854a-e2ef9f9311b2"
+Template: "beafa3a4-a99c-4d83-b626-03a315278e3e"
+Path: /sitecore/content/CHU/chu/Data/Event/Engineering Design Showcase
+SharedFields:
+- ID: "0e8a41c1-b9a1-41d6-b10b-76b254081ee9"
+  Hint: EventDate
+  Value: 20270408T090000Z
+- ID: "403758bc-9b32-4690-bdee-6cbff2fbb60c"
+  Hint: Organizer
+  Value: "{AF50DBEF-0F28-4DF6-9BD4-D8CC7768F3D6}"
+- ID: "cb10c0f8-63f2-4c8b-9810-9c0aa87ea7e1"
+  Hint: IsFeatured
+  Value: 0
+- ID: "cbe09893-6e29-4939-83d7-ef27b7623051"
+  Hint: Tag
+  Value: "{AC63BB1F-6F30-4426-B3FF-B62CDF079921}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "1c8c4ac6-0d53-476f-b4b3-e517879480ea"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T103904Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: تعرض فرق الطلاب نماذجها الأولية وتناقش قرارات التصميم.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "baacc0f4-4549-44d8-939f-ef25a865144b"
+    - ID: "b2d4c27b-8dab-4be5-9ee3-6d4c513efb32"
+      Hint: Title
+      Value: معرض التصميم الهندسي
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261228T105704Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T101719Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Student teams present prototypes and discuss their design choices.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "41890be2-0f08-4e40-859d-84c07e9412f3"
+    - ID: "b2d4c27b-8dab-4be5-9ee3-6d4c513efb32"
+      Hint: Title
+      Value: Engineering Design Showcase
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T175220Z

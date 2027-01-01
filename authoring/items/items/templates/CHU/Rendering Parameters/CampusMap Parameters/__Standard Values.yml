@@ -1,0 +1,38 @@
+﻿---
+ID: "d0b97725-7632-409f-8b2f-a732ff38c726"
+Parent: "60993f51-68fb-48cd-8024-84f8f2541eb2"
+Template: "60993f51-68fb-48cd-8024-84f8f2541eb2"
+Path: /sitecore/templates/Project/CHU/Rendering Parameters/CampusMap Parameters/__Standard Values
+SharedFields:
+- ID: "33faa90f-0977-4b47-89f6-74fd6b08f16d"
+  Hint: DefaultZoom
+  Value: 12
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "30aca03f-d07f-4e95-b990-018d8f0a682d"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T195547Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "d20975df-72ae-4b19-8600-1ab31c2a4da6"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261228T195612Z

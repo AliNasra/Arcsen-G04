@@ -1,0 +1,75 @@
+﻿---
+ID: "37f347dd-7ad3-4a0e-bdc5-18a3997bd6e3"
+Parent: "3a8b2b9f-012f-4191-bbe4-111be59e8627"
+Template: "b8e30566-c808-41c5-aa14-e2ddb748483b"
+Path: /sitecore/content/CHU/chu/Data/StatsBars/Campus Statistics/Shuttle Routes
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "f2589f60-d1a7-4932-8e58-81e197ca0729"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0d151f17-b687-48aa-97a4-1b1f768f0793"
+      Hint: Value
+      Value: 2
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20270101T010051Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "6f1c28e5-9100-44e3-913d-9377fc99eae8"
+      Hint: Label
+      Value: عدد خطوط الحافلات الجامعية (رقم توضيحي)
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a9a19b52-0ba6-4b74-a9b4-a80df19f7746"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T010100Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0d151f17-b687-48aa-97a4-1b1f768f0793"
+      Hint: Value
+      Value: 2
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T144130Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "6f1c28e5-9100-44e3-913d-9377fc99eae8"
+      Hint: Label
+      Value: Shuttle routes (demo figure)
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "97e6e8a1-6265-4496-b53c-69ea95fe866a"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T003811Z

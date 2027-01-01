@@ -1,0 +1,100 @@
+﻿---
+ID: "d539b717-6b28-42c9-aced-5559143f824d"
+Parent: "c2cdcd09-b744-4de6-8e77-004af85c4152"
+Template: "5ce4dc84-35f4-4ada-b0e1-10d7261da56c"
+Path: /sitecore/content/CHU/chu/Data/Site/Shuttle stop Heliopolis
+SharedFields:
+- ID: "1f998ff9-f9eb-4361-9399-b09a8ab5d142"
+  Hint: Tag
+  Value: "{60E6D3C0-57AC-4080-BA37-E56112DDDBA0}"
+- ID: "32ad287a-af12-4898-acf2-10ead7a4c0fb"
+  Hint: Longitude
+  Value: 31.4910
+- ID: "4293dbe7-0b1f-4310-931f-0f9a39e0dbd9"
+  Hint: Latitude
+  Value: 30.0560
+- ID: "7727107d-632b-4090-a7d1-c3fcc5d047f7"
+  Hint: Phone
+  Value: +20 2 2615 0002
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "552529f3-eee1-4075-84b8-7b66d7db7fac"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20270101T010051Z
+    - ID: "48c0fbc4-9114-47be-a8c8-bef8efdb309e"
+      Hint: AddressText
+      Value: الرحاب، القاهرة الجديدة
+    - ID: "519b1518-29ac-4470-a433-3b31672f4c62"
+      Hint: Title
+      Value: "محطة الحافلة الجامعية: الرحاب"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: نقطة ركوب توضيحية في الرحاب، على بُعد حوالي ٤ كم من الحرم في خط مستقيم.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b5910ced-ff9f-4020-8baf-f1863cbd5868"
+    - ID: "b5f35bb4-7613-40ff-810e-8cabf59b5079"
+      Hint: WorkingSystem
+      Value: "مواعيد انطلاق توضيحية: ٧:٠٠ و٨:٠٠ صباحًا."
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T010100Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T200519Z
+    - ID: "48c0fbc4-9114-47be-a8c8-bef8efdb309e"
+      Hint: AddressText
+      Value: Al Rehab, New Cairo (illustrative pickup)
+    - ID: "519b1518-29ac-4470-a433-3b31672f4c62"
+      Hint: Title
+      Value: "Shuttle stop: Al Rehab"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Illustrative campus shuttle pickup in Al Rehab, about 4 km from campus in a straight line.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "095f340b-c3e8-4e96-afd3-6af75c9ef3c2"
+    - ID: "b5f35bb4-7613-40ff-810e-8cabf59b5079"
+      Hint: WorkingSystem
+      Value: "Departs 7:00 and 8:00"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T165405Z
+    - ID: "fd55f454-c6ec-426a-968a-a66109b89284"
+      Hint: CardLink
+      Value: |
+        <link linktype="external" url="https://www.google.com/maps/search/?api=1&amp;query=30.0560%2C31.4910" text="View demo pickup on map" />

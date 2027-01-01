@@ -1,0 +1,111 @@
+﻿---
+ID: "af50dbef-0f28-4df6-9bd4-d8cc7768f3d6"
+Parent: "1d1df79f-3abb-405c-81bb-9d1c07a1f1b0"
+Template: "f06f3b1a-3a5d-4a75-b631-e1624afa833c"
+Path: /sitecore/content/CHU/chu/Data/Faculty/Faculty of Engineering
+SharedFields:
+- ID: "3440c288-d646-4072-98fe-acb31027bd16"
+  Hint: Tag
+  Value: "{9C17BF92-B50D-4E53-B429-D7D259FB5B4B}"
+- ID: "59cd668a-56f3-4f61-964a-54dc8a37f5f2"
+  Hint: IndustryPartners
+  Value: 6
+- ID: "da853af9-7df2-4255-a90a-fe7f4a4ba15b"
+  Hint: StudentNumber
+  Value: 48
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "0b11f43a-7a5e-42ae-8af5-6c2fa0400f4d"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0e888387-08b1-4a60-94f4-f7443a0d3d57"
+      Hint: Title
+      Value: كلية الهندسة
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T103125Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "561b5dfa-734b-4cb3-885d-159ba4a29a67"
+      Hint: TeachingStaff
+      Value: 12
+    - ID: "573f2e0a-af58-4b6f-9504-2930f329e1d8"
+      Hint: Careers
+      Value: <ul><li><strong>تصميم المنشآت والبنية التحتية</strong><p>تبدأ بإعداد الحسابات والرسومات ومراجعتها، ثم تتولّى أجزاء أكبر من التصميم مع الخبرة واستيفاء المتطلبات المهنية. من جهات العمل المكاتب الاستشارية وشركات البنية التحتية.</p></li><li><strong>هندسة المواقع والإنشاءات</strong><p>تبدأ بمراجعة المواد وسجلات الموقع ومطابقة التنفيذ للرسومات، ثم تنتقل لتنسيق المشروعات مع المقاولين أو المطورين أو مكاتب الإشراف.</p></li><li><strong>الأنظمة الكهربائية والتحكم الآلي</strong><p>تبدأ في الاختبارات والتشغيل أو دعم أنظمة التحكم، ثم تتجه لتصميم الأنظمة أو دمجها لدى شركات المرافق وموردي المعدات والمصانع.</p></li></ul>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5e278212-7799-4c34-8d80-28503b4267c1"
+      Hint: DeanMessage
+      Value: <blockquote><p>أهلًا بيكم في كلية الهندسة. النموذج بيفيدنا لما يساعدنا نفهم اللي بيحصل على أرض الواقع. ممكن كمرة تنحني أكتر من المتوقع، أو دائرة كهربائية تستجيب بطريقة غير اللي ظهرت في المحاكاة. في المعامل ومشروعات التصميم هتتعلموا تدرسوا سبب الفرق، وتوثّقوا افتراضاتكم، وتاخدوا قرارات تقدروا تشرحوا أسبابها. الدقة دي مهمة سواء بتصمّموا منشأ أو بتختبروا نظام تحكم.</p></blockquote><p>— د. عمر عبد الهادي، عميد كلية الهندسة</p>
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: ادرس المنشآت والمواد والدوائر الكهربائية وأنظمة التحكم.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c375361a-87ff-4b32-b975-7d865c9ef753"
+    - ID: "8ed986ad-edc7-4cbc-b213-520e65414de5"
+      Hint: Departments
+      Value: <ul><li><strong>الهندسة المدنية</strong><p>تدرس توزيع الأحمال على المنشآت وأداء مواد البناء وطرق تقييم تصميمات البنية التحتية، وتقارن الحسابات بالقياسات المعملية.</p></li><li><strong>الهندسة الكهربائية</strong><p>تحلّل الدوائر وأنظمة التحكم بالتغذية الراجعة، وتصمّم دوائر منطق رقمي وتختبرها، وتستخدم القياسات لتفسير الفرق بين النموذج والنتيجة العملية.</p></li></ul>
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: طبّق مبادئ الهندسة المدنية والكهربائية في المعامل ومشروعات التصميم.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T011128Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0e888387-08b1-4a60-94f4-f7443a0d3d57"
+      Hint: Title
+      Value: Faculty of Engineering
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T101007Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "561b5dfa-734b-4cb3-885d-159ba4a29a67"
+      Hint: TeachingStaff
+      Value: 12
+    - ID: "573f2e0a-af58-4b6f-9504-2930f329e1d8"
+      Hint: Careers
+      Value: <ul><li><strong>Structural and infrastructure design</strong><p>Begin with calculations, drawings and design checks, then take on larger design packages as experience and professional requirements allow. Potential employers include design consultancies and infrastructure firms.</p></li><li><strong>Construction and site engineering</strong><p>Start by checking materials, site records and work against drawings, then move toward project coordination. Look to contractors, developers and engineering supervision firms.</p></li><li><strong>Electrical systems and automation</strong><p>Begin in testing, commissioning or controls support and progress to system design or integration. Potential employers include utilities, equipment suppliers and industrial plants.</p></li></ul>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5e278212-7799-4c34-8d80-28503b4267c1"
+      Hint: DeanMessage
+      Value: "<blockquote><p>Welcome to the Faculty of Engineering. A model is useful when it helps you explain what happens in the real world. A beam can deflect more than expected, or a circuit can respond differently from the simulation. In our labs and design projects, you will learn to investigate those gaps, document your assumptions and make choices you can justify. That care matters whether you are designing a structure or testing a control system.</p></blockquote><p>— Dr. Omar Abdel-Hadi, Dean of Engineering</p>"
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Study structures, materials, circuits, and control systems.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "81f2465c-71bb-48cb-a47c-f951903ea6eb"
+    - ID: "8ed986ad-edc7-4cbc-b213-520e65414de5"
+      Hint: Departments
+      Value: <ul><li><strong>Civil Engineering</strong><p>Study how loads move through structures, how materials perform and how engineers evaluate infrastructure designs. Compare calculations with laboratory observations.</p></li><li><strong>Electrical Engineering</strong><p>Analyze circuits and feedback systems, build and test digital logic, and use measurements to explain why a circuit behaves differently from a model.</p></li></ul>
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: Apply civil and electrical engineering principles in laboratories and design projects.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T011057Z

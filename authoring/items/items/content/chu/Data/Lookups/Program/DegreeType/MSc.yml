@@ -1,0 +1,64 @@
+﻿---
+ID: "6c4584ce-b643-4fd7-81ca-79693bdb3288"
+Parent: "9943e32f-d437-4d12-83e7-22acfe7eeb1b"
+Template: "bb50d9dd-5b24-423c-9e52-b70f18ef848a"
+Path: /sitecore/content/CHU/chu/Data/Lookups/Program/DegreeType/MSc
+SharedFields:
+- ID: "501f10aa-c47e-4842-8199-7981894ab157"
+  Hint: Key
+  Value: MSc
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 600
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "577febc1-7e99-4bad-a252-ae95378b51ab"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261222T205223Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "03ea6133-90cd-4970-9623-c74686883707"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261222T210339Z
+    - ID: "e98c771b-7273-4601-b7c8-12eec274033f"
+      Hint: Label
+      Value: ماجستير
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261222T194800Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b93e4ab0-185c-41b9-9505-3f9305341a8a"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261222T202751Z
+    - ID: "e98c771b-7273-4601-b7c8-12eec274033f"
+      Hint: Label
+      Value: MSc

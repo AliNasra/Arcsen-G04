@@ -1,0 +1,61 @@
+﻿---
+ID: "d563c518-5b5c-4382-9be3-5cbec8ad4e1a"
+Parent: "5c0a4d04-6438-49e7-90c0-9d0f9dd01235"
+Template: "bb50d9dd-5b24-423c-9e52-b70f18ef848a"
+Path: "/sitecore/content/CHU/chu/Data/Lookups/Program/StudyMode/Part-Time"
+SharedFields:
+- ID: "501f10aa-c47e-4842-8199-7981894ab157"
+  Hint: Key
+  Value: "Part-Time"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "d280b97e-0e93-4c21-b08c-700244098085"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261222T205358Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "e5df038e-da77-4c27-8d2b-a6a71dd1eec3"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261222T210618Z
+    - ID: "e98c771b-7273-4601-b7c8-12eec274033f"
+      Hint: Label
+      Value: دوام جزئي
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261222T200702Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "ce3defd9-8b1f-448b-9b5e-df451a6bc67e"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261222T204414Z
+    - ID: "e98c771b-7273-4601-b7c8-12eec274033f"
+      Hint: Label
+      Value: Part time

@@ -1,0 +1,26 @@
+﻿---
+ID: "8921a9af-71da-48ef-97ce-392fc8e4eb86"
+Parent: "1142ef7e-ead1-4e6b-96fe-424287ca1728"
+Template: "dba9c58a-f6e9-40bd-9bda-a77cc9b70379"
+Path: /sitecore/content/CHU/chu/Data/FAQs/Admissions FAQ/Fees and scholarships
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261229T112535Z
+    - ID: "557afba0-99a0-4099-a5fa-542f9ba86be0"
+      Hint: Title
+      Value: Fees and scholarships
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "28c87ffe-cc82-414b-b984-e4b1415b4e37"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261229T112556Z

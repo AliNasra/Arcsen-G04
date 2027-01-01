@@ -1,0 +1,85 @@
+﻿---
+ID: "b63747f0-1e7a-4fd7-9abf-3e83fd29e62f"
+Parent: "810407ca-84ef-46ea-8146-52986975ffb9"
+Template: "eb23b9a8-5c34-4ffa-a61b-1018151a7017"
+Path: "/sitecore/content/CHU/chu/Home/Data/Home CTA-Block"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261231T164807Z
+    - ID: "42324728-cf61-432c-9434-861c8ed80a92"
+      Hint: Eyebrow
+      Value: تجوّل في الحرم الجامعي، والتقِ بأعضاء هيئة التدريس، واحصل على المساعدة اللازمة لإتمام طلب الالتحاق.
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "58941dc7-0188-452d-b7ff-2bf1adc2b844"
+      Hint: Title
+      Value: "اليوم المفتوح: السبت 16 يناير."
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0a176e7b-aa07-49f1-b7ee-cee3ecc7451b"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T164944Z
+    - ID: "e538432c-08d9-4d8b-9f34-6959130065c2"
+      Hint: ButtonLink
+      Value: |
+        <link linktype="external" url="/ar-EG/admissions/apply" text="سجّل لحضور اليوم المفتوح"/>
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261231T164107Z
+    - ID: "42324728-cf61-432c-9434-861c8ed80a92"
+      Hint: Eyebrow
+      Value: Tour the campus, meet professors and get help with your application.
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "58941dc7-0188-452d-b7ff-2bf1adc2b844"
+      Hint: Title
+      Value: "Open day: Saturday 16 January."
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "7096384c-3af7-4b08-a5a0-431b572d48be"
+      Hint: EndText
+      Value: 
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "fcb577fc-7fa0-4bfe-a6ed-db04d2d89d98"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T164655Z
+    - ID: "e538432c-08d9-4d8b-9f34-6959130065c2"
+      Hint: ButtonLink
+      Value: |
+        <link linktype="external" url="/admissions/apply" text="Register for open day"/>

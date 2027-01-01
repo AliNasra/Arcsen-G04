@@ -1,0 +1,118 @@
+﻿---
+ID: "c7bd556a-3c70-4742-be93-21ca391d68f9"
+Parent: "eb7e30e3-986e-4530-83ae-0e516e6d68b8"
+Template: "6d4c50a6-033e-448d-bbd0-977f813381e6"
+Path: /sitecore/content/CHU/chu/Data/Program/BEng in Electrical Engineering
+SharedFields:
+- ID: "28b016b3-391a-4158-b553-254e7e627000"
+  Hint: StudyMode
+  Value: "{2120E560-6309-4E06-A206-AEFBAC70CC42}"
+- ID: "4a1a2d3d-c4b0-4970-9e0d-73d1501c8554"
+  Hint: InstructionLanguage
+  Value: "{1E6ED926-1425-4948-A2D8-20E73195D852}"
+- ID: "73456a35-f226-4ecf-9006-b20611d48881"
+  Hint: DurationYears
+  Value: 5
+- ID: "98b8b311-07ca-4ccb-a9fa-cc8e3b09bdbf"
+  Hint: DegreeLevel
+  Value: "{D3952C1A-8061-4156-9245-CC2F32AD3901}"
+- ID: "b49d6e22-f43f-44b2-98b2-8e0a85ae4c76"
+  Hint: TuitionFeesEGP
+  Value: 88000
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "36d733bc-2a42-4c68-9ccf-bf6dcfc9a974"
+- ID: "e4b6af67-5996-4a5e-a332-d7a3aa639f5b"
+  Hint: Faculty
+  Value: "{AF50DBEF-0F28-4DF6-9BD4-D8CC7768F3D6}"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0c0b0ed2-906b-439f-8343-294cffdab972"
+      Hint: EntryRequirements
+      Value: |
+        <p>جهّز شهادة الثانوية العامة المصرية أو ما يعادلها، وبيان الدرجات، والرقم القومي أو جواز السفر، وشهادة الميلاد. برامج الهندسة المقارنة بتقبل الثانوية المصرية من شعبة علمي رياضة. للشهادات المعادلة راجع شروط الرياضيات والفيزياء والتصديق وتحويل الدرجات. احتفظ بالأصول واسأل عن اختبار اللغة أو إثبات مستواها.</p><p><a href="https://knowledge.bue.edu.eg/knowledge/admission-requirements">شروط الجامعة البريطانية في مصر</a> مرجع للمقارنة. الحد الأدنى وقواعد الاختبارات في CHU مش مؤكدة هنا.</p>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T103421Z
+    - ID: "324edf54-6a5a-4d19-a393-6ff0d58d26f9"
+      Hint: Program Description
+      Value: |
+        <p>ادرس سلوك الأنظمة الكهربائية والرقمية. تحليل الدوائر يغطي شبكات التيار المستمر والمتردد، والمنطق الرقمي يشرح الدوائر التوافقية والتتابعية، وأنظمة التحكم بتتناول التغذية الراجعة والاستقرار. الدراسة بدوام كامل، وبتجمع بين المحاضرات والمحاكاة والقياسات المعملية وتكليفات التصميم.</p><p>هتتعلم تعمل نموذج لدائرة أو حلقة تحكم، وتتوقّع استجابتها، وتقارن القياسات بالنموذج، وتوثّق المفاضلات اللي عملتها في التصميم.</p><p><strong>رسوم سنوية توضيحية: ٨٨٬٠٠٠ جنيه مصري.</strong> تقدير مبني على متوسط رسوم برامج هندسية قريبة في <a href="https://www.nmu.edu.eg/en/students/tuition-fees">جامعة المنصورة الجديدة</a> و<a href="https://www.gu.edu.eg/engineering/construction-engineering-specialized-construction/">جامعة الجلالة</a> لعام ٢٠٢٦–٢٠٢٧، مش سعر برنامج مطابق أو رسوم معتمدة في CHU.</p>
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: اربط نظرية الدوائر بالقياسات المعملية ومشروعات التصميم.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "6f49eab3-6536-4e63-b61d-ff3df58b4e9f"
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: صمّم الدوائر الكهربائية وأنظمة التحكم وحاكِ أداءها واختبرها.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235539Z
+    - ID: "f37f9ef7-fc43-4579-977d-90e19ccdc25e"
+      Hint: Title
+      Value: بكالوريوس الهندسة الكهربائية
+    - ID: "f9eab4bf-33bf-41fe-b20f-762c5a7f152d"
+      Hint: Intake
+      Value: "موعد الالتحاق التوضيحي: الفصل الدراسي الخريفي."
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0c0b0ed2-906b-439f-8343-294cffdab972"
+      Hint: EntryRequirements
+      Value: |
+        <p>Prepare your Egyptian Thanaweya Amma certificate or recognized equivalent, grades, national ID or passport, and birth certificate. Comparable engineering programs admit Egyptian secondary applicants from the Mathematics track. For equivalent qualifications, confirm mathematics and physics subjects, authentication and grade conversion. Retain originals and check the language assessment route.</p><p>Compare with the <a href="https://knowledge.bue.edu.eg/knowledge/admission-requirements">British University in Egypt’s requirements</a>. CHU’s minimum grade and test rules are not confirmed here.</p>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T101210Z
+    - ID: "324edf54-6a5a-4d19-a393-6ff0d58d26f9"
+      Hint: Program Description
+      Value: |
+        <p>Study how electrical and digital systems behave. Circuit Analysis covers DC and AC networks, Digital Logic introduces combinational and sequential circuits, and Control Systems examines feedback and stability. Full-time study combines lectures, simulation, laboratory measurements and design assignments.</p><p>You’ll learn to model a circuit or feedback loop, predict its response, compare measurements with the model and document trade-offs in a design.</p><p><strong>Illustrative annual tuition: EGP 88,000.</strong> A comparison based on the rounded mean of 2026–27 engineering fees at <a href="https://www.nmu.edu.eg/en/students/tuition-fees">New Mansoura University</a> and <a href="https://www.gu.edu.eg/engineering/construction-engineering-specialized-construction/">Galala University</a>. These are related engineering benchmarks, not an exact electrical engineering match or an approved CHU fee.</p>
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Connect circuit theory with laboratory measurements and design projects.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "047343ea-895d-497f-9f67-385a9a1aea00"
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: Design, model, and test electrical circuits and control systems.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235525Z
+    - ID: "f37f9ef7-fc43-4579-977d-90e19ccdc25e"
+      Hint: Title
+      Value: BEng in Electrical Engineering
+    - ID: "f9eab4bf-33bf-41fe-b20f-762c5a7f152d"
+      Hint: Intake
+      Value: "Sample intake: fall semester."

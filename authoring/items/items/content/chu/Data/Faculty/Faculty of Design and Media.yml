@@ -1,0 +1,111 @@
+﻿---
+ID: "95997fb8-d61e-4bf3-9b73-aa35843ade20"
+Parent: "1d1df79f-3abb-405c-81bb-9d1c07a1f1b0"
+Template: "f06f3b1a-3a5d-4a75-b631-e1624afa833c"
+Path: /sitecore/content/CHU/chu/Data/Faculty/Faculty of Design and Media
+SharedFields:
+- ID: "3440c288-d646-4072-98fe-acb31027bd16"
+  Hint: Tag
+  Value: "{9C17BF92-B50D-4E53-B429-D7D259FB5B4B}"
+- ID: "59cd668a-56f3-4f61-964a-54dc8a37f5f2"
+  Hint: IndustryPartners
+  Value: 5
+- ID: "da853af9-7df2-4255-a90a-fe7f4a4ba15b"
+  Hint: StudentNumber
+  Value: 36
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "a567973e-5830-4998-a303-6cce4581a10e"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0e888387-08b1-4a60-94f4-f7443a0d3d57"
+      Hint: Title
+      Value: كلية التصميم والإعلام
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T103112Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "561b5dfa-734b-4cb3-885d-159ba4a29a67"
+      Hint: TeachingStaff
+      Value: 9
+    - ID: "573f2e0a-af58-4b6f-9504-2930f329e1d8"
+      Hint: Careers
+      Value: <ul><li><strong>الهوية البصرية وتصميم المطبوعات</strong><p>تبدأ بتصميم الصفحات أو المواد الإعلانية، ثم تتجه إلى تصميم العلامات التجارية أو الإدارة الفنية في الاستوديوهات ودور النشر والوكالات.</p></li><li><strong>الإنتاج الرقمي</strong><p>تبدأ بمساعدة فرق الإنتاج أو المونتاج، ثم تتولى مسؤولية القصة من الفكرة للتسليم في القنوات وشركات الإنتاج والمنصات الرقمية.</p></li><li><strong>تصميم المحتوى</strong><p>تصمّم محتوى بصري وتختبره مع المستخدمين، ثم تتدرج لقيادة العمل الإبداعي في فرق الاتصال أو فرق المنتجات الرقمية.</p></li></ul>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5e278212-7799-4c34-8d80-28503b4267c1"
+      Hint: DeanMessage
+      Value: "<blockquote><p>أهلًا بيكم في كلية التصميم والإعلام. الفكرة القوية بتبان لما توصل لجمهور حقيقي: العنوان لازم يتقري بسهولة، والمونتاج لازم يوضّح المعنى، وكل اختيار بصري لازم يخدم القصة. في الاستوديو هتعرضوا شغلكم قبل ما يخلص، وتشرحوا اختياراتكم، وتجرّبوا من جديد بعد الملاحظات. عايزين ملف أعمالكم يبيّن إزاي بتفكروا وبتطوّروا الشغل، مش بس شكله النهائي.</p></blockquote><p>— د. ليلى القاضي، عميدة كلية التصميم والإعلام</p>"
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: طوّر هويات بصرية وأنتج قصصًا للجمهور الرقمي.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c37aff26-89f8-4122-ba06-4c7c8aadf279"
+    - ID: "8ed986ad-edc7-4cbc-b213-520e65414de5"
+      Hint: Departments
+      Value: <ul><li><strong>التصميم الجرافيكي</strong><p>تستخدم الخط والصورة وتنسيق الصفحات عشان توصل رسالة واضحة. وتطوّر هويات بصرية وتصميمات للنشر من خلال مشروعات الاستوديو والنقد.</p></li><li><strong>الإعلام الرقمي</strong><p>تبحث وتكتب السيناريو وتسجّل وتمنتج قصصًا صوتية ومرئية، وتدرس أثر وسيلة النشر على طريقة فهم الجمهور للقصة.</p></li></ul>
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: اكتسب مهارات عملية في التصميم الجرافيكي والإعلام الرقمي من خلال مشروعات الاستوديو.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T011123Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0e888387-08b1-4a60-94f4-f7443a0d3d57"
+      Hint: Title
+      Value: Faculty of Design and Media
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T101105Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "561b5dfa-734b-4cb3-885d-159ba4a29a67"
+      Hint: TeachingStaff
+      Value: 9
+    - ID: "573f2e0a-af58-4b6f-9504-2930f329e1d8"
+      Hint: Careers
+      Value: "<ul><li><strong>Visual identity and editorial design</strong><p>Start by designing layouts or campaign assets, then develop toward brand design or art direction. Potential employers include design studios, publishers and agency teams.</p></li><li><strong>Digital production</strong><p>Begin in production support or editing, then take responsibility for a story from pitch to delivery. Look to broadcasters, production houses and digital publishers.</p></li><li><strong>Content design</strong><p>Create and test visual content, then lead creative work for in-house communications or digital product teams.</p></li></ul>"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5e278212-7799-4c34-8d80-28503b4267c1"
+      Hint: DeanMessage
+      Value: "<blockquote><p>Welcome to the Faculty of Design and Media. A strong idea has to survive contact with a real audience: a headline must be readable, a cut must make sense, and a visual choice should serve the story. In the studio, you will show work in progress, explain your choices and try again after critique. We want your portfolio to show how you think and revise, not just what you can finish.</p></blockquote><p>— Dr. Laila El-Kady, Dean of Design and Media</p>"
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Develop visual identities and produce stories for digital audiences.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "facbb01d-5f9f-446d-aac6-911f26681017"
+    - ID: "8ed986ad-edc7-4cbc-b213-520e65414de5"
+      Hint: Departments
+      Value: <ul><li><strong>Graphic Design</strong><p>Use typography, image and layout to communicate a brief. Develop visual identities and editorial designs through studio work and critique.</p></li><li><strong>Digital Media</strong><p>Research, script, record and edit audio and video for online audiences. Learn how format and distribution shape the way a story is understood.</p></li></ul>
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: Build practical skills in graphic design and digital media through studio work.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T011050Z

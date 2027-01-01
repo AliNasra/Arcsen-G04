@@ -1,0 +1,65 @@
+﻿---
+ID: "0f5e6c3f-8812-4740-a27b-f55dd229fce9"
+Parent: "596941ac-9555-40b8-931c-614d220aa095"
+Template: "fd2059fd-6043-4dfe-8c04-e2437ce87634"
+Path: /sitecore/content/CHU/chu/Presentation/Partial Designs/Header
+SharedFields:
+- ID: "55faae90-3bba-4f7f-96fe-13c3f40055ff"
+  Hint: Signature
+  Value: header
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{8153BCCE-CFD5-4C6D-A8E8-F782ABE501CB}" />
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "0ff0227a-1e83-42ca-a435-5e6a79749c7a"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: |
+    <r xmlns:p="p" xmlns:s="s"
+      p:p="1">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+        <r
+          uid="{F5AFAA9A-4210-4081-B9E1-DAE6E641A878}"
+          p:before="*"
+          s:ds="{6965BD82-1BAD-439B-A871-70F8EEA5859C}"
+          s:id="{A3BBBC2C-A289-456E-8A68-282FDDB25B50}"
+          s:par="CSSStyles"
+          s:ph="headless-header" />
+        <r
+          uid="{11663DE1-1DF5-4743-B444-AC4AC124CDDA}"
+          p:after="*[1=2]"
+          s:ds="{677AC4D6-C16D-4BFA-BA2D-1062C56ABCD0}"
+          s:id="{E2BE0242-A1AB-44F0-B57E-4D5A1D0F0CAD}"
+          s:par="CSSStyles"
+          s:ph="headless-header" />
+      </d>
+    </r>
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261231T123940Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "58e8e85c-51f3-47eb-820b-3fc6857e84ac"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T124140Z

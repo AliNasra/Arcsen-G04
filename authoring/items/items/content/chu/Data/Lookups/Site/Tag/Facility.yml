@@ -1,0 +1,61 @@
+﻿---
+ID: "314c792f-a14e-45af-872f-d5d0d2cbe14c"
+Parent: "2cdaff84-5053-430b-b01e-8f711c6e8b7f"
+Template: "bb50d9dd-5b24-423c-9e52-b70f18ef848a"
+Path: /sitecore/content/CHU/chu/Data/Lookups/Site/Tag/Facility
+SharedFields:
+- ID: "501f10aa-c47e-4842-8199-7981894ab157"
+  Hint: Key
+  Value: Facility
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "d9ca3afe-0605-4a78-99f0-8f4647aa94f1"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261222T205424Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "3bd8e6a0-1aa0-4658-a227-92fa9cab3768"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261222T210752Z
+    - ID: "e98c771b-7273-4601-b7c8-12eec274033f"
+      Hint: Label
+      Value: مرفق جامعي
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261222T201042Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "6ea5cf00-e140-43a6-a06c-d8aa57a967f4"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261222T204538Z
+    - ID: "e98c771b-7273-4601-b7c8-12eec274033f"
+      Hint: Label
+      Value: Facility

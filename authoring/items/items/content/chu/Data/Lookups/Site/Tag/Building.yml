@@ -1,0 +1,61 @@
+﻿---
+ID: "cede18bb-ddb5-4a13-93b5-1d36ee1638c3"
+Parent: "2cdaff84-5053-430b-b01e-8f711c6e8b7f"
+Template: "bb50d9dd-5b24-423c-9e52-b70f18ef848a"
+Path: /sitecore/content/CHU/chu/Data/Lookups/Site/Tag/Building
+SharedFields:
+- ID: "501f10aa-c47e-4842-8199-7981894ab157"
+  Hint: Key
+  Value: Building
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "32e5a183-e50d-4b0b-a7d3-1e302fb07339"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261222T205411Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "6e4d88f3-aa2d-44bf-b7ca-b9560c63d7c7"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261222T210651Z
+    - ID: "e98c771b-7273-4601-b7c8-12eec274033f"
+      Hint: Label
+      Value: مبنى
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261222T200837Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "563cf52a-be26-48b5-9341-1437f1a7bb81"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261222T204445Z
+    - ID: "e98c771b-7273-4601-b7c8-12eec274033f"
+      Hint: Label
+      Value: Building

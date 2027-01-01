@@ -1,0 +1,34 @@
+﻿---
+ID: "efc5ca76-b6b4-43ed-9cd8-414a9e2a0dca"
+Parent: "f06f3b1a-3a5d-4a75-b631-e1624afa833c"
+Template: "f06f3b1a-3a5d-4a75-b631-e1624afa833c"
+Path: /sitecore/templates/Project/CHU/Data Templates/Faculty/Faculty/__Standard Values
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0e888387-08b1-4a60-94f4-f7443a0d3d57"
+      Hint: Title
+      Value: $name
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261222T152745Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "24e435cd-5ad5-4067-bbac-47d767b474d1"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261222T194754Z

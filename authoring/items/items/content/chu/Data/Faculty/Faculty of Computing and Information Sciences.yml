@@ -1,0 +1,121 @@
+﻿---
+ID: "f12d7bcd-b936-47db-86c0-e23168a9115d"
+Parent: "1d1df79f-3abb-405c-81bb-9d1c07a1f1b0"
+Template: "f06f3b1a-3a5d-4a75-b631-e1624afa833c"
+Path: /sitecore/content/CHU/chu/Data/Faculty/Faculty of Computing and Information Sciences
+SharedFields:
+- ID: "3440c288-d646-4072-98fe-acb31027bd16"
+  Hint: Tag
+  Value: "{9C17BF92-B50D-4E53-B429-D7D259FB5B4B}"
+- ID: "358b03f2-adf2-4aa7-9595-85fa3c375ff9"
+  Hint: CardImage
+  Value: |
+    <image mediaid="1d1911da-745e-486f-95c0-5243fe755b4f" />
+- ID: "59cd668a-56f3-4f61-964a-54dc8a37f5f2"
+  Hint: IndustryPartners
+  Value: 6
+- ID: "da853af9-7df2-4255-a90a-fe7f4a4ba15b"
+  Hint: StudentNumber
+  Value: 54
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "3895482a-b187-4bfa-8659-a2cea6a30ac8"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0e888387-08b1-4a60-94f4-f7443a0d3d57"
+      Hint: Title
+      Value: كلية الحاسبات والمعلومات
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T103058Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "561b5dfa-734b-4cb3-885d-159ba4a29a67"
+      Hint: TeachingStaff
+      Value: 12
+    - ID: "573f2e0a-af58-4b6f-9504-2930f329e1d8"
+      Hint: Careers
+      Value: <ul><li><strong>تطوير البرمجيات</strong><p>تبدأ بتنفيذ خصائص صغيرة واختبارها، ثم تتولى مسؤولية أجزاء أكبر من النظام في شركات البرمجيات أو البنوك أو فرق المنتجات الرقمية.</p></li><li><strong>تحليل البيانات والأعمال</strong><p>تبدأ بإعداد لوحات المتابعة ومراجعة جودة البيانات، ثم تتجه إلى الاستشارات التحليلية أو قيادة فرق التقارير في البنوك وشركات التجزئة والاتصالات.</p></li><li><strong>تحليل النظم</strong><p>تبدأ بتوثيق خطوات العمل ومتطلبات المستخدمين، ثم تنتقل إلى تصميم الحلول أو تنفيذها في شركات الاستشارات التقنية وإدارات تكنولوجيا المعلومات.</p></li></ul>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5e278212-7799-4c34-8d80-28503b4267c1"
+      Hint: DeanMessage
+      Value: <blockquote><p>أهلًا بيكم في كلية الحاسبات والمعلومات. كتابة الكود جزء من بناء نظام مفيد، لكن لازم كمان تفهموا مين هيستخدمه، وتختبروا إيه اللي بيحصل لما افتراضاتكم ما تطلعش صحيحة، وتشرحوا اختياراتكم. في المشروعات العملية هتتعودوا تسألوا الأسئلة دي من بدري، وتوثّقوا شغلكم، وتحسّنوا الحل لما الاختبار يكشف إن فيه تصميم أنسب.</p></blockquote><p>— د. مريم الشربيني، عميدة كلية الحاسبات والمعلومات</p>
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: ادرس الحوسبة ونظم المعلومات من خلال مشروعات عملية.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "411c3243-68bb-439b-8b32-7c51ca6d71c8"
+    - ID: "8ed986ad-edc7-4cbc-b213-520e65414de5"
+      Hint: Departments
+      Value: <ul><li><strong>علوم الحاسب</strong><p>تدرس البرمجة وهياكل البيانات وأنظمة الحاسب، وتتعلم إزاي تصمّم حل وتختبره وتشرح سبب نجاحه.</p></li><li><strong>نظم المعلومات</strong><p>تدرس إزاي المؤسسات تجمع المتطلبات وترسم خطوات العمل وتستخدم البيانات، وتحوّل مشكلة في الشغل لتصميم نظام يقدر المستخدمون يقيّموه.</p></li></ul>
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: ادرس الحوسبة ونظم المعلومات من خلال مشروعات عملية.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T011117Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "0e888387-08b1-4a60-94f4-f7443a0d3d57"
+      Hint: Title
+      Value: Faculty of Computing and Information Sciences
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T022532Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "561b5dfa-734b-4cb3-885d-159ba4a29a67"
+      Hint: TeachingStaff
+      Value: 12
+    - ID: "573f2e0a-af58-4b6f-9504-2930f329e1d8"
+      Hint: Careers
+      Value: <ul><li><strong>Software development</strong><p>Start by implementing and testing features, then take responsibility for larger components. Potential employers include software firms, banks and digital product teams.</p></li><li><strong>Data and business analytics</strong><p>Build dashboards and check data quality before moving toward analytics consulting or reporting leadership. Look to banks, retailers and telecommunications companies.</p></li><li><strong>Systems analysis</strong><p>Document workflows and requirements, then progress toward solution design or implementation. Technology consultancies and enterprise IT departments hire for this work.</p></li></ul>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5e278212-7799-4c34-8d80-28503b4267c1"
+      Hint: DeanMessage
+      Value: "<blockquote><p>Welcome to the Faculty of Computing and Information Sciences. Writing code is one part of building a useful system. You also need to understand who will use it, test what happens when assumptions fail and explain the choices you made. Through practical projects, we want you to learn to ask those questions early, document your work clearly and improve a solution when the evidence points to a better design.</p></blockquote><p>— Dr. Mariam El-Sherbiny, Dean of Computing and Information Sciences</p>"
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Study computing and information systems through practical projects.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "d3fdf9ca-cc0f-4135-bc0e-d5b9c5e3b932"
+    - ID: "8ed986ad-edc7-4cbc-b213-520e65414de5"
+      Hint: Departments
+      Value: <ul><li><strong>Computer Science</strong><p>Study programming, data structures and computer systems. Learn to design a solution, test it and explain why it works.</p></li><li><strong>Information Systems</strong><p>Study how organizations gather requirements, model workflows and use data. Turn a business problem into a system design that people can evaluate.</p></li></ul>
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: Study computing and information systems through practical projects.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T011046Z
+    - ID: "fd55f454-c6ec-426a-968a-a66109b89284"
+      Hint: CardLink
+      Value: 

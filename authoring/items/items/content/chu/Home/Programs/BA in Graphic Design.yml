@@ -1,0 +1,60 @@
+﻿---
+ID: "bc7773f1-771c-4b39-b46f-6203d95d48c9"
+Parent: "f6ccb21a-43bd-47c4-9663-27266cdd7779"
+Template: "00b5d5f3-55e7-46d4-993e-485f8bae2489"
+Path: /sitecore/content/CHU/chu/Home/Programs/BA in Graphic Design
+SharedFields:
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{60A22F75-346A-4F6A-98B8-C981F68A7AC5}" />
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{597CCA08-42BE-4959-ABBF-5E034FF1D740}"
+              s:ds="local:/Data/CarouselBar"
+              s:id="{5A0F0E29-5CC9-4684-8C1F-51639A50C349}"
+              s:par="CardVariant&amp;GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7BE1D8373A-FF3C-4AC4-933A-1131140FBE78%7D&amp;Styles&amp;CSSStyles&amp;Include in schema"
+              s:ph="headless-main" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20270101T093400Z
+    - ID: "396bc1c4-a4a5-4e7d-85c6-6157c189db16"
+      Hint: Title
+      Value: BA in Graphic Design
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: BA in Graphic Design
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\roaa.m.lotfy@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\roaa.m.lotfy@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9d87f152-b10b-432b-8c04-952ce3f969d2"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T173734Z

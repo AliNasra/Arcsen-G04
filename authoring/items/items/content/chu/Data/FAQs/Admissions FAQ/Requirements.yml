@@ -1,0 +1,33 @@
+﻿---
+ID: "d44d40f9-a36f-43d2-bdf1-532d38e1ed01"
+Parent: "1142ef7e-ead1-4e6b-96fe-424287ca1728"
+Template: "dba9c58a-f6e9-40bd-9bda-a77cc9b70379"
+Path: /sitecore/content/CHU/chu/Data/FAQs/Admissions FAQ/Requirements
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 50
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "02a6f7ab-8a74-4b96-aad3-f693d580d61e"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261229T112226Z
+    - ID: "557afba0-99a0-4099-a5fa-542f9ba86be0"
+      Hint: Title
+      Value: Requirements
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "15b1b1d5-de61-4cfb-8752-f6d41d557a15"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261229T113026Z

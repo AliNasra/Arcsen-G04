@@ -1,0 +1,118 @@
+﻿---
+ID: "369fef2d-e1d6-4f5b-93f2-ba2c10d25e2e"
+Parent: "1d1df79f-3abb-405c-81bb-9d1c07a1f1b0"
+Template: "f06f3b1a-3a5d-4a75-b631-e1624afa833c"
+Path: /sitecore/content/CHU/chu/Data/Faculty/Faculty of Business
+SharedFields:
+- ID: "3440c288-d646-4072-98fe-acb31027bd16"
+  Hint: Tag
+  Value: "{9C17BF92-B50D-4E53-B429-D7D259FB5B4B}"
+- ID: "59cd668a-56f3-4f61-964a-54dc8a37f5f2"
+  Hint: IndustryPartners
+  Value: 4
+- ID: "c154bf7e-13b6-4be3-be93-a26540981856"
+  Hint: HeroImage
+  Value: |
+    <image mediaid="d6e7e535-effc-4dbf-a1d6-1899eb24c39f" />
+- ID: "da853af9-7df2-4255-a90a-fe7f4a4ba15b"
+  Hint: StudentNumber
+  Value: 20
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "c02515f9-038f-4c00-9efa-50a2572a8df3"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0e888387-08b1-4a60-94f4-f7443a0d3d57"
+      Hint: Title
+      Value: كلية إدارة الأعمال
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T103031Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "561b5dfa-734b-4cb3-885d-159ba4a29a67"
+      Hint: TeachingStaff
+      Value: 6
+    - ID: "573f2e0a-af58-4b6f-9504-2930f329e1d8"
+      Hint: Careers
+      Value: <ul><li><strong>المحاسبة والمراجعة</strong><p>تبدأ في إعداد التقارير المالية أو دعم أعمال المراجعة، ثم تتدرج إلى أدوار متقدمة في المحاسبة أو المراجعة. من جهات العمل مكاتب المحاسبة والبنوك والإدارات المالية في الشركات.</p></li><li><strong>إدارة العمليات</strong><p>تبدأ بمتابعة الجداول والمخزون أو مستوى الخدمة، ثم تنتقل إلى تنسيق الفرق وتحسين الإجراءات في شركات التصنيع والخدمات اللوجستية ومؤسسات الخدمات.</p></li><li><strong>تحليل الأعمال</strong><p>تبدأ بإعداد التقارير وتحليل مشكلات التشغيل، ثم تتجه إلى التخطيط أو الاستشارات في الشركات الاستشارية وشركات التكنولوجيا وفرق الاستراتيجية.</p></li></ul>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5e278212-7799-4c34-8d80-28503b4267c1"
+      Hint: DeanMessage
+      Value: <blockquote><p>أهلًا بيكم في كلية إدارة الأعمال. القرار السليم بيبدأ لما نفهم الأرقام بتقول إيه وإيه اللي ما تقدرش توضّحه. في المحاسبة والإدارة هتشتغلوا على حالات مفيهاش إجابات جاهزة، وهتتعلموا تقارنوا البدائل وتوضحوا أسباب توصياتكم. هدفنا إنكم تتعودوا تسألوا أسئلة أدق، وتراجعوا افتراضاتكم، وتتحملوا مسؤولية القرار اللي بتاخدوه مع الفريق.</p></blockquote><p>— د. كريم الزيات، عميد كلية إدارة الأعمال</p>
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: ادرس الإدارة والمحاسبة من خلال حالات عملية وتكليفات تطبيقية.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "dc569204-13ed-4724-b329-27eea62aa72f"
+    - ID: "8ed986ad-edc7-4cbc-b213-520e65414de5"
+      Hint: Departments
+      Value: <ul><li><strong>الإدارة</strong><p>تدرس إزاي المؤسسات بتخطط، وتنظّم شغل الفرق، وتحسّن العمليات. وتستخدم حالات عملية عشان تربط القيادة والاستراتيجية بقرارات تخص الموارد والطاقة التشغيلية والأداء.</p></li><li><strong>المحاسبة</strong><p>تتعلم إزاي المعاملات اليومية بتتحوّل لقوائم مالية، وإزاي الموازنات وتقارير التكاليف والرقابة الداخلية بتدعم قرارات الإدارة.</p></li></ul>
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: اكتسب المعرفة والمهارات العملية في الإدارة والمحاسبة، وتعلّم كيف توظّفها في اتخاذ القرارات وتطوير الأعمال.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T011113Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "0e888387-08b1-4a60-94f4-f7443a0d3d57"
+      Hint: Title
+      Value: Faculty of Business
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T101024Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "561b5dfa-734b-4cb3-885d-159ba4a29a67"
+      Hint: TeachingStaff
+      Value: 6
+    - ID: "573f2e0a-af58-4b6f-9504-2930f329e1d8"
+      Hint: Careers
+      Value: "<ul><li><strong>Accounting and assurance</strong><p>Begin in financial reporting or audit support, then develop toward senior accounting or assurance roles. Potential employers include audit practices, banks and corporate finance teams.</p></li><li><strong>Operations management</strong><p>Start by tracking schedules, inventory or service performance, then progress to coordinating teams and improving processes. Look to manufacturers, logistics companies and large service organizations.</p></li><li><strong>Business analysis</strong><p>Build reports and investigate business problems before moving into planning or consulting. Potential employers include advisory firms, technology companies and in-house strategy teams.</p></li></ul>"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5e278212-7799-4c34-8d80-28503b4267c1"
+      Hint: DeanMessage
+      Value: "<blockquote><p>Welcome to the Faculty of Business. A sound decision starts with knowing what the numbers can tell you and what they leave out. In accounting and management, you will work through cases without a ready-made answer, explain the trade-offs and defend a recommendation. We want you to become comfortable asking better questions, checking assumptions and taking responsibility for the decisions you make with a team.</p></blockquote><p>— Dr. Karim El-Zayat, Dean of Business</p>"
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Study management and accounting through business cases and practical assignments.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "abf9c672-f832-4d09-9522-b3359cf396dd"
+    - ID: "8ed986ad-edc7-4cbc-b213-520e65414de5"
+      Hint: Departments
+      Value: <ul><li><strong>Management</strong><p>Study how organizations plan, coordinate people and improve operations. Business cases connect leadership and strategy to decisions about resources, capacity and performance.</p></li><li><strong>Accounting</strong><p>Learn how transactions become financial statements and how budgets, cost reports and internal controls support business decisions.</p></li></ul>
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: "We equip students with the knowledge and practical skills needed to excel in the world of business, management, finance, and entrepreneurship. Through innovative learning and real-world experiences, it prepares future leaders to drive growth, make strategic decisions, and shape the business world."
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T011040Z

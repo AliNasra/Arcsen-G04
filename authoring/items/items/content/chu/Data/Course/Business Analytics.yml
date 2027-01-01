@@ -1,0 +1,87 @@
+﻿---
+ID: "b917858d-51c2-4f24-9d03-d556d2be265e"
+Parent: "6a5ae340-1024-4d66-a7a9-0707728a1915"
+Template: "1689e750-4fe3-487e-872c-ab054145c590"
+Path: /sitecore/content/CHU/chu/Data/Course/Business Analytics
+SharedFields:
+- ID: "52833d2e-ffaf-4bea-bc7a-e636cdb76f44"
+  Hint: OfferedBy
+  Value: "{972B3024-8A84-47BF-9F99-36B4B9742F08}"
+- ID: "aa901562-a703-4bab-b481-3a43ff47ca1c"
+  Hint: CreditHours
+  Value: 3
+- ID: "ba6e60dd-94e2-4e98-9411-db77ae2c3f2a"
+  Hint: CourseCode
+  Value: "IS-310"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "f67cf9dc-19a6-4c5c-b184-1ee7a31b62d7"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T104333Z
+    - ID: "48cf041d-9088-459c-9048-d673d6529e7c"
+      Hint: Description
+      Value: "<p>حوّل بيانات التشغيل للوحة متابعة بتجاوب عن سؤال في الشغل. نظّف البيانات ولخّصها، واختار مؤشرات مفيدة، وقارن الرسوم عشان تختار أوضح طريقة لعرض النتائج بدقة.</p><p><strong>نواتج التعلّم:</strong> تحدد مؤشر، وتراجع جودة بياناته، وتبني لوحة متابعة، وتشرح إيه الاستنتاجات اللي بتدعمها البيانات وإيه اللي ما تقدرش تثبته.</p><p><strong>نموذج توضيحي للتقييم:</strong> تدريبات على البيانات، ومشروع لوحة متابعة، وعرض قصير لتفسير النتائج. التوصيف المعتمد بيحدد توزيع الدرجات.</p>"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: أنشئ لوحات معلومات من بيانات العمليات، ووضّح ما تكشفه النتائج وما لا يمكن استنتاجه منها.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "982c35a7-a105-47fe-9aff-967c66396734"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "bf6533d8-e04d-4467-a591-f8ec329aec09"
+      Hint: Title
+      Value: تحليلات الأعمال
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T231150Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T102112Z
+    - ID: "48cf041d-9088-459c-9048-d673d6529e7c"
+      Hint: Description
+      Value: "<p>Turn operational data into a dashboard that answers a business question. Clean and summarize the data, choose useful measures and compare visualizations for clarity and accuracy.</p><p><strong>Learning outcomes:</strong> Define a metric, check the quality of its source data, build a dashboard and explain which conclusions the data does and does not support.</p><p><strong>Illustrative assessment:</strong> Data exercises, a dashboard project and a short interpretation briefing. The approved syllabus sets grading weights.</p>"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Build dashboards from operational data and explain what the results can and cannot show.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a6d5dad5-9f26-48ca-979e-8717c81ee369"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "bf6533d8-e04d-4467-a591-f8ec329aec09"
+      Hint: Title
+      Value: Business Analytics
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T231144Z

@@ -1,0 +1,64 @@
+﻿---
+ID: "de77dd7f-b130-4811-bdd1-037ada6305e4"
+Parent: "a131b2c7-2ed1-4bed-ae62-53fc8d9b6b99"
+Template: "bb50d9dd-5b24-423c-9e52-b70f18ef848a"
+Path: /sitecore/content/CHU/chu/Data/Lookups/Program/InstructionLanguage/Bilingual
+SharedFields:
+- ID: "501f10aa-c47e-4842-8199-7981894ab157"
+  Hint: Key
+  Value: Bilingual
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "f3b964b1-6209-4c57-af92-7446d26f0be8"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261222T205332Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "7d5203b8-518e-4c6e-ad60-abe4ea421d62"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261222T210534Z
+    - ID: "e98c771b-7273-4601-b7c8-12eec274033f"
+      Hint: Label
+      Value: ثنائي اللغة (إنجليزي وعربي)
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261222T195544Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "4af262e3-c24f-4cbf-a547-be4e6f79f178"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261222T203004Z
+    - ID: "e98c771b-7273-4601-b7c8-12eec274033f"
+      Hint: Label
+      Value: Bilingual (English & Arabic)

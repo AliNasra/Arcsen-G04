@@ -1,0 +1,84 @@
+﻿---
+ID: "ba17d585-d8da-4638-b2ab-be1b331373db"
+Parent: "f935c8d9-d138-439d-854a-e2ef9f9311b2"
+Template: "beafa3a4-a99c-4d83-b626-03a315278e3e"
+Path: /sitecore/content/CHU/chu/Data/Event/Scholarship Application Briefing
+SharedFields:
+- ID: "0e8a41c1-b9a1-41d6-b10b-76b254081ee9"
+  Hint: EventDate
+  Value: 20270512T100000Z
+- ID: "403758bc-9b32-4690-bdee-6cbff2fbb60c"
+  Hint: Organizer
+  Value: "{CB607125-76E6-4574-B9BE-804A914A5602}"
+- ID: "cb10c0f8-63f2-4c8b-9810-9c0aa87ea7e1"
+  Hint: IsFeatured
+  Value: 0
+- ID: "cbe09893-6e29-4939-83d7-ef27b7623051"
+  Hint: Tag
+  Value: "{0B14E287-29F9-4D45-901A-3D7BC30D531D}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "31e4d162-b57b-4898-af1b-1d61a0bb780f"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T103956Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: راجع مستندات التقديم واطرح أسئلتك عن إجراءات الدعم المالي.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "96271df5-b2cd-4b12-861d-567e1abd5737"
+    - ID: "b2d4c27b-8dab-4be5-9ee3-6d4c513efb32"
+      Hint: Title
+      Value: لقاء تعريفي بالتقديم للمنح الدراسية
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261228T105729Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T101808Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Review application documents and ask questions about the financial aid process.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "6ac05047-72eb-4572-b61e-25cb1c12dd48"
+    - ID: "b2d4c27b-8dab-4be5-9ee3-6d4c513efb32"
+      Hint: Title
+      Value: Scholarship Application Briefing
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T175247Z

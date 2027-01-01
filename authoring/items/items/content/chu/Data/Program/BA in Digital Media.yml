@@ -1,0 +1,121 @@
+﻿---
+ID: "2ce59465-6106-4942-878c-3ec428b5408c"
+Parent: "eb7e30e3-986e-4530-83ae-0e516e6d68b8"
+Template: "6d4c50a6-033e-448d-bbd0-977f813381e6"
+Path: /sitecore/content/CHU/chu/Data/Program/BA in Digital Media
+SharedFields:
+- ID: "28b016b3-391a-4158-b553-254e7e627000"
+  Hint: StudyMode
+  Value: "{2120E560-6309-4E06-A206-AEFBAC70CC42}"
+- ID: "4a1a2d3d-c4b0-4970-9e0d-73d1501c8554"
+  Hint: InstructionLanguage
+  Value: "{DE77DD7F-B130-4811-BDD1-037ADA6305E4}"
+- ID: "73456a35-f226-4ecf-9006-b20611d48881"
+  Hint: DurationYears
+  Value: 4
+- ID: "98b8b311-07ca-4ccb-a9fa-cc8e3b09bdbf"
+  Hint: DegreeLevel
+  Value: "{D3952C1A-8061-4156-9245-CC2F32AD3901}"
+- ID: "b49d6e22-f43f-44b2-98b2-8e0a85ae4c76"
+  Hint: TuitionFeesEGP
+  Value: 70000
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "97ac661e-b72b-4398-9f5a-9bf6f5c3d299"
+- ID: "e4b6af67-5996-4a5e-a332-d7a3aa639f5b"
+  Hint: Faculty
+  Value: "{95997FB8-D61E-4BF3-9B73-AA35843ADE20}"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0c0b0ed2-906b-439f-8343-294cffdab972"
+      Hint: EntryRequirements
+      Value: |
+        <p>جهّز شهادة الثانوية العامة المصرية أو ما يعادلها، وبيان الدرجات، والرقم القومي أو جواز السفر، وشهادة الميلاد. احتفظ بالأصول للقيد. اتأكد من الشعب المقبولة، واسأل هل سنة تقديمك بتتطلب مقابلة أو اختبار لغة أو عيّنة من شغلك.</p><p><a href="https://knowledge.bue.edu.eg/knowledge/admission-requirements">دليل القبول بالجامعة البريطانية في مصر</a> مرجع للمقارنة، مش الحد الأدنى أو قواعد القبول الرسمية في CHU.</p>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T103207Z
+    - ID: "324edf54-6a5a-4d19-a393-6ff0d58d26f9"
+      Hint: Program Description
+      Value: |
+        <p>اتعلم تطوّر قصص صوتية ومرئية لجمهور المنصات الرقمية. في البرنامج بدوام كامل، يربط مقرر السرد الرقمي بين دراسة الجمهور وكتابة السيناريو والتخطيط البصري للمشاهد، وبعدها بتحوّل الخطة لعمل متكامل في تدريبات الإنتاج والمونتاج. الورش والمشروعات وجلسات النقد بتساعدك تراجع شغلك وتطوّره.</p><p>بنهاية البرنامج، هتقدر تعرض فكرة قصة، وتخطط لإنتاجها، وتمنتج تسلسل واضح، وتشرح اختياراتك في المنصة وإتاحة المحتوى والاستخدام المسؤول للمصادر.</p><p><strong>رسوم سنوية توضيحية: ٧٠٬٠٠٠ جنيه مصري.</strong> تقدير مستند إلى رسوم الإنتاج التلفزيوني في <a href="https://www.gu.edu.eg/media-production/television-production/">جامعة الجلالة</a> لعام ٢٠٢٦–٢٠٢٧، مش رسوم معتمدة في CHU.</p>
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: طوّر قصة إعلامية من البحث وكتابة السيناريو إلى المونتاج النهائي.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "d0fc9519-d94d-4a12-b9a9-0d02d06ec378"
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: أنتج قصصًا صوتية ومرئية للجمهور الرقمي.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235513Z
+    - ID: "f37f9ef7-fc43-4579-977d-90e19ccdc25e"
+      Hint: Title
+      Value: بكالوريوس الإعلام الرقمي
+    - ID: "f9eab4bf-33bf-41fe-b20f-762c5a7f152d"
+      Hint: Intake
+      Value: "موعد الالتحاق التوضيحي: الفصل الدراسي الخريفي."
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "0c0b0ed2-906b-439f-8343-294cffdab972"
+      Hint: EntryRequirements
+      Value: |
+        <p>Prepare your Egyptian secondary certificate or recognized equivalent, grade statement, ID or passport and birth certificate. Keep originals for enrollment. Check which school tracks are eligible and whether an interview, language assessment or work sample applies for your intake.</p><p>The <a href="https://knowledge.bue.edu.eg/knowledge/admission-requirements">British University in Egypt admission guidance</a> is an Egyptian university reference, not CHU’s official cutoff or selection policy.</p>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T101427Z
+    - ID: "324edf54-6a5a-4d19-a393-6ff0d58d26f9"
+      Hint: Program Description
+      Value: |
+        <p>Develop audio and video stories for digital audiences. In this full-time program, Digital Storytelling connects audience research to scripting and storyboarding; production and editing work turns those plans into finished pieces. Workshops, project work and critique give you practice responding to feedback.</p><p>By the end, you should be able to pitch a story, plan a production, edit a coherent sequence and explain your choices about platform, accessibility and responsible use of source material.</p><p><strong>Illustrative annual tuition: EGP 70,000.</strong> This draft benchmark rounds the 2026–27 Television Production fee at <a href="https://www.gu.edu.eg/media-production/television-production/">Galala University</a>. It is not an approved CHU fee.</p>
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Take a media story from research and scripting to the final edit.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "61e38912-5190-4739-ba16-0a01f2d2da87"
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: Produce audio and video stories for digital audiences.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\roaa.m.lotfy@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T093838Z
+    - ID: "f37f9ef7-fc43-4579-977d-90e19ccdc25e"
+      Hint: Title
+      Value: BA in Digital Media
+    - ID: "f9eab4bf-33bf-41fe-b20f-762c5a7f152d"
+      Hint: Intake
+      Value: fall semester.

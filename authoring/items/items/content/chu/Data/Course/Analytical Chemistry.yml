@@ -1,0 +1,87 @@
+﻿---
+ID: "67ab72ff-c1e2-43af-bed7-e7d8d98add49"
+Parent: "6a5ae340-1024-4d66-a7a9-0707728a1915"
+Template: "1689e750-4fe3-487e-872c-ab054145c590"
+Path: /sitecore/content/CHU/chu/Data/Course/Analytical Chemistry
+SharedFields:
+- ID: "52833d2e-ffaf-4bea-bc7a-e636cdb76f44"
+  Hint: OfferedBy
+  Value: "{367C97FB-D158-4E9F-96E7-822124989C5D}"
+- ID: "aa901562-a703-4bab-b481-3a43ff47ca1c"
+  Hint: CreditHours
+  Value: 3
+- ID: "ba6e60dd-94e2-4e98-9411-db77ae2c3f2a"
+  Hint: CourseCode
+  Value: "CHM-210"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "9c00617e-5647-4d1d-8153-53f4914d1a84"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T104321Z
+    - ID: "48cf041d-9088-459c-9048-d673d6529e7c"
+      Hint: Description
+      Value: "<p>حدّد تركيز عيّنة مجهولة وقيّم مدى موثوقية النتيجة. اشتغل ببيانات المعايرة والقياسات المكرّرة ومصادر الخطأ، واعرض النتيجة بالوحدات المناسبة مع توضيح عدم اليقين.</p><p><strong>نواتج التعلّم:</strong> تختار طريقة للقياس، وتفسّر منحنى معايرة، وتشرح تأثير اتساق القياسات والانحياز على الاستنتاج.</p><p><strong>نموذج توضيحي للتقييم:</strong> سجلات معملية، وتقرير كمي، واختبار عملي أو تحريري. التوصيف المعتمد بيحدد الأوزان.</p>"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: قِس تراكيز المواد وقيّم عدم اليقين في النتائج المعملية.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "4e162056-fd8c-4f7d-8f19-b7a540baf66b"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "bf6533d8-e04d-4467-a591-f8ec329aec09"
+      Hint: Title
+      Value: الكيمياء التحليلية
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T231014Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T102444Z
+    - ID: "48cf041d-9088-459c-9048-d673d6529e7c"
+      Hint: Description
+      Value: "<p>Determine the concentration of an unknown sample and judge whether the result is reliable. Work with calibration data, replicate measurements and sources of error, and present results with appropriate units and uncertainty.</p><p><strong>Learning outcomes:</strong> Choose a measurement approach, interpret a calibration curve and explain how precision and bias affect a conclusion.</p><p><strong>Illustrative assessment:</strong> Laboratory records, a quantitative report and a practical or written test. The approved syllabus sets the weights.</p>"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Measure concentrations and assess uncertainty in laboratory results.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "049ad893-d041-4c11-a81f-4f50f21560b8"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "bf6533d8-e04d-4467-a591-f8ec329aec09"
+      Hint: Title
+      Value: Analytical Chemistry
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T230954Z

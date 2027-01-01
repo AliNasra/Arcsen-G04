@@ -1,0 +1,118 @@
+﻿---
+ID: "a7208815-18d8-4870-b1de-30b778896dc1"
+Parent: "eb7e30e3-986e-4530-83ae-0e516e6d68b8"
+Template: "6d4c50a6-033e-448d-bbd0-977f813381e6"
+Path: /sitecore/content/CHU/chu/Data/Program/BEng in Civil Engineering
+SharedFields:
+- ID: "28b016b3-391a-4158-b553-254e7e627000"
+  Hint: StudyMode
+  Value: "{2120E560-6309-4E06-A206-AEFBAC70CC42}"
+- ID: "4a1a2d3d-c4b0-4970-9e0d-73d1501c8554"
+  Hint: InstructionLanguage
+  Value: "{1E6ED926-1425-4948-A2D8-20E73195D852}"
+- ID: "73456a35-f226-4ecf-9006-b20611d48881"
+  Hint: DurationYears
+  Value: 5
+- ID: "98b8b311-07ca-4ccb-a9fa-cc8e3b09bdbf"
+  Hint: DegreeLevel
+  Value: "{D3952C1A-8061-4156-9245-CC2F32AD3901}"
+- ID: "b49d6e22-f43f-44b2-98b2-8e0a85ae4c76"
+  Hint: TuitionFeesEGP
+  Value: 88000
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "1ff34e55-d47d-4f8c-a79a-afe5a0344724"
+- ID: "e4b6af67-5996-4a5e-a332-d7a3aa639f5b"
+  Hint: Faculty
+  Value: "{AF50DBEF-0F28-4DF6-9BD4-D8CC7768F3D6}"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0c0b0ed2-906b-439f-8343-294cffdab972"
+      Hint: EntryRequirements
+      Value: |
+        <p>جهّز شهادة الثانوية العامة أو ما يعادلها، وبيان الدرجات، والرقم القومي أو جواز السفر، وشهادة الميلاد. برامج الهندسة المقارنة بتقبل الثانوية المصرية من شعبة علمي رياضة. لو شهادتك معادلة، راجع شروط الرياضيات والفيزياء وتحويل الدرجات والتصديق على المستندات. احتفظ بالأصول واسأل عن إثبات اللغة أو اختبارها.</p><p><a href="https://www.nmu.edu.eg/en/students/admission-certifications">شروط الشهادات بجامعة المنصورة الجديدة</a> مرجع للمقارنة، مش سياسة القبول الرسمية في CHU.</p>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T103407Z
+    - ID: "324edf54-6a5a-4d19-a393-6ff0d58d26f9"
+      Hint: Program Description
+      Value: |
+        <p>ادرس إزاي المنشآت بتقاوم الأحمال وإزاي مواد البناء بتتصرف. الدراسة بدوام كامل، وبتربط بين الاستاتيكا الهندسية ومواد البناء والتحليل الإنشائي عن طريق المحاضرات وحل المسائل والاختبارات المعملية وتكليفات التصميم.</p><p>هتتعلم ترسم مخططات الجسم الحر، وتحسب القوى والتشوّهات، وتفسّر نتائج اختبار المواد، وتوضح الافتراضات اللي اعتمد عليها قرارك في التصميم.</p><p><strong>رسوم سنوية توضيحية: ٨٨٬٠٠٠ جنيه مصري.</strong> تقدير مبني على متوسط رسوم برامج هندسية في <a href="https://www.nmu.edu.eg/en/students/tuition-fees">جامعة المنصورة الجديدة</a> و<a href="https://www.gu.edu.eg/engineering/construction-engineering-specialized-construction/">جامعة الجلالة</a> لعام ٢٠٢٦–٢٠٢٧، مش رسوم معتمدة في CHU.</p>
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: ادرس التحليل الإنشائي ومواد البناء وتصميم البنية التحتية.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9ee39c56-dfff-49f6-8437-e3865e0b11ac"
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: صمّم المنشآت والبنية التحتية وحلّل أداءها من خلال التجارب والمشروعات.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235539Z
+    - ID: "f37f9ef7-fc43-4579-977d-90e19ccdc25e"
+      Hint: Title
+      Value: بكالوريوس الهندسة المدنية
+    - ID: "f9eab4bf-33bf-41fe-b20f-762c5a7f152d"
+      Hint: Intake
+      Value: "موعد الالتحاق التوضيحي: الفصل الدراسي الخريفي."
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0c0b0ed2-906b-439f-8343-294cffdab972"
+      Hint: EntryRequirements
+      Value: |
+        <p>Gather your Thanaweya Amma certificate or recognized equivalent, grades, national ID or passport and birth certificate. For Egyptian secondary certificates, the Mathematics track is the route used by comparable engineering programs. For other qualifications, check the required maths and physics subjects, grade conversion and document authentication. Keep originals and confirm any English test or evidence before applying.</p><p>See <a href="https://www.nmu.edu.eg/en/students/admission-certifications">New Mansoura University’s requirements by certificate</a> for comparison, not as CHU’s admission policy.</p>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T101154Z
+    - ID: "324edf54-6a5a-4d19-a393-6ff0d58d26f9"
+      Hint: Program Description
+      Value: |
+        <p>Study how structures resist loads and how construction materials behave. The full-time program connects Engineering Statics, Construction Materials and Structural Analysis through lectures, problem classes, laboratory testing and design assignments.</p><p>You’ll learn to draw free-body diagrams, calculate forces and deflections, interpret material-test results and explain the assumptions behind a design decision.</p><p><strong>Illustrative annual tuition: EGP 88,000.</strong> A comparison based on the rounded mean of 2026–27 engineering fees at <a href="https://www.nmu.edu.eg/en/students/tuition-fees">New Mansoura University</a> and <a href="https://www.gu.edu.eg/engineering/construction-engineering-specialized-construction/">Galala University</a>, not an approved CHU fee.</p>
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Study structural analysis, construction materials, and infrastructure design.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "633eef0e-d9b3-4baa-a382-72ba71e80535"
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: Design and analyze structures and infrastructure through labs and projects.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235525Z
+    - ID: "f37f9ef7-fc43-4579-977d-90e19ccdc25e"
+      Hint: Title
+      Value: BEng in Civil Engineering
+    - ID: "f9eab4bf-33bf-41fe-b20f-762c5a7f152d"
+      Hint: Intake
+      Value: "Sample intake: fall semester."

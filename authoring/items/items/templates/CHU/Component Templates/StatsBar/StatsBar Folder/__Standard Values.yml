@@ -1,0 +1,38 @@
+﻿---
+ID: "015a36b4-3818-417e-9ad3-602b1a34b745"
+Parent: "b26fdaae-5b18-4832-beef-3b59f501df16"
+Template: "b26fdaae-5b18-4832-beef-3b59f501df16"
+Path: /sitecore/templates/Project/CHU/Component Templates/StatsBar/StatsBar Folder/__Standard Values
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: "{72BBE9CB-147C-43CE-8B32-C408BD015484}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "4cc58c22-f149-422b-986e-2ddb4b63628b"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T142114Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "344cf0d6-8a7b-4f69-b559-e008d43a7d05"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261228T142151Z

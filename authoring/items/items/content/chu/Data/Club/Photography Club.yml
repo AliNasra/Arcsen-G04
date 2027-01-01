@@ -1,0 +1,69 @@
+﻿---
+ID: "c7e1e6b6-7458-4928-bef4-3ed01c305c75"
+Parent: "af7a9f5a-5322-4d1e-81bc-a74b2537abbc"
+Template: "6ad95b3f-6168-4c09-bf29-e788569c0fdf"
+Path: /sitecore/content/CHU/chu/Data/Club/Photography Club
+SharedFields:
+- ID: "0e04e46e-388c-4013-8a28-daea3222c070"
+  Hint: ContactEmail
+  Value: photography.club@example.org
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "71ccd819-6489-4832-862b-e94bbc5c50ce"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T104245Z
+    - ID: "3a25b6cd-c5a4-49ea-b646-c2d9cb91053f"
+      Hint: Title
+      Value: نادي التصوير الفوتوغرافي
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "12e5584e-83ef-4dd2-8184-55798707bb98"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261228T105615Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T101558Z
+    - ID: "3a25b6cd-c5a4-49ea-b646-c2d9cb91053f"
+      Hint: Title
+      Value: Photography Club
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "eacf650f-5e75-4cf7-b1da-fdead05babbc"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261228T101558Z

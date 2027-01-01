@@ -1,0 +1,66 @@
+﻿---
+ID: "8e08fbac-745a-40b7-a155-14629a9494d3"
+Parent: "3798b062-34f9-4794-be6a-ba26fe1e61aa"
+Template: "addbd5f5-8895-4bce-98a1-a00fc732638a"
+Path: /sitecore/content/CHU/chu/Data/Global/Footer
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261229T090951Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "7e7d9668-1a55-4a03-95c2-8a3076c39030"
+      Hint: BrandName
+      Value: جامعة أفق القاهرة
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "241c1347-74e4-4ef3-a60b-4305a27af9bb"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261229T091001Z
+    - ID: "de408677-36a2-4bbb-913f-885eecdc8f2d"
+      Hint: BrandDescription
+      Value: جامعة خاصة في القاهرة الجديدة تقدم برامج في الهندسة والأعمال وعلوم الحاسب والطب باللغتين الإنجليزية والعربية.
+    - ID: "eb1934c3-683c-4d59-80aa-7e7a69a55d26"
+      Hint: CopyrightText
+      Value: © 2026 جامعة أفق القاهرة. جميع الحقوق محفوظة.
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261229T090900Z
+    - ID: "7e7d9668-1a55-4a03-95c2-8a3076c39030"
+      Hint: BrandName
+      Value: Cairo Horizon University
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "83f6eeba-446d-43ed-b2e1-02713c40dad8"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261229T090932Z
+    - ID: "de408677-36a2-4bbb-913f-885eecdc8f2d"
+      Hint: BrandDescription
+      Value: A private university in New Cairo with programs in engineering, business, computer science and medicine, taught in English and Arabic.
+    - ID: "eb1934c3-683c-4d59-80aa-7e7a69a55d26"
+      Hint: CopyrightText
+      Value: © 2026 Cairo Horizon University. All rights reserved.

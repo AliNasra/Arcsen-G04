@@ -1,0 +1,23 @@
+﻿---
+ID: "c5f89e33-e4ea-46b6-92b5-15c5d8fb7682"
+Parent: "8b14982d-9c82-4d5d-b41a-892d4f8bea1b"
+Template: "b26fdaae-5b18-4832-beef-3b59f501df16"
+Path: /sitecore/content/CHU/chu/Data/StatsBars
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T143752Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "3d75df05-586d-48c6-b15c-23677ea18bda"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261228T143752Z

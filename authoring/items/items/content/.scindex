@@ -1,0 +1,829 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu.yml
+ID: "690287c4-e448-49b6-94d4-0b16954f84ef"
+Parent: "0be45086-0b41-4a53-87b3-65abc23a73e0"
+Template: "51b3ed5c-951d-43f8-89c3-c3df53808aed"
+Path: /sitecore/content/CHU/chu
+Signature: Ygj/kLwosSzwxjcm1tuNf6r4b+mYeJNRO87QdMfyxtg=
+Modified: 639344342471346325
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Home.yml
+ID: "51179d21-0732-4a5e-9664-d1cd2c89c90e"
+Parent: "690287c4-e448-49b6-94d4-0b16954f84ef"
+Template: "c348923d-a6a6-4a41-9cd5-475558dfcf54"
+Path: /sitecore/content/CHU/chu/Home
+Signature: QPOSUzN0/x9BBDhmXyeQCxZ25TnODDNMpPA6uq+1nts=
+Modified: 639344342471396319
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Media.yml
+ID: "c6db8a01-b6d4-46e8-bd3b-693ec30af2e0"
+Parent: "690287c4-e448-49b6-94d4-0b16954f84ef"
+Template: "e8e8c94f-4248-43c3-a79f-99fbb49d78e6"
+Path: /sitecore/content/CHU/chu/Media
+Signature: kgofrgK7sEA3rNUGjayL7frqftMi7aIgxXPzTK1hj+Y=
+Modified: 639344342471396319
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Settings.yml
+ID: "a1d14776-0191-4618-aca0-3a32e76ac5f8"
+Parent: "690287c4-e448-49b6-94d4-0b16954f84ef"
+Template: "81c61c00-e8a6-463b-87d2-1732acc56671"
+Path: /sitecore/content/CHU/chu/Settings
+Signature: 41r+p2opRQIXYbeG002CnWib1GaFaSwor07m3rcfzG8=
+Modified: 639344342471896245
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Data\Navigation Filters.yml
+ID: "b06c1398-3c3c-4112-b7d4-117c7e10aa66"
+Parent: "8b14982d-9c82-4d5d-b41a-892d4f8bea1b"
+Template: "9c2d0fdf-4daf-4494-bde7-f857f1924825"
+Path: /sitecore/content/CHU/chu/Data/Navigation Filters
+Signature: UjuLowkbqlOW3Dj4IdJv7FRHz5Avbarc3Ml9jwc3Ado=
+Modified: 639344342471346325
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Data\Tags.yml
+ID: "959342e1-99fc-427f-90fd-36f5d5fc5a31"
+Parent: "8b14982d-9c82-4d5d-b41a-892d4f8bea1b"
+Template: "25a6b824-672f-4c15-9b98-0b231c80f81c"
+Path: /sitecore/content/CHU/chu/Data/Tags
+Signature: 0+4HSaQRIHw0wMxKiklFCzc/CwmtlJ+Wgo+AdhOCyo4=
+Modified: 639344342471396319
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Available Renderings.yml
+ID: "be684c02-919c-45f3-8a53-61ef109c5ea9"
+Parent: "6b931d80-4fe8-4b20-84bf-51fbf466e7e2"
+Template: "26ec1d18-11b2-4dd9-8326-f6115f4fd7eb"
+Path: /sitecore/content/CHU/chu/Presentation/Available Renderings
+Signature: hOYa7NjkiX0f8ZyPzZgSsgOjC4iPrbLrpBT7f5DEdVA=
+Modified: 639344342471396319
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Page Branches.yml
+ID: "f007fe74-a924-4876-b57a-394c1095ac0b"
+Parent: "6b931d80-4fe8-4b20-84bf-51fbf466e7e2"
+Template: "fbc802e5-4b9e-480f-93da-3f2a80cae5cb"
+Path: /sitecore/content/CHU/chu/Presentation/Page Branches
+Signature: VK3JVzema9b7DeMaUZl9NptZx/94dZmde8W4aQTns3w=
+Modified: 639344342471546296
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Page Designs.yml
+ID: "e9ca7086-2d5e-4a0f-9795-d6c799285679"
+Parent: "6b931d80-4fe8-4b20-84bf-51fbf466e7e2"
+Template: "ad14a15a-4325-4944-a71e-c0ddb9d4f497"
+Path: /sitecore/content/CHU/chu/Presentation/Page Designs
+Signature: cnw9nc3KTX/VEt1iyKh75tCm7gvwFXzE7mIc0g792GQ=
+Modified: 639344342471546296
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Partial Designs.yml
+ID: "596941ac-9555-40b8-931c-614d220aa095"
+Parent: "6b931d80-4fe8-4b20-84bf-51fbf466e7e2"
+Template: "5646e2bc-33c5-43c8-bef8-5a6e7cd6f915"
+Path: /sitecore/content/CHU/chu/Presentation/Partial Designs
+Signature: t7UqiSOElw6eodOBBqvFIpXExIGxXSfrGb7cY3oMGL0=
+Modified: 639344342471546296
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Settings\Redirects.yml
+ID: "a97e237b-17a7-470e-9eec-dcf86da5514e"
+Parent: "a1d14776-0191-4618-aca0-3a32e76ac5f8"
+Template: "c2dc4690-af44-48c7-bb21-90d1ad246732"
+Path: /sitecore/content/CHU/chu/Settings/Redirects
+Signature: rwdhc1Tm1uV8XLVYysWogUK/9pnEogMTxVxtm5V+MQY=
+Modified: 639344342471896245
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Settings\Shared Sites Settings.yml
+ID: "f37f0d48-abbc-442f-9c11-4b76abae6269"
+Parent: "a1d14776-0191-4618-aca0-3a32e76ac5f8"
+Template: "c14bf746-030f-4e59-8594-395f6d299e61"
+Path: /sitecore/content/CHU/chu/Settings/Shared Sites Settings
+Signature: v1jHNaf31RM5slpG6UMb42FlmyU8eHVcqlQFJXP0ybI=
+Modified: 639344342471896245
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Available Renderings\Media.yml
+ID: "01e334ea-6d0d-4167-9f7c-17dbb18b7769"
+Parent: "be684c02-919c-45f3-8a53-61ef109c5ea9"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: /sitecore/content/CHU/chu/Presentation/Available Renderings/Media
+Signature: aAqdCir3z/ScocgzkEttUYgMneOPkYA8SovC9WYXA1c=
+Modified: 639344342471446307
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Available Renderings\Navigation.yml
+ID: "48f21d00-76f0-4503-88fd-605f4bd282fe"
+Parent: "be684c02-919c-45f3-8a53-61ef109c5ea9"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: /sitecore/content/CHU/chu/Presentation/Available Renderings/Navigation
+Signature: yV1i07VGcscx2s/Wt3Iioa4c5NO5q2S66HoLLTxAWPw=
+Modified: 639344342471446307
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Headless Variants\Image.yml
+ID: "ae99dac3-6dd2-488b-bf2f-f777c3cd589b"
+Parent: "862056ba-ba9d-4794-8360-96d99048cfc0"
+Template: "49c111d0-6867-4798-a724-1f103166e6e9"
+Path: /sitecore/content/CHU/chu/Presentation/Headless Variants/Image
+Signature: ZM633ZG7pXjEnZioD9KTTLHeBbGdXpbs1z/s+je7DQ0=
+Modified: 639344342471446307
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Headless Variants\LinkList.yml
+ID: "10bc245a-6bbc-4598-8def-fe835805b1f9"
+Parent: "862056ba-ba9d-4794-8360-96d99048cfc0"
+Template: "49c111d0-6867-4798-a724-1f103166e6e9"
+Path: /sitecore/content/CHU/chu/Presentation/Headless Variants/LinkList
+Signature: 0h/AALNZaZX0SgaLijl1JAZl3z7gWfDm8aT0+xLeglI=
+Modified: 639344342471446307
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Headless Variants\Promo.yml
+ID: "39391e49-6bff-46f0-8b92-4ae7eb03cf06"
+Parent: "862056ba-ba9d-4794-8360-96d99048cfc0"
+Template: "49c111d0-6867-4798-a724-1f103166e6e9"
+Path: /sitecore/content/CHU/chu/Presentation/Headless Variants/Promo
+Signature: Rq9Qxn2oomNG6ezj31aGg/jyUjtMioabsex1RgLO8oU=
+Modified: 639344342471496306
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Headless Variants\RichText.yml
+ID: "5c74dcdc-3686-4fd7-9a40-0032445e3ddd"
+Parent: "862056ba-ba9d-4794-8360-96d99048cfc0"
+Template: "49c111d0-6867-4798-a724-1f103166e6e9"
+Path: /sitecore/content/CHU/chu/Presentation/Headless Variants/RichText
+Signature: MtB8rq2usgXX7uHJc0o6M7qJIwwMbJnawrJLv6Dy1a8=
+Modified: 639344342471496306
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Add highlight.yml
+ID: "38085a84-7fc0-46df-9822-281fa42a5d38"
+Parent: "8e5ab6d7-d06b-4940-b7e1-e48873c76398"
+Template: "c6dc7393-15bb-4cd7-b798-ab63e77ebac4"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Add highlight
+Signature: f19vYXS5EshGHABv/WloM0VKZpIRvbD/O4rjWwpT9rM=
+Modified: 639344342471596288
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Background color.yml
+ID: "c5ad765a-10af-43ce-bc42-a15ac07e9b8d"
+Parent: "8e5ab6d7-d06b-4940-b7e1-e48873c76398"
+Template: "c6dc7393-15bb-4cd7-b798-ab63e77ebac4"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Background color
+Signature: QPX6uTI3gswgA/gYPf5LlCB1I/ShcNPaUOrnNXIgMm8=
+Modified: 639344342471596288
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Container.yml
+ID: "763deeaa-4c0d-4c40-bff1-4907b82c06b2"
+Parent: "8e5ab6d7-d06b-4940-b7e1-e48873c76398"
+Template: "c6dc7393-15bb-4cd7-b798-ab63e77ebac4"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Container
+Signature: K0WBSoU5Ad/TdRN7kDTypVVvFkAH1HANE8CoWm4iABQ=
+Modified: 639344342471696274
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Content alignment.yml
+ID: "961a0b19-ddf5-48ac-92b7-ab080a449402"
+Parent: "8e5ab6d7-d06b-4940-b7e1-e48873c76398"
+Template: "c6dc7393-15bb-4cd7-b798-ab63e77ebac4"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Content alignment
+Signature: jiy06U+KM8mnqzLjR8l+koIpQ1YEh0nPuC551pm+1QA=
+Modified: 639344342471696274
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Navigation.yml
+ID: "34568e37-7bd2-4682-8973-117555f287e7"
+Parent: "8e5ab6d7-d06b-4940-b7e1-e48873c76398"
+Template: "c6dc7393-15bb-4cd7-b798-ab63e77ebac4"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Navigation
+Signature: Wuze8fU4gtpn4sDHmcRgBmwiW4QGGUQ7JG5MpJHuLFk=
+Modified: 639344342471746265
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Promo.yml
+ID: "19c7473c-9ca7-4bd7-b5f3-e76542457e29"
+Parent: "8e5ab6d7-d06b-4940-b7e1-e48873c76398"
+Template: "c6dc7393-15bb-4cd7-b798-ab63e77ebac4"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Promo
+Signature: MzQIZsqFzDCr+TumH55r678mdITqkys3Fuops3O2WIM=
+Modified: 639344342471796263
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Headless Variants\LinkList\Default.yml
+ID: "8561eda5-c6d7-494a-944f-69b3fa1e95e8"
+Parent: "10bc245a-6bbc-4598-8def-fe835805b1f9"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/content/CHU/chu/Presentation/Headless Variants/LinkList/Default
+Signature: FpmGbjxslnHO8npmkFfTy8XnnO4bZHzbNZlb7YlUzhw=
+Modified: 639344342471496306
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Headless Variants\Navigation\Default.yml
+ID: "40d03280-8230-4af2-a3d1-4170f1bae0a7"
+Parent: "27469eea-c8e5-4d0a-ac51-d5464cbeff66"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/content/CHU/chu/Presentation/Headless Variants/Navigation/Default
+Signature: 3r3zhBCRAk95twjllwV3lWSNEKnzMIkRPJvwwj4PvmM=
+Modified: 639344342471496306
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Headless Variants\PageContent\Default.yml
+ID: "89cc65e2-92dd-47a4-bfdb-548caaa63805"
+Parent: "301fb001-8cce-4638-89b0-3a7ffe1f0d18"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/content/CHU/chu/Presentation/Headless Variants/PageContent/Default
+Signature: Lc2gRBYolBs6//g7Yi8M3s8iu0QI2qu5cfC+lPtMkkM=
+Modified: 639344342471496306
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Headless Variants\Promo\Default.yml
+ID: "13617cae-5025-497b-a9e6-e1ec548c96bf"
+Parent: "39391e49-6bff-46f0-8b92-4ae7eb03cf06"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/content/CHU/chu/Presentation/Headless Variants/Promo/Default
+Signature: hrou/wrcQe4ot9GYkJNB3/LWghglanRxz4OH1iQceCE=
+Modified: 639344342471496306
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Add highlight\Highlighted right.yml
+ID: "ce504481-69c6-48c7-8563-e7363c24f3b0"
+Parent: "38085a84-7fc0-46df-9822-281fa42a5d38"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Add highlight/Highlighted right
+Signature: jtwRyihNajcPOUATE/dgB+4DCpPFHRyLdo97PbkF1Z0=
+Modified: 639344342471596288
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Add highlight\Highlighted top.yml
+ID: "58c3163b-978c-48a0-b853-da4e480d1252"
+Parent: "38085a84-7fc0-46df-9822-281fa42a5d38"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Add highlight/Highlighted top
+Signature: vNJ/rks9wadecBBkb3R9LMhCtp7d9WftPFNj+jatATE=
+Modified: 639344342471596288
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Background color\Clean background.yml
+ID: "9b6ec6e4-4ae8-4321-8fd4-76cc9a078c05"
+Parent: "c5ad765a-10af-43ce-bc42-a15ac07e9b8d"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Background color/Clean background
+Signature: o8xqm8BORaum9UPPtJovtmrIdfmRMAo9c2zHNAsXupY=
+Modified: 639344342471596288
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Background color\Color background.yml
+ID: "48386b27-08e1-4aa6-94f1-4f411d47796c"
+Parent: "c5ad765a-10af-43ce-bc42-a15ac07e9b8d"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Background color/Color background
+Signature: mehgW56RRuwVXNv8pCZCdIvaPnqT2zWVn1u16p1bI54=
+Modified: 639344342471596288
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Background layout\parallax-background.yml
+ID: "104049ef-d2e2-473f-8a02-1f0018288d58"
+Parent: "c5ca3499-e6f7-4cf3-970a-371627bb0088"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: "/sitecore/content/CHU/chu/Presentation/Styles/Background layout/parallax-background"
+Signature: AH/8GM4+E+LGDjgvtstTDkngDw/prYUB6DZ2kuYo/W0=
+Modified: 639344342471646275
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Common\Boxed.yml
+ID: "48845e87-9e31-45e6-a4ff-6df026d6ab4f"
+Parent: "52911004-6a38-4b42-8307-5f805b54d516"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Common/Boxed
+Signature: 6OE2m8a3ChrnapquqqhJ2zU2QHAK3rAzenRqrAr/LNE=
+Modified: 639344342471646275
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Common\Button link style.yml
+ID: "a93b8a8e-09df-411a-a4d1-b39bde6e4ad3"
+Parent: "52911004-6a38-4b42-8307-5f805b54d516"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Common/Button link style
+Signature: ZkuoZpbWCGj7V7tIuDamce7rOTDqj540KssZ2eHZjcU=
+Modified: 639344342471646275
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Common\No borders.yml
+ID: "63b3a6b0-6b7a-4ee1-86a1-1700c7d424e5"
+Parent: "52911004-6a38-4b42-8307-5f805b54d516"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Common/No borders
+Signature: yguOvdVgIoVAYKjDrn3Z/lmJW4xUWRPcmEJPLpg9tvs=
+Modified: 639344342471696274
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Content alignment\Align content right.yml
+ID: "b00dafaf-8157-4ade-8c8e-7a7e5cde6c13"
+Parent: "961a0b19-ddf5-48ac-92b7-ab080a449402"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Content alignment/Align content right
+Signature: jZaCOM/gyEwY3SCAQMiZWfKiFnxgbLgjEd0OqvuZvSk=
+Modified: 639344342471696274
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Image\Image default size.yml
+ID: "4e6a099f-19bd-49f5-94cd-96fb4ca5bd3d"
+Parent: "d66ffb10-0f15-42ec-9eb4-2abac3b30ab0"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Image/Image default size
+Signature: WozRqenu8z7C5t874NpFzktE+E3o0HUeWGREVWPt7aA=
+Modified: 639344342471746265
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Link list\List vertical.yml
+ID: "0d139162-ac53-4a33-b8b6-f2708e95adb4"
+Parent: "d15ec08d-9658-44fb-9832-a645d27680c8"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Link list/List vertical
+Signature: HKQs3E4NC1j8K/7ld1cTcEyowSOgwIhDIpU40Zz0DmE=
+Modified: 639344342471746265
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Navigation\navigation-fat.yml
+ID: "cc8063e7-9334-4e2e-8503-a5f56a876235"
+Parent: "34568e37-7bd2-4682-8973-117555f287e7"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: "/sitecore/content/CHU/chu/Presentation/Styles/Navigation/navigation-fat"
+Signature: 5+ra2m4gQ+5DkOIQLC7Z+D//gf4EdMOMyr6BXmKb4fM=
+Modified: 639344342471746265
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Navigation\Sitemap navigation.yml
+ID: "46c96410-751a-4d8b-af41-bb286b4f9926"
+Parent: "34568e37-7bd2-4682-8973-117555f287e7"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Navigation/Sitemap navigation
+Signature: 8Qe0nfTF4cao5nb8cw0GtQSAPp7s/WEVLF3X7yw6lOE=
+Modified: 639344342471746265
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Promo\Promo hero.yml
+ID: "730f9a07-7c8d-43ae-bd07-b4632b571773"
+Parent: "19c7473c-9ca7-4bd7-b5f3-e76542457e29"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Promo/Promo hero
+Signature: eQCVQsVGLzWmW6xsZejl/06GuWn3fI3eOSDOf6HKYME=
+Modified: 639344342471846251
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Promo\Promo shadow.yml
+ID: "94534c95-c098-4366-8049-3a92597109b9"
+Parent: "19c7473c-9ca7-4bd7-b5f3-e76542457e29"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Promo/Promo shadow
+Signature: pG9YP7PEd/cnT2WSxFWNzt9Gs0XlCJtEbSQnSP/cPoA=
+Modified: 639344342471846251
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Promo\promo-bottom-link.yml
+ID: "cb5ef443-bbab-4ba6-8bb6-4a920250cddd"
+Parent: "19c7473c-9ca7-4bd7-b5f3-e76542457e29"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: "/sitecore/content/CHU/chu/Presentation/Styles/Promo/promo-bottom-link"
+Signature: nYfAVyuJAMAqbl5W0C8DoeG/k6J07A/L2Hyq0aGoCAM=
+Modified: 639344342471846251
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Data.yml
+ID: "8b14982d-9c82-4d5d-b41a-892d4f8bea1b"
+Parent: "690287c4-e448-49b6-94d4-0b16954f84ef"
+Template: "a29d272e-9d48-453c-9e9d-b47585fa7f20"
+Path: /sitecore/content/CHU/chu/Data
+Signature: vzGqnl3Nkyn4xBlfOYCUTYuVXKwgT5f3cyr07u18tjY=
+Modified: 639344342471346325
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Dictionary.yml
+ID: "74a3a9f5-1b33-4612-be40-06d1135fd7fc"
+Parent: "690287c4-e448-49b6-94d4-0b16954f84ef"
+Template: "0a2847e6-9885-450b-b61e-f9e6528480ef"
+Path: /sitecore/content/CHU/chu/Dictionary
+Signature: yuLEFb4hW1ysVWKKIhRVPP6588f4BhmZ1ZTmTWDV+kg=
+Modified: 639344342471396319
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation.yml
+ID: "6b931d80-4fe8-4b20-84bf-51fbf466e7e2"
+Parent: "690287c4-e448-49b6-94d4-0b16954f84ef"
+Template: "0a70fa73-8923-4a6e-abf3-4134f25f3221"
+Path: /sitecore/content/CHU/chu/Presentation
+Signature: wX8idYWuFPKJDrWDo3q6bCbU8BWe7eJkbXOhfZni3U4=
+Modified: 639344342471396319
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Data\Images.yml
+ID: "d5020d24-ecbb-4f71-8c72-16f4c4d3fa66"
+Parent: "8b14982d-9c82-4d5d-b41a-892d4f8bea1b"
+Template: "f7a45276-87f1-4ea5-bf25-e3c7cb7aa993"
+Path: /sitecore/content/CHU/chu/Data/Images
+Signature: YczyFF0xMQpp0mh6AyIUtIyszhP4cy1T1BuYwutgf8M=
+Modified: 639344342471346325
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Data\Link Lists.yml
+ID: "4baf1d59-6b50-4adc-a396-447311cafd6b"
+Parent: "8b14982d-9c82-4d5d-b41a-892d4f8bea1b"
+Template: "c237d144-647a-4afe-aa7b-1570f3e3f139"
+Path: /sitecore/content/CHU/chu/Data/Link Lists
+Signature: tu1yS5bHhLiTp2vSQ9KOx3iIVGY2QVpPFpQXPvnO/PA=
+Modified: 639344342471346325
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Data\Promos.yml
+ID: "0d438b07-3e96-49a7-abc2-4bf000b6ad6c"
+Parent: "8b14982d-9c82-4d5d-b41a-892d4f8bea1b"
+Template: "8fe7f8dc-cb5d-42c2-99f8-76608c243f10"
+Path: /sitecore/content/CHU/chu/Data/Promos
+Signature: 9Xaq/536uwWpNxP/tTS/CPLFKEsyMHMlFASBbVpZ5ic=
+Modified: 639344342471346325
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Data\Texts.yml
+ID: "809238b9-0936-4ab4-9b9a-180185b44a1f"
+Parent: "8b14982d-9c82-4d5d-b41a-892d4f8bea1b"
+Template: "b762d567-87f5-493c-bb48-0c455d834457"
+Path: /sitecore/content/CHU/chu/Data/Texts
+Signature: aDz8GM5j2/BGeLnh0+0gifetCowVTjI7H0AJq0/SPMM=
+Modified: 639344342471396319
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Headless Variants.yml
+ID: "862056ba-ba9d-4794-8360-96d99048cfc0"
+Parent: "6b931d80-4fe8-4b20-84bf-51fbf466e7e2"
+Template: "da26c636-96e1-45e4-88d6-3fcec70d5699"
+Path: /sitecore/content/CHU/chu/Presentation/Headless Variants
+Signature: mLtUeYhV/vRro6HM1CfCUmlAD7siljT1szR8v6NMYrM=
+Modified: 639344342471446307
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Placeholder Settings.yml
+ID: "16597f0f-de73-4297-abbc-1311d33332f1"
+Parent: "6b931d80-4fe8-4b20-84bf-51fbf466e7e2"
+Template: "52288e39-7830-4694-b62d-32a54c6ef7ba"
+Path: /sitecore/content/CHU/chu/Presentation/Placeholder Settings
+Signature: rt43SUo/2B67ObtA2FdOd9MOeiakoqlz1zhZNygWxvA=
+Modified: 639344342471546296
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles.yml
+ID: "8e5ab6d7-d06b-4940-b7e1-e48873c76398"
+Parent: "6b931d80-4fe8-4b20-84bf-51fbf466e7e2"
+Template: "c6dc7393-15bb-4cd7-b798-ab63e77ebac4"
+Path: /sitecore/content/CHU/chu/Presentation/Styles
+Signature: Je9JiFjA/U2quAw4/vypdWB6x3zvHBUst6N3PdL0piE=
+Modified: 639344342471546296
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Settings\Site Grouping.yml
+ID: "182f3ed5-a91a-40ad-aef0-2cad9b46818d"
+Parent: "a1d14776-0191-4618-aca0-3a32e76ac5f8"
+Template: "8357f958-9aaa-46db-8898-36448a96356f"
+Path: /sitecore/content/CHU/chu/Settings/Site Grouping
+Signature: g0zbkjpNtAmWF7hx4jTCRtkNdutZ32SzwaLYHQYHLtI=
+Modified: 639344342471896245
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Settings\Sitemap.yml
+ID: "9a7d092d-0fc2-4931-afb9-549d837fe506"
+Parent: "a1d14776-0191-4618-aca0-3a32e76ac5f8"
+Template: "c71d8566-35c8-49b7-a84d-9d176e9cbd05"
+Path: /sitecore/content/CHU/chu/Settings/Sitemap
+Signature: HWzJrccv+mhN8tqDQldQGLRNCA31wLJSZ6L9dzKqzLQ=
+Modified: 639344342471896245
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Available Renderings\FEaaS.yml
+ID: "8e5ebf99-9ab7-40e3-bdba-a77c55420e97"
+Parent: "be684c02-919c-45f3-8a53-61ef109c5ea9"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: /sitecore/content/CHU/chu/Presentation/Available Renderings/FEaaS
+Signature: 99zSIA93WSyY6Jqy7acz6fHFdjDPuVqITlbOUHvSKo8=
+Modified: 639344342471396319
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Available Renderings\Forms.yml
+ID: "900db2d4-5695-44c2-b64d-e4a2a599955d"
+Parent: "be684c02-919c-45f3-8a53-61ef109c5ea9"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: /sitecore/content/CHU/chu/Presentation/Available Renderings/Forms
+Signature: vLAStAnvROOXoqUH3bj6Z9LlcbCaU/aTGkHKFckVh48=
+Modified: 639344342471396319
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Available Renderings\Page Content.yml
+ID: "9a6deca3-4c72-4b11-b6f9-5f50625a1fad"
+Parent: "be684c02-919c-45f3-8a53-61ef109c5ea9"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: /sitecore/content/CHU/chu/Presentation/Available Renderings/Page Content
+Signature: 3Hcbxd4HjfV6A37FA+jgZRTuZgHCgIOQqxwgCo9n24Q=
+Modified: 639344342471446307
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Available Renderings\Page Structure.yml
+ID: "53207fe6-65af-47d3-a74b-e3cea1bb5dfe"
+Parent: "be684c02-919c-45f3-8a53-61ef109c5ea9"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: /sitecore/content/CHU/chu/Presentation/Available Renderings/Page Structure
+Signature: LHY6HkZm4mko/U+jLOaO+ieYUQYkya4x5poBN28E6gM=
+Modified: 639344342471446307
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Headless Variants\Navigation.yml
+ID: "27469eea-c8e5-4d0a-ac51-d5464cbeff66"
+Parent: "862056ba-ba9d-4794-8360-96d99048cfc0"
+Template: "49c111d0-6867-4798-a724-1f103166e6e9"
+Path: /sitecore/content/CHU/chu/Presentation/Headless Variants/Navigation
+Signature: y8Ff7KAbaQQSkuCRlS6f0Xn3tiHu8xHUP5bFKcgN+fA=
+Modified: 639344342471496306
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Headless Variants\PageContent.yml
+ID: "301fb001-8cce-4638-89b0-3a7ffe1f0d18"
+Parent: "862056ba-ba9d-4794-8360-96d99048cfc0"
+Template: "49c111d0-6867-4798-a724-1f103166e6e9"
+Path: /sitecore/content/CHU/chu/Presentation/Headless Variants/PageContent
+Signature: USp0sjvXCFVJ9hqm1lCvpt+7T5VRcjP9XLRnLEi7tRY=
+Modified: 639344342471496306
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Headless Variants\Title.yml
+ID: "fed5d299-2c5c-4c6e-986e-bd0309a191df"
+Parent: "862056ba-ba9d-4794-8360-96d99048cfc0"
+Template: "49c111d0-6867-4798-a724-1f103166e6e9"
+Path: /sitecore/content/CHU/chu/Presentation/Headless Variants/Title
+Signature: 5LjRM58pZUB5GLPD8PF29k+yHpLPu9QFnWPLyREkEdM=
+Modified: 639344342471546296
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Placeholder Settings\Partial Design.yml
+ID: "7ea17179-e3e3-4951-abc1-7c9aa962d45d"
+Parent: "16597f0f-de73-4297-abbc-1311d33332f1"
+Template: "52288e39-7830-4694-b62d-32a54c6ef7ba"
+Path: /sitecore/content/CHU/chu/Presentation/Placeholder Settings/Partial Design
+Signature: T5457QOY2Helr3+UwIKm42jFgyf2O3t2FUjDUkxapt4=
+Modified: 639344342471546296
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Background layout.yml
+ID: "c5ca3499-e6f7-4cf3-970a-371627bb0088"
+Parent: "8e5ab6d7-d06b-4940-b7e1-e48873c76398"
+Template: "c6dc7393-15bb-4cd7-b798-ab63e77ebac4"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Background layout
+Signature: zEti4xaS1lxnfLRusWYrpJ/lA6t0cfPs6Qy/P0bcdbI=
+Modified: 639344342471646275
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Common.yml
+ID: "52911004-6a38-4b42-8307-5f805b54d516"
+Parent: "8e5ab6d7-d06b-4940-b7e1-e48873c76398"
+Template: "c6dc7393-15bb-4cd7-b798-ab63e77ebac4"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Common
+Signature: O4SrdkQkT7NWU6hqtbOb/yF1FI2VTLceSz/5b4cx8CY=
+Modified: 639344342471646275
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Image.yml
+ID: "d66ffb10-0f15-42ec-9eb4-2abac3b30ab0"
+Parent: "8e5ab6d7-d06b-4940-b7e1-e48873c76398"
+Template: "c6dc7393-15bb-4cd7-b798-ab63e77ebac4"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Image
+Signature: 0/6b3/jPn8U/ciFAwGLZR5l/NImwtoUWNWdxxMh7j+E=
+Modified: 639344342471746265
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Link list.yml
+ID: "d15ec08d-9658-44fb-9832-a645d27680c8"
+Parent: "8e5ab6d7-d06b-4940-b7e1-e48873c76398"
+Template: "c6dc7393-15bb-4cd7-b798-ab63e77ebac4"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Link list
+Signature: R33u46H90wJvdAjeRdW4tvxvgULagNtqwz7Q3uBPEvM=
+Modified: 639344342471746265
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Rich text.yml
+ID: "01d85188-0963-47af-99b8-d97baf6ac215"
+Parent: "8e5ab6d7-d06b-4940-b7e1-e48873c76398"
+Template: "c6dc7393-15bb-4cd7-b798-ab63e77ebac4"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Rich text
+Signature: nO0oh0tGTpLLHqor6TDb5rEOJUE78JPcyy7RpFfunFs=
+Modified: 639344342471846251
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Spacing.yml
+ID: "d4e92f2c-dddf-425e-b0e3-76c997af5438"
+Parent: "8e5ab6d7-d06b-4940-b7e1-e48873c76398"
+Template: "c6dc7393-15bb-4cd7-b798-ab63e77ebac4"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Spacing
+Signature: 2HP2TjK7ABpcaLfxI5hiSxR24MLSscGHu/ufI4K0Jb4=
+Modified: 639344342471846251
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Settings\Site Grouping\chu.yml
+ID: "f6e07ced-e176-4c3b-bf6e-9cb9a076aa4e"
+Parent: "182f3ed5-a91a-40ad-aef0-2cad9b46818d"
+Template: "e46f3af2-39fa-4866-a157-7017c4b2a40c"
+Path: /sitecore/content/CHU/chu/Settings/Site Grouping/chu
+Signature: Wrxv1KA3HIY+lghnXuMAB1uGKvzn7kvFF5sgoeOvTHM=
+Modified: 639344342471896245
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Headless Variants\Image\Default.yml
+ID: "d1e84c25-55c6-4695-a844-615b50ed93a1"
+Parent: "ae99dac3-6dd2-488b-bf2f-f777c3cd589b"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/content/CHU/chu/Presentation/Headless Variants/Image/Default
+Signature: s9fLUajd3IvCdluYm5MbIdeIj73YdappblJCqYlOIko=
+Modified: 639344342471446307
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Headless Variants\RichText\Default.yml
+ID: "c3801934-05f3-48f1-b9d0-542659ceea92"
+Parent: "5c74dcdc-3686-4fd7-9a40-0032445e3ddd"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/content/CHU/chu/Presentation/Headless Variants/RichText/Default
+Signature: hQT3EtjqUbkJtfeHImDuZHB3oBTDMQXIE9yHeBvTwlE=
+Modified: 639344342471546296
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Headless Variants\Title\Default.yml
+ID: "243815a1-7a40-45ed-8fae-a8804264a1ba"
+Parent: "fed5d299-2c5c-4c6e-986e-bd0309a191df"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: /sitecore/content/CHU/chu/Presentation/Headless Variants/Title/Default
+Signature: BVwoyTAGOqwq4gy8eCJhkn/ny8kczYGSN67hzZ7S80o=
+Modified: 639344342471546296
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Add highlight\Highlighted bottom.yml
+ID: "b4545403-4401-4aa8-bf76-58e6d71c7d6d"
+Parent: "38085a84-7fc0-46df-9822-281fa42a5d38"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Add highlight/Highlighted bottom
+Signature: BcJGFIV/cGXca678YQcI0EaNLxNpUxgYLrV0DXyDcZU=
+Modified: 639344342471596288
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Add highlight\Highlighted left.yml
+ID: "497d955d-dd9a-4cff-890d-f46716b2b852"
+Parent: "38085a84-7fc0-46df-9822-281fa42a5d38"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Add highlight/Highlighted left
+Signature: 0aqLgy+ubMy1zvLA+pugolsMDJahjg5Avjw/vrVbCuY=
+Modified: 639344342471596288
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Background color\Dark background.yml
+ID: "7aa9ad84-1dc5-4bef-869f-ebe1caec8789"
+Parent: "c5ad765a-10af-43ce-bc42-a15ac07e9b8d"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Background color/Dark background
+Signature: ngRowF0735KBgI20ZAH91tIoaaOGu0ahyeJ1zSoUgSE=
+Modified: 639344342471596288
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Background color\Gray background.yml
+ID: "ff436fd9-5f38-41e2-8f00-907963a669c0"
+Parent: "c5ad765a-10af-43ce-bc42-a15ac07e9b8d"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Background color/Gray background
+Signature: DbSoJGxiSZvL/LwpKMnY1R9NYYufr2whoJtPSFvi/X0=
+Modified: 639344342471646275
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Background layout\cover-background.yml
+ID: "c203808a-f89a-477e-9076-4b202ab4e59e"
+Parent: "c5ca3499-e6f7-4cf3-970a-371627bb0088"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: "/sitecore/content/CHU/chu/Presentation/Styles/Background layout/cover-background"
+Signature: FmTY6dVOwOaHzlsTik8zf3vsyIk+DkJJHFlstehcQdc=
+Modified: 639344342471646275
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Background layout\fix-background.yml
+ID: "90d7362a-040f-42ea-9225-7226c1abfd79"
+Parent: "c5ca3499-e6f7-4cf3-970a-371627bb0088"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: "/sitecore/content/CHU/chu/Presentation/Styles/Background layout/fix-background"
+Signature: pe8pfduHeP9VzB/t+CrI0wQSaS+NDeC4JJJGe3vvqkc=
+Modified: 639344342471646275
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Container\Bordered.yml
+ID: "6b25f2f7-7a3c-45e2-a26d-58d00753cfc5"
+Parent: "763deeaa-4c0d-4c40-bff1-4907b82c06b2"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Container/Bordered
+Signature: FrzFx0rXIvloKmt8E0bpW+W0QqOHz8VfKaL6XXd/4Ys=
+Modified: 639344342471696274
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Container\Centered.yml
+ID: "91b9a995-fcab-4b04-af04-ac5d8c35b848"
+Parent: "763deeaa-4c0d-4c40-bff1-4907b82c06b2"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Container/Centered
+Signature: y0rSEu1qDcXnEqGtd/Ubs5eD1qyT3ONA9YmjGcDaxxg=
+Modified: 639344342471696274
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Content alignment\Align content center.yml
+ID: "1b7a434d-1fbc-43a2-a477-ba31f1117736"
+Parent: "961a0b19-ddf5-48ac-92b7-ab080a449402"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Content alignment/Align content center
+Signature: vWimsw3pCi/xcZs1WNjPsK5YYppoglH2M7SDy+IViN0=
+Modified: 639344342471696274
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Content alignment\Align content left.yml
+ID: "6df438f5-5d51-4d7e-a0fa-cbdd5033360e"
+Parent: "961a0b19-ddf5-48ac-92b7-ab080a449402"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Content alignment/Align content left
+Signature: anr+ZmcMDyKDcCC3DBsQunGscgvTzID1eJTAOtQQsQI=
+Modified: 639344342471696274
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Navigation\navigation-main-horizontal.yml
+ID: "87754beb-f0d3-4ef5-bc04-4273dfc5cdbe"
+Parent: "34568e37-7bd2-4682-8973-117555f287e7"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: "/sitecore/content/CHU/chu/Presentation/Styles/Navigation/navigation-main-horizontal"
+Signature: rdpJDj6JeBPVC3E7TdvwjyPggF6k0NHXwOHHimj26Is=
+Modified: 639344342471746265
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Navigation\navigation-main.yml
+ID: "936ade46-f183-498d-a16f-5d80179cd771"
+Parent: "34568e37-7bd2-4682-8973-117555f287e7"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: "/sitecore/content/CHU/chu/Presentation/Styles/Navigation/navigation-main"
+Signature: y90daiz2rwY9nglQAY4yNR5pYQ4SAG4jt5IQ9ub0kgA=
+Modified: 639344342471796263
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Navigation\navigation-mobile.yml
+ID: "75e1c74c-7819-42a9-b6cb-8464a101a20e"
+Parent: "34568e37-7bd2-4682-8973-117555f287e7"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: "/sitecore/content/CHU/chu/Presentation/Styles/Navigation/navigation-mobile"
+Signature: X2wAdgtr6uG7TO7VfhFGsS2S/DePNuJTSkwnkypi+Gc=
+Modified: 639344342471796263
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Navigation\navigation-sidebar.yml
+ID: "901e96bd-28e7-4d94-9cb4-987b9d8ea85c"
+Parent: "34568e37-7bd2-4682-8973-117555f287e7"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: "/sitecore/content/CHU/chu/Presentation/Styles/Navigation/navigation-sidebar"
+Signature: 0UAURcNWO4EEpJPMlvhHi2sH4eQiTLtv+ulmwWpUmbI=
+Modified: 639344342471796263
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Rich text\Custom bullet points.yml
+ID: "026402a5-e3db-428e-a910-f5fc82286147"
+Parent: "01d85188-0963-47af-99b8-d97baf6ac215"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Rich text/Custom bullet points
+Signature: H/q1Fzc2USvnuaqcAoaML9ENLdKzk+XfwCJfYQWvU8g=
+Modified: 639344342471846251
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Spacing\Indent bottom.yml
+ID: "ccddb1df-da67-4793-b93d-d2fdd311c22c"
+Parent: "d4e92f2c-dddf-425e-b0e3-76c997af5438"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Spacing/Indent bottom
+Signature: xFxY08NYVoob1Qa1/NC8HVa6Jh+Z77NQZdfjc49G0O8=
+Modified: 639344342471846251
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Spacing\Indent side.yml
+ID: "ac981d5b-a196-4cc1-b188-b2cffcf7ab76"
+Parent: "d4e92f2c-dddf-425e-b0e3-76c997af5438"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Spacing/Indent side
+Signature: 9Yo8WLoYbUIEN/EbjRerQ0irZDZD01LVsieQaIpum70=
+Modified: 639344342471846251
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\content\chu\Presentation\Styles\Spacing\Indent top.yml
+ID: "5c62c022-ab0c-43eb-8046-1bfd8cab774e"
+Parent: "d4e92f2c-dddf-425e-b0e3-76c997af5438"
+Template: "6b8aabef-d650-46e0-97d0-c0b04f7f016b"
+Path: /sitecore/content/CHU/chu/Presentation/Styles/Spacing/Indent top
+Signature: Sb31G2z1C27pqNPKSTMYse1gYF4ArvBfHlGP+5ZZOXY=
+Modified: 639344342471896245

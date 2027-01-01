@@ -1,0 +1,42 @@
+﻿---
+ID: "1142ef7e-ead1-4e6b-96fe-424287ca1728"
+Parent: "2eea4c9a-1b81-4847-bc3d-31f755083d65"
+Template: "523635c4-0d78-4db1-b5af-51254002ac21"
+Path: /sitecore/content/CHU/chu/Data/FAQs/Admissions FAQ
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1f1787e4-f118-4e0b-8b55-09680ca9b00a"
+      Hint: SearchButtonText
+      Value: Search
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261229T112140Z
+    - ID: "415b0598-263f-4720-ba67-5cb9ecc1ef67"
+      Hint: AllLabel
+      Value: All
+    - ID: "7bbee925-175f-47bc-8424-4975a3a743e1"
+      Hint: SearchPlaceholder
+      Value: |
+        Search questions, for example "scholarship"
+    - ID: "82e8a241-93c6-446e-962f-291ca5e62def"
+      Hint: Title
+      Value: Admissions FAQ
+    - ID: "861e3baf-224b-47e2-881d-5428a30f8852"
+      Hint: Description
+      Value: What you need to apply, what it costs and how international students join us.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "12b62d60-e0e3-46d5-a938-08b8e7f2e4a7"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "bc14fa69-889d-4fe8-a19a-94deb8e473ea"
+      Hint: Eyebrow
+      Value: ADMISSIONS
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261229T112205Z

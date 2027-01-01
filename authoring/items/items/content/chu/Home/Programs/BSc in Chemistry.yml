@@ -1,0 +1,42 @@
+﻿---
+ID: "cbe5fba0-2a0a-445c-a0b4-aa81461f2afc"
+Parent: "f6ccb21a-43bd-47c4-9663-27266cdd7779"
+Template: "00b5d5f3-55e7-46d4-993e-485f8bae2489"
+Path: /sitecore/content/CHU/chu/Home/Programs/BSc in Chemistry
+SharedFields:
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{29C52041-B1D3-47BA-AE5A-A214B2FF252A}" />
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20270101T093519Z
+    - ID: "396bc1c4-a4a5-4e7d-85c6-6157c189db16"
+      Hint: Title
+      Value: BSc in Chemistry
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: BSc in Chemistry
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\roaa.m.lotfy@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\roaa.m.lotfy@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "af099e77-0190-4cee-a9b9-da0085af5aa2"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\roaa.m.lotfy@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T093519Z

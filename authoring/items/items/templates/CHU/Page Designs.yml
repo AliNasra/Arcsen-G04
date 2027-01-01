@@ -10,9 +10,12 @@ SharedFields:
 - ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
   Hint: __Base template
   Value: "{DAAF41FD-96DB-4892-BE99-F62F16D036C4}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 1000
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-  Value: "e57327c4-3752-41e3-933d-88ba2c862692"
+  Value: "c00460fd-4aba-47d3-abd6-7f18c46e6560"
 - ID: "f7d48a55-2158-4f02-9356-756654404f73"
   Hint: __Standard values
   Value: "{7446C60F-57F2-43B5-9CA8-33B16F1CAD48}"
@@ -34,11 +37,11 @@ Languages:
         sitecore\ali.nasra1894@gmail.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "ac7a8b77-1f9a-4b73-95e1-bf151b7bccd2"
+      Value: "4a1049c8-fcf0-47db-9b3e-13e40869a73e"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\ali.nasra1894@gmail.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20261221T103527Z
+      Value: 20261228T000723Z

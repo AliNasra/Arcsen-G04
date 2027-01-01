@@ -1,0 +1,87 @@
+﻿---
+ID: "d011406b-07e7-4fba-bb14-16586f21fbc1"
+Parent: "6a5ae340-1024-4d66-a7a9-0707728a1915"
+Template: "1689e750-4fe3-487e-872c-ab054145c590"
+Path: /sitecore/content/CHU/chu/Data/Course/Construction Materials
+SharedFields:
+- ID: "52833d2e-ffaf-4bea-bc7a-e636cdb76f44"
+  Hint: OfferedBy
+  Value: "{A7208815-18D8-4870-B1DE-30B778896DC1}"
+- ID: "aa901562-a703-4bab-b481-3a43ff47ca1c"
+  Hint: CreditHours
+  Value: 3
+- ID: "ba6e60dd-94e2-4e98-9411-db77ae2c3f2a"
+  Hint: CourseCode
+  Value: "CE-220"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "a717d670-c330-45e6-be53-817564c52b08"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T104414Z
+    - ID: "48cf041d-9088-459c-9048-d673d6529e7c"
+      Hint: Description
+      Value: "<p>قارن الخرسانة والصلب والركام من حيث المقاومة والصلابة والمتانة. اربط ملاحظات المعمل باختيار المواد حسب الأحمال وظروف التعرّض وقيود التنفيذ.</p><p><strong>نواتج التعلّم:</strong> تفسّر نتائج الاختبارات، وتفرّق بين اختلاف الخواص وأخطاء القياس المحتملة، وتبرّر اختيار المادة حسب متطلبات المشروع.</p><p><strong>نموذج توضيحي للتقييم:</strong> سجلات المعمل وتقرير مقارنة واختبار تحريري أو عملي. التوصيف المعتمد بيحدد الدرجات وشروط النجاح.</p>"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: قارن خصائص مواد البناء الشائعة باستخدام الاختبارات المعملية.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "ed387472-663b-474e-8805-d2e924173cc6"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "bf6533d8-e04d-4467-a591-f8ec329aec09"
+      Hint: Title
+      Value: مواد البناء
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235048Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T102145Z
+    - ID: "48cf041d-9088-459c-9048-d673d6529e7c"
+      Hint: Description
+      Value: "<p>Compare concrete, steel and aggregates by examining strength, stiffness and durability. Connect laboratory observations to material selection for different loads, exposure conditions and construction constraints.</p><p><strong>Learning outcomes:</strong> Interpret test results, distinguish material variation from possible measurement error and justify a material choice against project requirements.</p><p><strong>Illustrative assessment:</strong> Laboratory records, a comparative materials report and a written or practical test. The approved syllabus sets grade weights and pass rules.</p>"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Use laboratory tests to compare the properties of common construction materials.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b3953940-c5b9-4d7f-8cc4-def8dbbbd9de"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "bf6533d8-e04d-4467-a591-f8ec329aec09"
+      Hint: Title
+      Value: Construction Materials
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235033Z

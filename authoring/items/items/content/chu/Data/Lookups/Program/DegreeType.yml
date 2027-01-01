@@ -1,0 +1,23 @@
+﻿---
+ID: "9943e32f-d437-4d12-83e7-22acfe7eeb1b"
+Parent: "d1459118-a332-4ab0-88a8-c064429b24c7"
+Template: "55b0f289-4492-4d73-a11e-99a57a63e653"
+Path: /sitecore/content/CHU/chu/Data/Lookups/Program/DegreeType
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261222T191125Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9ec86c23-cf85-43ae-b6d4-555a6ff539b6"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261222T192840Z

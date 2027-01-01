@@ -1,0 +1,38 @@
+﻿---
+ID: "3a854aa8-f002-4692-af2c-33552635b5ec"
+Parent: "1e92e541-14c1-4eaa-aedf-ac226d8ea86d"
+Template: "1e92e541-14c1-4eaa-aedf-ac226d8ea86d"
+Path: /sitecore/templates/Project/CHU/Component Templates/StudyProgramAccordion/StudyProgramAccordion Folder/__Standard Values
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: "{A5E52B4F-3EC5-4030-803B-E141DB7403A0}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "eafb2225-b6c1-4fe6-a3fa-c21bd1f69550"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261230T002440Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "2d845237-3668-4259-8e2f-8c56888bef46"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261230T002614Z

@@ -1,0 +1,37 @@
+﻿---
+ID: "0e921f92-7f6b-4fc4-b801-aa688d1be07f"
+Parent: "3a8b2b9f-012f-4191-bbe4-111be59e8627"
+Template: "b8e30566-c808-41c5-aa14-e2ddb748483b"
+Path: /sitecore/content/CHU/chu/Data/StatsBars/Campus Statistics/Campus Area
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0d151f17-b687-48aa-97a4-1b1f768f0793"
+      Hint: Value
+      Value: 100
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T143835Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "6f1c28e5-9100-44e3-913d-9377fc99eae8"
+      Hint: Label
+      Value: Acres of campus
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "4a1b03fd-5d33-444e-9c77-cffd7360b7b7"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261228T143857Z

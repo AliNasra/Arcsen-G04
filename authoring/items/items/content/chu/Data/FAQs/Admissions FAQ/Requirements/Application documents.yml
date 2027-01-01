@@ -1,0 +1,44 @@
+﻿---
+ID: "64ce726e-522d-4de3-a290-19acec177c91"
+Parent: "d44d40f9-a36f-43d2-bdf1-532d38e1ed01"
+Template: "12c30c49-794d-4c95-af26-16107f714cb9"
+Path: /sitecore/content/CHU/chu/Data/FAQs/Admissions FAQ/Requirements/Application documents
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 50
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "552b694b-2c0b-4a01-91e2-7fa9a34a0d9d"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261229T112317Z
+    - ID: "36bfd354-5c66-481b-a953-527e55d79684"
+      Hint: Answer
+      Value: "<p>Your high-school certificate (Thanaweya Amma, IGCSE, American or IB), your national ID or passport and a personal photo. Some programs add an interview or a placement test.</p>"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "5b9e9b49-f59b-49bf-8a6d-49c7d072cd3c"
+      Hint: Question
+      Value: "What do I need to apply?"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "cdec9add-f5b0-4a86-9ed8-9e368b99aeaa"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261229T112932Z

@@ -1,0 +1,79 @@
+﻿---
+ID: "9aa3950a-2470-4ad2-8ea4-e31ab1f31fa4"
+Parent: "a6bed19d-ea83-45f2-89c8-1527440e4189"
+Template: "03da9a63-f38d-4e0d-8d47-617901213471"
+Path: /sitecore/content/CHU/chu/Home/Faculties/Faculty Of Engineering/Data/CarouselBar
+SharedFields:
+- ID: "85c538e6-8acb-4c9a-9188-b5511efafe0b"
+  Hint: CarouselData
+  Value: |
+    {BC736276-81BB-4AC3-876A-794A3D21F527}
+    {369FEF2D-E1D6-4F5B-93F2-BA2C10D25E2E}
+    {F12D7BCD-B936-47DB-86C0-E23168A9115D}
+    {AF50DBEF-0F28-4DF6-9BD4-D8CC7768F3D6}
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "8898a0ff-24dd-460e-a1b4-7d2d837d967c"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20270101T194237Z
+    - ID: "4914aa00-7ceb-4916-b153-ef0d40504f5a"
+      Hint: Header
+      Value: البرامج الدراسية في هذه الكلية
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a344d7a9-55a7-4609-8ca2-082ee1012034"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T194237Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20270101T141210Z
+    - ID: "4914aa00-7ceb-4916-b153-ef0d40504f5a"
+      Hint: Header
+      Value: Programs in this faculty
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "cf816bd3-0550-4041-bb08-77062ca1b82a"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T194100Z

@@ -1,0 +1,52 @@
+﻿---
+ID: "f97ab121-e106-447d-b635-4a5e65817771"
+Parent: "be684c02-919c-45f3-8a53-61ef109c5ea9"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: /sitecore/content/CHU/chu/Presentation/Available Renderings/CHU
+SharedFields:
+- ID: "715ae6c0-71c8-4744-ab4f-65362d20ad65"
+  Hint: Renderings
+  Value: |
+    {E43450DA-DEA2-4653-99EF-23E44A599C29}
+    {5A0F0E29-5CC9-4684-8C1F-51639A50C349}
+    {6EB07BF4-DA8D-4057-AA42-854D4933CBE6}
+    {B89D06C3-308D-465C-95F3-A5F4EB67C23A}
+    {0FA8E0A9-6B58-4B6E-9065-86EBC4FC1393}
+    {619A2FCD-5B3D-49F5-8FF0-DACC566C95FC}
+    {306E7D78-FF4D-4AD7-8B82-8E3D00A3ECEB}
+    {FF529388-D53A-4A34-941D-2DA3B2B6F5FF}
+    {A3BBBC2C-A289-456E-8A68-282FDDB25B50}
+    {E2BE0242-A1AB-44F0-B57E-4D5A1D0F0CAD}
+    {1FEF54AB-5670-45D8-8EB7-4757BCD7B6AA}
+    {ED8C7E14-7C6F-4643-8A90-1C7AC6832CAC}
+    {09FBC6B9-1CA4-4F2A-95EE-B3CD0CF7042A}
+    {49B1D604-D6EF-4196-90D3-5260DA0C1229}
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "30aa2be1-091a-4be2-84fe-0a4f0139af6d"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261227T215341Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "dec38212-e6e6-47e9-97d1-78222b8db33a"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\roaa.m.lotfy@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T103953Z

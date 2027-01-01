@@ -1,0 +1,87 @@
+﻿---
+ID: "fc457b8d-79c7-494a-a636-9d3caf85ceda"
+Parent: "6a5ae340-1024-4d66-a7a9-0707728a1915"
+Template: "1689e750-4fe3-487e-872c-ab054145c590"
+Path: /sitecore/content/CHU/chu/Data/Course/Literary Analysis
+SharedFields:
+- ID: "52833d2e-ffaf-4bea-bc7a-e636cdb76f44"
+  Hint: OfferedBy
+  Value: "{0B2682E3-F0D7-4258-AB31-D2DF76C8D8E5}"
+- ID: "aa901562-a703-4bab-b481-3a43ff47ca1c"
+  Hint: CreditHours
+  Value: 3
+- ID: "ba6e60dd-94e2-4e98-9411-db77ae2c3f2a"
+  Hint: CourseCode
+  Value: "ENG-210"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "b9f59280-c6ca-46ff-9c4f-402ad4afd3a7"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T104708Z
+    - ID: "48cf041d-9088-459c-9048-d673d6529e7c"
+      Hint: Description
+      Value: "<p>اقرأ الشعر والمسرح والقصة القصيرة قراءة دقيقة. اتتبّع أثر الصوت والصور الأدبية والشكل ووجهة النظر على فهم القارئ، وقارن التفسيرات في المناقشات.</p><p><strong>نواتج التعلّم:</strong> تصيغ حجة محددة، وتدعمها بشواهد من النص، وتناقش قراءة بديلة، وتراجع مقالك عشان يكون أوضح.</p><p><strong>تقييم توضيحي:</strong> تحليل مقاطع، وتحضير للمناقشات، ومقال نقدي بتراجعه بعد الملاحظات. التوصيف المعتمد بيحدد توزيع الدرجات وشروط النجاح.</p>"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: صُغ حججًا نقدية حول الشعر والمسرح والقصة القصيرة من خلال القراءة المتأنية.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c71448ab-dc2a-4fb9-9d7e-21a2ac3cb9c7"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "bf6533d8-e04d-4467-a591-f8ec329aec09"
+      Hint: Title
+      Value: التحليل الأدبي
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235101Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T102419Z
+    - ID: "48cf041d-9088-459c-9048-d673d6529e7c"
+      Hint: Description
+      Value: "<p>Read poetry, plays and short fiction closely. Examine how voice, imagery, form and point of view shape the reader’s experience, and compare interpretations in seminars.</p><p><strong>Learning outcomes:</strong> Make a focused claim, support it with textual evidence, address a plausible alternative reading and revise an essay for clarity.</p><p><strong>Illustrative assessment:</strong> Passage analyses, seminar preparation and a revised critical essay. The approved syllabus sets weights and pass rules.</p>"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Build arguments about poems, plays, and short fiction through close reading.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c18b6c2d-79f1-46ce-acc5-b8537c8c6419"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "bf6533d8-e04d-4467-a591-f8ec329aec09"
+      Hint: Title
+      Value: Literary Analysis
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235048Z

@@ -1,0 +1,80 @@
+﻿---
+ID: "a18b2bdb-914b-43c6-b356-7d99f2b2490d"
+Parent: "810407ca-84ef-46ea-8146-52986975ffb9"
+Template: "e280dd41-4b0a-448e-9dfd-0bd0d7d2355d"
+Path: /sitecore/content/CHU/chu/Home/Data/Home Hero Banner
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261231T154949Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a467b385-dbe7-4900-ba78-ff24c1e58e69"
+    - ID: "98228567-ca0e-461a-bd71-e01951fad792"
+      Hint: Eyebrow
+      Value: بدأ التقديم لفصل خريف 2027
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: برامج البكالوريوس والدراسات العليا في الهندسة وإدارة الأعمال وعلوم الحاسب والطب، مع منح دراسية للطلاب المتفوقين.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T155008Z
+    - ID: "f9315ff0-9a38-4030-b2bb-a3f3b9f4fb90"
+      Hint: Title
+      Value: اعثر على البرنامج الدراسي المناسب لمستقبلك.
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261231T154413Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "310b7e25-efba-4e09-8a1b-af3d20927f0f"
+    - ID: "98228567-ca0e-461a-bd71-e01951fad792"
+      Hint: Eyebrow
+      Value: ADMISSIONS FOR FALL 2027 ARE OPEN
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: Undergraduate and postgraduate programs in engineering, business, computer science and medicine, with scholarships for top students.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\elsharkawy.mostafa20@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T154732Z
+    - ID: "f9315ff0-9a38-4030-b2bb-a3f3b9f4fb90"
+      Hint: Title
+      Value: Find the program that fits your future.

@@ -1,0 +1,23 @@
+﻿---
+ID: "2eea4c9a-1b81-4847-bc3d-31f755083d65"
+Parent: "8b14982d-9c82-4d5d-b41a-892d4f8bea1b"
+Template: "8ea68e2f-57ab-4da5-a557-8d72a3239137"
+Path: /sitecore/content/CHU/chu/Data/FAQs
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261229T112120Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "d0f970d1-f6a1-4b31-98fc-b78d224572fa"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261229T112120Z

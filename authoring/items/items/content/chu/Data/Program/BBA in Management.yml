@@ -1,0 +1,118 @@
+﻿---
+ID: "ae151671-3f2c-4f77-bf55-7f8904d38433"
+Parent: "eb7e30e3-986e-4530-83ae-0e516e6d68b8"
+Template: "6d4c50a6-033e-448d-bbd0-977f813381e6"
+Path: /sitecore/content/CHU/chu/Data/Program/BBA in Management
+SharedFields:
+- ID: "28b016b3-391a-4158-b553-254e7e627000"
+  Hint: StudyMode
+  Value: "{2120E560-6309-4E06-A206-AEFBAC70CC42}"
+- ID: "4a1a2d3d-c4b0-4970-9e0d-73d1501c8554"
+  Hint: InstructionLanguage
+  Value: "{1E6ED926-1425-4948-A2D8-20E73195D852}"
+- ID: "73456a35-f226-4ecf-9006-b20611d48881"
+  Hint: DurationYears
+  Value: 4
+- ID: "98b8b311-07ca-4ccb-a9fa-cc8e3b09bdbf"
+  Hint: DegreeLevel
+  Value: "{D3952C1A-8061-4156-9245-CC2F32AD3901}"
+- ID: "b49d6e22-f43f-44b2-98b2-8e0a85ae4c76"
+  Hint: TuitionFeesEGP
+  Value: 57500
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "677a1c3f-30de-48d9-9385-f3d1311561e4"
+- ID: "e4b6af67-5996-4a5e-a332-d7a3aa639f5b"
+  Hint: Faculty
+  Value: "{369FEF2D-E1D6-4F5B-93F2-BA2C10D25E2E}"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0c0b0ed2-906b-439f-8343-294cffdab972"
+      Hint: EntryRequirements
+      Value: |
+        <p>جهّز شهادة الثانوية العامة أو ما يعادلها، وبيان الدرجات، والرقم القومي أو جواز السفر، وشهادة الميلاد. احتفظ بالأصول للقيد، وراجع الشعبة المقبولة وقواعد سنة الشهادة وأي اختبار لغة أو مقابلة.</p><p><a href="https://www.nmu.edu.eg/en/students/documents-papers">قائمة مستندات جامعة المنصورة الجديدة</a> مرجع محلي، مش قواعد القبول في CHU.</p>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T103338Z
+    - ID: "324edf54-6a5a-4d19-a393-6ff0d58d26f9"
+      Hint: Program Description
+      Value: |
+        <p>ادرس إزاي المؤسسات بتخطط للشغل وتقود الفرق وتحسّن العمليات. مبادئ الإدارة بتطبّق التخطيط والقيادة على حالات أعمال، وإدارة العمليات بتستخدم نماذج للطاقة التشغيلية والمخزون والجدولة عشان توضح أثر تغيّر الطلب أو الموارد.</p><p>من خلال المحاضرات والمناقشات والتكليفات الجماعية بدوام كامل، هتتعلم تشخّص المشكلة وتقارن البدائل وتقدّم توصية بافتراضات واضحة ومؤشرات قابلة للقياس.</p><p><strong>رسوم سنوية توضيحية: ٥٧٬٥٠٠ جنيه مصري.</strong> تقدير مبني على متوسط رسوم برامج أعمال في <a href="https://www.nmu.edu.eg/en/students/tuition-fees">جامعة المنصورة الجديدة</a> و<a href="https://www.gu.edu.eg/administrative-sciences/business-information-systems-dual-degree/">جامعة الجلالة</a> لعام ٢٠٢٦–٢٠٢٧، مش رسوم معتمدة في CHU.</p>
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: ادرس الاستراتيجية والسلوك التنظيمي والعمليات من خلال حالات عملية.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "db4b210c-09ce-411d-9355-6c6e3ea171ea"
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: تعلّم تحليل قرارات المؤسسات وكيفية إدارة عملياتها.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235539Z
+    - ID: "f37f9ef7-fc43-4579-977d-90e19ccdc25e"
+      Hint: Title
+      Value: بكالوريوس إدارة الأعمال في الإدارة
+    - ID: "f9eab4bf-33bf-41fe-b20f-762c5a7f152d"
+      Hint: Intake
+      Value: "موعد الالتحاق التوضيحي: الفصل الدراسي الخريفي."
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0c0b0ed2-906b-439f-8343-294cffdab972"
+      Hint: EntryRequirements
+      Value: |
+        <p>Prepare your secondary certificate or recognized equivalent, grade statement, national ID or passport and birth certificate. Keep originals for enrollment and verify the eligible track, certificate-year rules, and any language assessment or interview for the intake.</p><p>Use the <a href="https://www.nmu.edu.eg/en/students/documents-papers">New Mansoura University enrollment checklist</a> as a local reference, not as CHU’s admission rules.</p>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T101235Z
+    - ID: "324edf54-6a5a-4d19-a393-6ff0d58d26f9"
+      Hint: Program Description
+      Value: |
+        <p>Study how organizations plan work, lead teams and improve operations. Principles of Management applies planning and leadership to business cases. Operations Management uses capacity, inventory and scheduling models to examine what happens when demand or resources change.</p><p>Full-time lectures, case discussions and team assignments develop your ability to diagnose a problem, compare options and present a recommendation with clear assumptions and performance measures.</p><p><strong>Illustrative annual tuition: EGP 57,500.</strong> A comparison based on the rounded mean of 2026–27 business fees at <a href="https://www.nmu.edu.eg/en/students/tuition-fees">New Mansoura University</a> and <a href="https://www.gu.edu.eg/administrative-sciences/business-information-systems-dual-degree/">Galala University</a>, not an approved CHU fee.</p>
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Study strategy, organizational behavior, and operations through business cases.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "17fdd2ad-0f21-4ebc-b687-812bbc7220cb"
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: Learn to analyze how organizations make decisions and manage operations.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235525Z
+    - ID: "f37f9ef7-fc43-4579-977d-90e19ccdc25e"
+      Hint: Title
+      Value: BBA in Management
+    - ID: "f9eab4bf-33bf-41fe-b20f-762c5a7f152d"
+      Hint: Intake
+      Value: "Sample intake: fall semester."

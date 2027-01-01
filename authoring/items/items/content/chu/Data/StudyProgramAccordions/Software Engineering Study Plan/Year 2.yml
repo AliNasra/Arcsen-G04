@@ -1,0 +1,34 @@
+﻿---
+ID: "cd4e465e-ffd1-449e-9e50-a9fb5d655c8f"
+Parent: "909e9fe6-1ac5-4ede-b420-c443bc024362"
+Template: "38f5292b-daf6-4571-adc7-0a4e2291a435"
+Path: /sitecore/content/CHU/chu/Data/StudyProgramAccordions/Software Engineering Study Plan/Year 2
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261230T003231Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "3d782b5e-658a-4f4e-9674-4275b0e779e2"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mohamedtarekmahran27@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261230T003336Z
+    - ID: "e49cca09-4807-41d6-ab71-3ff91284b352"
+      Hint: Title
+      Value: "Year 2:Core software engineering"

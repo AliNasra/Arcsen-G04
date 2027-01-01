@@ -1,0 +1,111 @@
+﻿---
+ID: "bc736276-81bb-4ac3-876a-794a3d21f527"
+Parent: "1d1df79f-3abb-405c-81bb-9d1c07a1f1b0"
+Template: "f06f3b1a-3a5d-4a75-b631-e1624afa833c"
+Path: /sitecore/content/CHU/chu/Data/Faculty/Faculty of Arts and Humanities
+SharedFields:
+- ID: "3440c288-d646-4072-98fe-acb31027bd16"
+  Hint: Tag
+  Value: "{9C17BF92-B50D-4E53-B429-D7D259FB5B4B}"
+- ID: "59cd668a-56f3-4f61-964a-54dc8a37f5f2"
+  Hint: IndustryPartners
+  Value: 3
+- ID: "da853af9-7df2-4255-a90a-fe7f4a4ba15b"
+  Hint: StudentNumber
+  Value: 32
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "bb0e6a4d-9903-416f-8a52-7be47622a03e"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0e888387-08b1-4a60-94f4-f7443a0d3d57"
+      Hint: Title
+      Value: كلية الآداب والعلوم الإنسانية
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T103046Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "561b5dfa-734b-4cb3-885d-159ba4a29a67"
+      Hint: TeachingStaff
+      Value: 8
+    - ID: "573f2e0a-af58-4b6f-9504-2930f329e1d8"
+      Hint: Careers
+      Value: <ul><li><strong>النشر والتحرير</strong><p>يمكن تبدأ كمساعد تحرير أو مدقق للمعلومات والنصوص، ثم تنتقل إلى اختيار المواد وإدارة المحتوى. من جهات العمل المحتملة دور النشر والمجلات والمنصات الثقافية.</p></li><li><strong>الأرشيف والبحث الثقافي</strong><p>تبدأ بفهرسة المجموعات أو دعم المعارض والأبحاث، ومع الخبرة أو التدريب المتخصص تتجه إلى إدارة الأرشيف أو إعداد المعارض في المتاحف والمكتبات ومؤسسات التراث.</p></li><li><strong>الاتصال المؤسسي</strong><p>تحوّل نتائج البحث إلى محتوى واضح للجمهور، وتبدأ في إعداد المحتوى أو دعم فرق الاتصال، ثم تتدرج إلى تخطيطه في المؤسسات التعليمية والجمعيات ووكالات الاتصال.</p></li></ul>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5e278212-7799-4c34-8d80-28503b4267c1"
+      Hint: DeanMessage
+      Value: "<blockquote><p>أهلًا بيكم في كلية الآداب والعلوم الإنسانية. القصيدة والوثيقة التاريخية يطرحوا أسئلة مختلفة، لكن الاتنين محتاجين قراءة دقيقة: مين بيتكلم؟ وإيه اللي ما اتقالش؟ في المناقشات والمشروعات البحثية، هتختبروا تفسيراتكم بالأدلة، وتسمعوا وجهات نظر مختلفة، وترجعوا تراجعوا اللي كتبتوه. هدفنا إنكم تخرجوا قادرين تعرضوا حجة واضحة، وعندكم الشجاعة إنكم تغيّروا رأيكم لو الأدلة بتقول حاجة تانية.</p></blockquote><p>— د. سلمى الرفاعي، عميدة كلية الآداب والعلوم الإنسانية</p>"
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: استكشف الدراسات الإنجليزية والتاريخ من خلال البحث القائم على الأدلة.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "7a52176c-f325-4e4b-b8bc-ed76de4d1bd0"
+    - ID: "8ed986ad-edc7-4cbc-b213-520e65414de5"
+      Hint: Departments
+      Value: <ul><li><strong>الدراسات الإنجليزية</strong><p>تقرأ نصوصًا من الشعر والمسرح والرواية، وتدرس كيف تصنع اللغة المعنى. ومن خلال المناقشات والكتابة النقدية، تتعلم صياغة تفسير تدعمه شواهد من النص.</p></li><li><strong>التاريخ</strong><p>تدرس التحولات الاجتماعية والسياسية في مصر والمنطقة، وتقارن بين الوثائق الأرشيفية والروايات المنشورة والمصادر الأولية لتفهم أسباب اختلاف التفسيرات.</p></li></ul>
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: ادرس الأدب واللغة والتاريخ من خلال القراءة المتأنية والبحث في الأرشيف.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T011108Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0e888387-08b1-4a60-94f4-f7443a0d3d57"
+      Hint: Title
+      Value: Faculty of Arts and Humanities
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T101036Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "561b5dfa-734b-4cb3-885d-159ba4a29a67"
+      Hint: TeachingStaff
+      Value: 8
+    - ID: "573f2e0a-af58-4b6f-9504-2930f329e1d8"
+      Hint: Careers
+      Value: "<ul><li><strong>Publishing and editorial work</strong><p>Start as an editorial assistant, fact-checker or proofreader, then progress to commissioning or managing content. Potential employers include publishers, magazines and cultural media outlets.</p></li><li><strong>Archives and cultural research</strong><p>Begin by cataloguing collections or supporting exhibitions and research. With further experience or specialist training, move toward curatorial or archival roles in museums, libraries and heritage organizations.</p></li><li><strong>Communications</strong><p>Turn research into clear public-facing copy, starting in content or communications support and developing toward editorial strategy. Look to nonprofits, educational institutions and communications agencies.</p></li></ul>"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5e278212-7799-4c34-8d80-28503b4267c1"
+      Hint: DeanMessage
+      Value: "<blockquote><p>Welcome to the Faculty of Arts and Humanities. A poem and an archival document ask different questions, but both reward careful attention to what is said, what is left out and whose perspective we are hearing. In seminars and research projects, you will test interpretations against evidence, listen to competing arguments and revise your own work. Our aim is for you to leave with the confidence to make a clear case and the judgment to recognize when the evidence calls for a different answer.</p></blockquote><p>— Dr. Salma El-Rifai, Dean of Arts and Humanities</p>"
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: "Explore English studies and history through evidence-based research."
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c7ae3ebd-cb8d-48fd-a587-8b39f17fc4d9"
+    - ID: "8ed986ad-edc7-4cbc-b213-520e65414de5"
+      Hint: Departments
+      Value: <ul><li><strong>English Studies</strong><p>Read poetry, drama and fiction closely, and study how language carries meaning. Build arguments through textual analysis, seminar discussion and critical writing.</p></li><li><strong>History</strong><p>Study social and political change in Egypt and the wider region. Compare archival documents, published accounts and other primary sources to explain how interpretations differ.</p></li></ul>
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: Study literature, language, and history through close reading and archival research.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T011036Z

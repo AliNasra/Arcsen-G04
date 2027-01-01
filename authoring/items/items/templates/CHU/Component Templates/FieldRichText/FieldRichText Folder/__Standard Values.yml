@@ -1,0 +1,40 @@
+﻿---
+ID: "d6c51c6c-ef6e-4fec-b289-1cdcb4a25942"
+Parent: "e6fc3355-aaf9-40e2-81f6-e4c020fdfa6a"
+Template: "e6fc3355-aaf9-40e2-81f6-e4c020fdfa6a"
+Path: /sitecore/templates/Project/CHU/Component Templates/FieldRichText/FieldRichText Folder/__Standard Values
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {0336B1A5-A612-4F6E-8BD0-D9A15D03B711}
+    {E6FC3355-AAF9-40E2-81F6-E4C020FDFA6A}
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "b4d67dd0-862a-4a71-92c6-a306fc2beccc"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261227T205725Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9b3af186-9f25-4456-99ae-e65a286c1861"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261227T205725Z

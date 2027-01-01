@@ -1,0 +1,87 @@
+﻿---
+ID: "16333686-6b57-4820-899f-a9cc3d918cd4"
+Parent: "6a5ae340-1024-4d66-a7a9-0707728a1915"
+Template: "1689e750-4fe3-487e-872c-ab054145c590"
+Path: /sitecore/content/CHU/chu/Data/Course/Structural Analysis
+SharedFields:
+- ID: "52833d2e-ffaf-4bea-bc7a-e636cdb76f44"
+  Hint: OfferedBy
+  Value: "{A7208815-18D8-4870-B1DE-30B778896DC1}"
+- ID: "aa901562-a703-4bab-b481-3a43ff47ca1c"
+  Hint: CreditHours
+  Value: 3
+- ID: "ba6e60dd-94e2-4e98-9411-db77ae2c3f2a"
+  Hint: CourseCode
+  Value: "CE-310"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "ea8d87af-ac94-4e7d-90fc-68dd1a31026a"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T104856Z
+    - ID: "48cf041d-9088-459c-9048-d673d6529e7c"
+      Hint: Description
+      Value: "<p>حلّل إزاي الكمرات والإطارات بتتحمّل الأحمال. اربط أنواع الركائز والأحمال بالقوى الداخلية والإزاحات، وراجع هل نتائج الحساب متوافقة مع السلوك المتوقع للمنشأ.</p><p><strong>نواتج التعلّم:</strong> ترسم مخططات القص والعزوم، وتقدّر الإزاحات، وتشرح أثر تغيير الركائز أو الصلابة على الاستجابة.</p><p><strong>تقييم توضيحي:</strong> مسائل حسابية، وتحليل موثّق لإطار، وامتحان تحريري. التوصيف المعتمد بيحدد الدرجات وشروط النجاح.</p>"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: احسب القوى الداخلية والانحرافات في الكمرات والإطارات.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9148e5c0-1e8e-47c3-9c60-a7bd37e5a2fe"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "bf6533d8-e04d-4467-a591-f8ec329aec09"
+      Hint: Title
+      Value: التحليل الإنشائي
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235132Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T102202Z
+    - ID: "48cf041d-9088-459c-9048-d673d6529e7c"
+      Hint: Description
+      Value: "<p>Analyze the way beams and frames carry loads. Connect support conditions and loading to internal forces and deflections, and check whether calculated results agree with the behavior you expect.</p><p><strong>Learning outcomes:</strong> Draw shear and moment diagrams, estimate deflections and explain how changes to supports or stiffness affect the response.</p><p><strong>Illustrative assessment:</strong> Calculation exercises, a documented frame analysis and a written exam. The approved syllabus sets grading weights and pass rules.</p>"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Calculate internal forces and deflections in beams and frames.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "d6c81e78-96ba-4b83-9f95-0fb6ccde294d"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "bf6533d8-e04d-4467-a591-f8ec329aec09"
+      Hint: Title
+      Value: Structural Analysis
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235116Z

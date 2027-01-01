@@ -1,0 +1,84 @@
+﻿---
+ID: "66f9cd6c-e82f-45d8-abe6-78f88dc54114"
+Parent: "f935c8d9-d138-439d-854a-e2ef9f9311b2"
+Template: "beafa3a4-a99c-4d83-b626-03a315278e3e"
+Path: /sitecore/content/CHU/chu/Data/Event/Cairo Oral History Roundtable
+SharedFields:
+- ID: "0e8a41c1-b9a1-41d6-b10b-76b254081ee9"
+  Hint: EventDate
+  Value: 20270422T120000Z
+- ID: "403758bc-9b32-4690-bdee-6cbff2fbb60c"
+  Hint: Organizer
+  Value: "{BC736276-81BB-4AC3-876A-794A3D21F527}"
+- ID: "cb10c0f8-63f2-4c8b-9810-9c0aa87ea7e1"
+  Hint: IsFeatured
+  Value: 0
+- ID: "cbe09893-6e29-4939-83d7-ef27b7623051"
+  Hint: Tag
+  Value: "{3724375C-231F-4A57-A129-190A646F8386}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "b28c7aed-5e45-4e15-a0a8-946c1b56703d"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T103837Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: ناقش كيف تساعد المقابلات المسجلة في توثيق تاريخ أحياء القاهرة.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "35f23f7c-7083-49a2-8497-1b8afee0c3d0"
+    - ID: "b2d4c27b-8dab-4be5-9ee3-6d4c513efb32"
+      Hint: Title
+      Value: مائدة مستديرة حول التاريخ الشفهي للقاهرة
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261228T105639Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T101911Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Discuss how recorded interviews help document the history of Cairo neighborhoods.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "07c1efac-266b-43eb-96af-bfdae6fe0c6f"
+    - ID: "b2d4c27b-8dab-4be5-9ee3-6d4c513efb32"
+      Hint: Title
+      Value: Cairo Oral History Roundtable
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T175148Z

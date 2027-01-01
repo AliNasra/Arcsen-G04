@@ -1,0 +1,72 @@
+﻿---
+ID: "677ac4d6-c16d-4bfa-ba2d-1062c56abcd0"
+Parent: "3798b062-34f9-4794-be6a-ba26fe1e61aa"
+Template: "6973ee8a-517d-4e3d-81a8-21d71093af13"
+Path: /sitecore/content/CHU/chu/Data/Global/NavigationBar
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "207d5a87-d394-4619-8fdd-e77bd964216b"
+      Hint: PrimaryCta
+      Value: |
+        <link text="قدم الآن" linktype="external" url="/apply" anchor="" target="" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261229T083551Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "64280754-b63a-4555-8f8b-1b11c96cdcca"
+      Hint: LogoLink
+      Value: |
+        <link text="جامعة أفق القاهرة" linktype="external" url="/" anchor="" target="" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "df11a0cc-f392-4828-a0a7-6fd62005728b"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261229T083611Z
+    - ID: "dcb1f141-3cea-41b2-9330-8e73fb9657be"
+      Hint: SearchPageLink
+      Value: |
+        <link text="بحث" linktype="external" url="/programs" anchor="" target="" />
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "207d5a87-d394-4619-8fdd-e77bd964216b"
+      Hint: PrimaryCta
+      Value: |
+        <link text="Apply now" linktype="external" url="/apply" anchor="" target="" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261229T083517Z
+    - ID: "64280754-b63a-4555-8f8b-1b11c96cdcca"
+      Hint: LogoLink
+      Value: |
+        <link text="Cairo Horizon University" linktype="external" url="/" anchor="" target="" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0f18c85f-d6cb-4499-9e83-e2845b94a417"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261229T083536Z
+    - ID: "dcb1f141-3cea-41b2-9330-8e73fb9657be"
+      Hint: SearchPageLink
+      Value: |
+        <link text="Search" linktype="external" url="/programs" anchor="" target="" />

@@ -1,0 +1,69 @@
+﻿---
+ID: "1be4f552-af8b-4cfc-aa74-b40ea31730e1"
+Parent: "af7a9f5a-5322-4d1e-81bc-a74b2537abbc"
+Template: "6ad95b3f-6168-4c09-bf29-e788569c0fdf"
+Path: /sitecore/content/CHU/chu/Data/Club/Robotics Club
+SharedFields:
+- ID: "0e04e46e-388c-4013-8a28-daea3222c070"
+  Hint: ContactEmail
+  Value: robotics.club@example.org
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "098f581f-96cb-4d89-ba36-a77a7b573b3e"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T095018Z
+    - ID: "3a25b6cd-c5a4-49ea-b646-c2d9cb91053f"
+      Hint: Title
+      Value: نادي الروبوتات
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "e8b83070-9c0a-4257-96e4-8e906e0e3c0f"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261228T095140Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T022645Z
+    - ID: "3a25b6cd-c5a4-49ea-b646-c2d9cb91053f"
+      Hint: Title
+      Value: Robotics Club
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "528dd19d-b966-4123-9248-57b9c989a449"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261228T100850Z

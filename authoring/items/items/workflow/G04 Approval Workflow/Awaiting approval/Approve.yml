@@ -9,10 +9,14 @@ SharedFields:
   Value: 1
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-  Value: "7845034c-0008-4408-8950-05afe66991c5"
+  Value: "7579dba8-d31e-45cb-802c-6a260f718019"
 - ID: "dcbebc58-6124-4100-a248-fc717d6c78d5"
   Hint: Next state
   Value: "{3914CCA9-3B49-42CB-B142-B49585D0B189}"
+- ID: "dec8d2d5-e3cf-48b6-a653-8e69e2716641"
+  Hint: __Security
+  Value: |
+    ar|sitecore\CHU Content Editor|pd|-workflowCommand:execute|pe|-workflowCommand:execute|ar|sitecore\CHU Content Publisher|pd|+workflowCommand:execute|pe|+workflowCommand:execute|
 Languages:
 - Language: en
   Versions:
@@ -31,11 +35,11 @@ Languages:
         sitecore\noraahmedcs@gmail.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "fb02007e-5a9e-4b43-afc7-03949ec71217"
+      Value: "a7cfe804-8134-471d-8c0f-564286c55653"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\noraahmedcs@gmail.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20261222T114530Z
+      Value: 20261231T161639Z

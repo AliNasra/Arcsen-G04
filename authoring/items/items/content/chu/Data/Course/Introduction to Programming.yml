@@ -1,0 +1,90 @@
+﻿---
+ID: "a184ed72-bf1f-4a98-b947-abe765d418d9"
+Parent: "6a5ae340-1024-4d66-a7a9-0707728a1915"
+Template: "1689e750-4fe3-487e-872c-ab054145c590"
+Path: /sitecore/content/CHU/chu/Data/Course/Introduction to Programming
+SharedFields:
+- ID: "358b03f2-adf2-4aa7-9595-85fa3c375ff9"
+  Hint: CardImage
+  Value: 
+- ID: "52833d2e-ffaf-4bea-bc7a-e636cdb76f44"
+  Hint: OfferedBy
+  Value: "{C2B2AED9-6A60-4C8D-9B53-E50B7A85CA57}"
+- ID: "aa901562-a703-4bab-b481-3a43ff47ca1c"
+  Hint: CreditHours
+  Value: 3
+- ID: "ba6e60dd-94e2-4e98-9411-db77ae2c3f2a"
+  Hint: CourseCode
+  Value: "CS-101"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "0b8d9c03-a9c5-48ef-972a-815aa213f0b7"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T110913Z
+    - ID: "48cf041d-9088-459c-9048-d673d6529e7c"
+      Hint: Description
+      Value: "<p>حوّل وصف مشكلة لبرنامج صغير شغّال. هتستخدم المتغيرات والشروط والحلقات والدوال والقوائم، وتختبر المدخلات المعتادة والحالات الحدّية. تدريبات المعمل بتبدأ بتتبّع كود موجود وبتوصل لتصميم الكود الخاص بيك وتصحيح أخطائه.</p><p><strong>نواتج التعلّم:</strong> تقسّم المشكلة لدوال، وتختار طريقة التحكم في التنفيذ، وتكتب حالات اختبار، وتشرح إزاي اكتشفت الخطأ وصلّحته.</p><p><strong>نموذج توضيحي للتقييم:</strong> تدريبات المعمل ومراجعة الكود لقياس التنفيذ، ومهمة عملية لاختبار البرنامج وتصحيح أخطائه، وامتحان تحريري ممكن يقيس تتبّع الكود. توصيف المقرر المعتمد هو اللي بيحدد عناصر التقييم وتوزيع الدرجات وشروط النجاح.</p>"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: اكتب برامجك الأولى وتعلّم تصحيح أخطائها.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c9838769-f520-4538-930e-c314b3b1944d"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "bf6533d8-e04d-4467-a591-f8ec329aec09"
+      Hint: Title
+      Value: مقدمة في البرمجة
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T230703Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T022603Z
+    - ID: "48cf041d-9088-459c-9048-d673d6529e7c"
+      Hint: Description
+      Value: "<p>Write small programs that turn a problem statement into a working solution. You’ll use variables, conditionals, loops, functions and lists, then test typical inputs and edge cases. Lab exercises build from tracing existing code to designing and debugging your own.</p><p><strong>Learning outcomes:</strong> Break a problem into functions, choose suitable control flow, write test cases and explain how you found and fixed a defect.</p><p><strong>Illustrative grading:</strong> Lab exercises and code reviews assess implementation, a practical task assesses testing and debugging, and a written exam can assess code tracing. The approved syllabus determines components, weights and pass rules.</p>"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Write and debug your first programs.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a1c318c8-9480-4fda-9ed7-47a8081b1713"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "bf6533d8-e04d-4467-a591-f8ec329aec09"
+      Hint: Title
+      Value: Introduction to Programming
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T230656Z

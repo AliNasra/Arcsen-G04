@@ -1,0 +1,87 @@
+﻿---
+ID: "c8ad1aed-3338-41af-96bc-51d0dd2b88a9"
+Parent: "6a5ae340-1024-4d66-a7a9-0707728a1915"
+Template: "1689e750-4fe3-487e-872c-ab054145c590"
+Path: /sitecore/content/CHU/chu/Data/Course/Business Process Modeling
+SharedFields:
+- ID: "52833d2e-ffaf-4bea-bc7a-e636cdb76f44"
+  Hint: OfferedBy
+  Value: "{972B3024-8A84-47BF-9F99-36B4B9742F08}"
+- ID: "aa901562-a703-4bab-b481-3a43ff47ca1c"
+  Hint: CreditHours
+  Value: 3
+- ID: "ba6e60dd-94e2-4e98-9411-db77ae2c3f2a"
+  Hint: CourseCode
+  Value: "IS-230"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "6a6403a6-d602-4c6f-b997-633f70e318cb"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T104347Z
+    - ID: "48cf041d-9088-459c-9048-d673d6529e7c"
+      Hint: Description
+      Value: "<p>ارسم خطوات الشغل داخل المؤسسة من أول الطلب لحد التسليم. استخدم مخططات العمليات لتوضيح الأدوار والقرارات والاستثناءات، وقارن بين طريقة الشغل الحالية والتصميم المقترح.</p><p><strong>نواتج التعلّم:</strong> ترسم نموذج واضح، وتحدد نقطة التعطّل، وتبرّر التغيير بمؤشرات زي وقت الانتظار أو إعادة الشغل.</p><p><strong>نموذج توضيحي للتقييم:</strong> تدريبات رسم المخططات بتقيس الوضوح، وحالة لإعادة تصميم عملية وعرضها بتقيس منطق التوصية. التوصيف المعتمد بيحدد الدرجات وشروط النجاح.</p>"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: ارسم خرائط لسير العمل وحدّد التغييرات التي يمكن أن تقلّل التأخير.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "ebd640ff-60c1-49ad-beb4-c6ecce04b6f8"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "bf6533d8-e04d-4467-a591-f8ec329aec09"
+      Hint: Title
+      Value: نمذجة عمليات الأعمال
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235048Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T102052Z
+    - ID: "48cf041d-9088-459c-9048-d673d6529e7c"
+      Hint: Description
+      Value: "<p>Map how work moves through an organization, from the first request to the final handoff. Use process diagrams to make roles, decisions and exceptions visible, then compare the current process with a proposed redesign.</p><p><strong>Learning outcomes:</strong> Build a readable workflow model, identify a bottleneck and defend a change using measures such as waiting time, rework or throughput.</p><p><strong>Illustrative assessment:</strong> Diagram exercises assess notation and clarity; a redesign case and presentation assess the reasoning behind the proposed changes. The approved syllabus sets grade weights and pass rules.</p>"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Map business workflows and identify changes that could reduce delays.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "55b97fce-d658-409c-9c82-7775bbf9a6a3"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "bf6533d8-e04d-4467-a591-f8ec329aec09"
+      Hint: Title
+      Value: Business Process Modeling
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235033Z

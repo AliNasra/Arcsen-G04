@@ -1,0 +1,64 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\workflow\G04 Approval Workflow\Draft.yml
+ID: "fb573935-6d8e-4ccd-85a1-08503d2aa117"
+Parent: "17e70f6e-2a87-4b1b-aa37-67de52858e7f"
+Template: "4b7e2da9-de43-4c83-88c3-02f042031d04"
+Path: /sitecore/system/Workflows/G04 Approval Workflow/Draft
+Signature: RhEnmBfD9FjZD9z8wbl2+5Z/1KPkO8y2w4RyLcb66Vc=
+Modified: 639344342472046223
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\workflow\G04 Approval Workflow\Awaiting approval\Reject.yml
+ID: "824a6a0a-21b4-4b0b-836f-9348a24d02bc"
+Parent: "4d75dbf3-a3ed-4ff4-bb53-15634d6ce6c4"
+Template: "cb01f9fc-c187-46b3-ab0b-97a8468d8303"
+Path: /sitecore/system/Workflows/G04 Approval Workflow/Awaiting approval/Reject
+Signature: pF3DmRIxPeO54PJlfsrtVbKPjJOceQ1kdvC5tfdF8fo=
+Modified: 639344342472046223
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\workflow\G04 Approval Workflow.yml
+ID: "17e70f6e-2a87-4b1b-aa37-67de52858e7f"
+Parent: "05592656-56d7-4d85-aacf-30919ee494f9"
+Template: "1c0acc50-37be-4742-b43c-96a07a7410a5"
+Path: /sitecore/system/Workflows/G04 Approval Workflow
+Signature: iyn3sVcfQOloTwsyf9LisXd5M8IrbhLfEkg9GmLFE0o=
+Modified: 639344342472046223
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\workflow\G04 Approval Workflow\Approved.yml
+ID: "3914cca9-3b49-42cb-b142-b49585d0b189"
+Parent: "17e70f6e-2a87-4b1b-aa37-67de52858e7f"
+Template: "4b7e2da9-de43-4c83-88c3-02f042031d04"
+Path: /sitecore/system/Workflows/G04 Approval Workflow/Approved
+Signature: CvG7b69rRtR/ceNsRreSo25Vg7IUafdqtsB2Dj4CQh0=
+Modified: 639344342472046223
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\workflow\G04 Approval Workflow\Awaiting approval.yml
+ID: "4d75dbf3-a3ed-4ff4-bb53-15634d6ce6c4"
+Parent: "17e70f6e-2a87-4b1b-aa37-67de52858e7f"
+Template: "4b7e2da9-de43-4c83-88c3-02f042031d04"
+Path: /sitecore/system/Workflows/G04 Approval Workflow/Awaiting approval
+Signature: HkxMesXmtQk4fL4/BfVOjM/5cZaVHbJGW6mkYGUpSR4=
+Modified: 639344342472046223
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\workflow\G04 Approval Workflow\Awaiting approval\Approve.yml
+ID: "bd8613c8-690d-40d1-9540-e5040c187ae1"
+Parent: "4d75dbf3-a3ed-4ff4-bb53-15634d6ce6c4"
+Template: "cb01f9fc-c187-46b3-ab0b-97a8468d8303"
+Path: /sitecore/system/Workflows/G04 Approval Workflow/Awaiting approval/Approve
+Signature: badI3lbGL7Hm60Q5695RtW9AAI/Re7+alj/Rm5KfIEE=
+Modified: 639344342472046223
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\workflow\G04 Approval Workflow\Draft\Submit.yml
+ID: "168af539-ec82-4c8b-a38b-9d358ffdb757"
+Parent: "fb573935-6d8e-4ccd-85a1-08503d2aa117"
+Template: "cb01f9fc-c187-46b3-ab0b-97a8468d8303"
+Path: /sitecore/system/Workflows/G04 Approval Workflow/Draft/Submit
+Signature: o/zNiRrrL7uhsBKfxH5RT2/u3/k2mx3YBdHoGq1gFzU=
+Modified: 639344342472046223

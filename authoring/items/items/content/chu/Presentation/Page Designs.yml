@@ -5,6 +5,12 @@ Template: "ad14a15a-4325-4944-a71e-c0ddb9d4f497"
 Path: /sitecore/content/CHU/chu/Presentation/Page Designs
 BranchID: "45cf9f42-b3ac-4412-aab9-f8441c7e448e"
 SharedFields:
+- ID: "ba1f60d6-3deb-40cc-bb61-eec772279ee1"
+  Hint: TemplatesMapping
+  Value: "%7b3996D3FF-ED5B-4B7D-8CAC-C42A5D5F139E%7d%3d%257BE806803A-B815-4B9F-A526-ECFA4CD51A9F%257D%26%7b00B5D5F3-55E7-46D4-993E-485F8BAE2489%7d%3d%257BACBC7753-AE22-4B79-AE2B-A14252F262D5%257D%26%7bB852829A-AC3D-4B37-A73E-02DB2FC5F3A1%7d%3d%257B2DE4228B-E023-4FBB-B883-4EC357A48FD3%257D"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "dd7c5117-053e-46b7-a3c5-0371ed5cf1f5"
 - ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
   Hint: __Originator
   Value: "{2EA756FA-AED6-4599-83B7-36FEFE229B31}"
@@ -26,11 +32,11 @@ Languages:
         sitecore\ali.nasra1894@gmail.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "7dea4e87-8ade-41ae-b674-cf3dde62cb5c"
+      Value: "63abc0cd-56f6-4936-b7f5-8913a887f065"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
-        sitecore\ali.nasra1894@gmail.com
+        sitecore\elsharkawy.mostafa20@gmail.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20261221T103953Z
+      Value: 20261231T151634Z

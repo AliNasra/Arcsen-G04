@@ -1,0 +1,77 @@
+﻿---
+ID: "b6cfa13e-37dd-4b16-8b7d-9b270fff9ac1"
+Parent: "dc05ddab-d883-4165-be7c-2569b68a7967"
+Template: "b3f2b594-7bb0-4eeb-88a0-fb2b438f2c70"
+Path: /sitecore/content/CHU/chu/Data/Global/Footer/Study/Programs
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 50
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "a24837ec-130c-4b3a-acee-586f20fb0f26"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261229T091130Z
+    - ID: "333a71e9-6afd-4ddf-b590-37ac59eaf7b8"
+      Hint: Link
+      Value: |
+        <link text="البرامج" linktype="external" url="/programs" anchor="" target="" />
+    - ID: "4a4cd69e-c434-419b-a4d5-6327839bd992"
+      Hint: Label
+      Value: البرامج
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "3e0c43fa-a0f8-4383-9abe-8de00477b4bf"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261229T091143Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261229T091103Z
+    - ID: "333a71e9-6afd-4ddf-b590-37ac59eaf7b8"
+      Hint: Link
+      Value: |
+        <link text="Programs" linktype="external" url="/programs" anchor="" target="" />
+    - ID: "4a4cd69e-c434-419b-a4d5-6327839bd992"
+      Hint: Label
+      Value: Programs
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "3eefc0c4-d7ae-47e9-b173-53f8a8f023e6"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261229T091546Z

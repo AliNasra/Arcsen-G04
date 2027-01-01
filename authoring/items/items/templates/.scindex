@@ -1,0 +1,181 @@
+﻿# Do not commit this file to source control or modify it. It is safe to delete; it will recreate itself.
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\templates\CHU.yml
+ID: "b743d635-cd48-4677-b895-dc295b984775"
+Parent: "825b30b4-b40b-422e-9920-23a1b6bda89c"
+Template: "77157d54-90c8-4014-9b9e-540d24e71d03"
+Path: /sitecore/templates/Project/CHU
+Signature: 64JepNPa0sMj1DgabI+WEUoEYe4Oh3G1RSmc7rfzv2U=
+Modified: 639344342471896245
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\templates\CHU\Headless Site.yml
+ID: "51b3ed5c-951d-43f8-89c3-c3df53808aed"
+Parent: "b743d635-cd48-4677-b895-dc295b984775"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Project/CHU/Headless Site
+Signature: tc/bIBTya4QXpdwnX4gM5H4EX+Allu8JCoZOtzmHW88=
+Modified: 639344342471946240
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\templates\CHU\Headless Tenant.yml
+ID: "e52523e0-76ed-4042-bb66-902027551879"
+Parent: "b743d635-cd48-4677-b895-dc295b984775"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Project/CHU/Headless Tenant
+Signature: 2rMtFXMrSojnCUWQ7GftPjv8VSxCCkdpudCCsxlN4tM=
+Modified: 639344342471946240
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\templates\CHU\JSS Settings.yml
+ID: "81c61c00-e8a6-463b-87d2-1732acc56671"
+Parent: "b743d635-cd48-4677-b895-dc295b984775"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Project/CHU/JSS Settings
+Signature: KzBq3qmnWDjzDwiK73RsIrLTEL5Xfv+dONh8seYEvuU=
+Modified: 639344342471946240
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\templates\CHU\Page Design Folder.yml
+ID: "c652ad28-c08e-411c-8ec8-cdaed8e3a752"
+Parent: "b743d635-cd48-4677-b895-dc295b984775"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Project/CHU/Page Design Folder
+Signature: DBP6vyBLESanododYLciTuZn9bJlVsmpiVonAHYzbZs=
+Modified: 639344342471946240
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\templates\CHU\Page Designs.yml
+ID: "ad14a15a-4325-4944-a71e-c0ddb9d4f497"
+Parent: "b743d635-cd48-4677-b895-dc295b984775"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Project/CHU/Page Designs
+Signature: so68ORgp5VSZLnngjsKGLzOoeTRpd9/5TcR7C4CAtWs=
+Modified: 639344342471946240
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\templates\CHU\Page.yml
+ID: "c348923d-a6a6-4a41-9cd5-475558dfcf54"
+Parent: "b743d635-cd48-4677-b895-dc295b984775"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Project/CHU/Page
+Signature: dKU1YI3suyWOjtjYFe5uMbidg0IkkU6q6XDpnCZufOM=
+Modified: 639344342471996229
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\templates\CHU\Partial Design Folder.yml
+ID: "f417ad3c-8acb-49a8-b4aa-bab1c251f053"
+Parent: "b743d635-cd48-4677-b895-dc295b984775"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Project/CHU/Partial Design Folder
+Signature: pspZ9B2bXldkwF/GzSsh4UKLqNY1GjSaHkM6bRDXEoc=
+Modified: 639344342471996229
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\templates\CHU\Partial Designs.yml
+ID: "5646e2bc-33c5-43c8-bef8-5a6e7cd6f915"
+Parent: "b743d635-cd48-4677-b895-dc295b984775"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Project/CHU/Partial Designs
+Signature: 1wYExcnF2KPEWBBcw1yWcsXgyX86XPhULavbTB/+LU0=
+Modified: 639344342471996229
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\templates\CHU\Headless Site\__Standard Values.yml
+ID: "92e8e919-16de-4ca1-a1c3-62bed2c756d4"
+Parent: "51b3ed5c-951d-43f8-89c3-c3df53808aed"
+Template: "51b3ed5c-951d-43f8-89c3-c3df53808aed"
+Path: /sitecore/templates/Project/CHU/Headless Site/__Standard Values
+Signature: a1XoHIuZuh9JlUOm3a9rzdI6Rr3vMEZuVsiETx2zD40=
+Modified: 639344342471946240
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\templates\CHU\Headless Tenant\__Standard Values.yml
+ID: "7c01109b-aed2-4c65-94d1-8590abc968ef"
+Parent: "e52523e0-76ed-4042-bb66-902027551879"
+Template: "e52523e0-76ed-4042-bb66-902027551879"
+Path: /sitecore/templates/Project/CHU/Headless Tenant/__Standard Values
+Signature: pSqr0uq/uvFES3+bbaE4I0A4yA7+R0E0TffNC6tEJ0s=
+Modified: 639344342471946240
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\templates\CHU\JSS Settings\__Standard Values.yml
+ID: "be0a0d57-3123-4827-be52-746f36817ade"
+Parent: "81c61c00-e8a6-463b-87d2-1732acc56671"
+Template: "81c61c00-e8a6-463b-87d2-1732acc56671"
+Path: /sitecore/templates/Project/CHU/JSS Settings/__Standard Values
+Signature: KGFdE5MlTu97+utU4CIVKrXnT0s/4f01PaJoQ3IMDkI=
+Modified: 639344342471946240
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\templates\CHU\Page\Content.yml
+ID: "b4a91fdd-f258-41b2-9592-4567f932cf38"
+Parent: "c348923d-a6a6-4a41-9cd5-475558dfcf54"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/Project/CHU/Page/Content
+Signature: YJc8s5hQo0e/d0bVmZ8lSzxjnUd+hDvvg/A56bdp8z0=
+Modified: 639344342471996229
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\templates\CHU\Page\__Standard Values.yml
+ID: "9f070cf3-887d-49b6-a7fa-2a8bc61bb460"
+Parent: "c348923d-a6a6-4a41-9cd5-475558dfcf54"
+Template: "c348923d-a6a6-4a41-9cd5-475558dfcf54"
+Path: /sitecore/templates/Project/CHU/Page/__Standard Values
+Signature: QkAmdaa1yBoXlZhA20D8QQnUlAAjvOecf32jlqAV+JE=
+Modified: 639344342471996229
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\templates\CHU\Page Design Folder\__Standard Values.yml
+ID: "1ded10ef-64ac-414c-8484-fd38e6d41979"
+Parent: "c652ad28-c08e-411c-8ec8-cdaed8e3a752"
+Template: "c652ad28-c08e-411c-8ec8-cdaed8e3a752"
+Path: /sitecore/templates/Project/CHU/Page Design Folder/__Standard Values
+Signature: 8BJworLw6e4zE4MRkvnkJnFhqK/RpEHxpuHQnvEG3ns=
+Modified: 639344342471946240
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\templates\CHU\Page Designs\__Standard Values.yml
+ID: "7446c60f-57f2-43b5-9ca8-33b16f1cad48"
+Parent: "ad14a15a-4325-4944-a71e-c0ddb9d4f497"
+Template: "ad14a15a-4325-4944-a71e-c0ddb9d4f497"
+Path: /sitecore/templates/Project/CHU/Page Designs/__Standard Values
+Signature: Lq0oCieXiXbh4w4cPHx8Cu4WLrZTdWxzSXRJOCJ3Dvs=
+Modified: 639344342471996229
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\templates\CHU\Partial Design Folder\__Standard Values.yml
+ID: "f82ecdb7-0d8b-467c-8d97-b00e4656c0fa"
+Parent: "f417ad3c-8acb-49a8-b4aa-bab1c251f053"
+Template: "f417ad3c-8acb-49a8-b4aa-bab1c251f053"
+Path: /sitecore/templates/Project/CHU/Partial Design Folder/__Standard Values
+Signature: 7ZEs1jfVbdWb2sK/Y7whyjXaAG2z9emtYmBTYujxVjM=
+Modified: 639344342471996229
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\templates\CHU\Partial Designs\__Standard Values.yml
+ID: "7df55771-a494-45bc-a44a-d61de85f517b"
+Parent: "5646e2bc-33c5-43c8-bef8-5a6e7cd6f915"
+Template: "5646e2bc-33c5-43c8-bef8-5a6e7cd6f915"
+Path: /sitecore/templates/Project/CHU/Partial Designs/__Standard Values
+Signature: CLAYSximqIaB2JBkqzC385rMcQDOMoP1/JCCzJuCxxg=
+Modified: 639344342472046223
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\templates\CHU\Page\Content\Content.yml
+ID: "c4d2cf8d-e00a-44f2-8ef4-7b8f97e6f740"
+Parent: "b4a91fdd-f258-41b2-9592-4567f932cf38"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Project/CHU/Page/Content/Content
+Signature: SWLSZinq/1nNge7EZUd/2gOCkvzvkZQZm1zAqPmRT74=
+Modified: 639344342471996229
+---
+File: |
+  E:\Arcsen-G04\authoring\items\items\templates\CHU\Page\Content\Title.yml
+ID: "396bc1c4-a4a5-4e7d-85c6-6157c189db16"
+Parent: "b4a91fdd-f258-41b2-9592-4567f932cf38"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Project/CHU/Page/Content/Title
+Signature: kpwzUMd7/sdbQJwVL4t9x5g7XfWahOdUO166MT0LjnE=
+Modified: 639344342471996229

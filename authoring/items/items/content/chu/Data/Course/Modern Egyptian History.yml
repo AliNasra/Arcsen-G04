@@ -1,0 +1,87 @@
+﻿---
+ID: "a4e4bc0f-30df-49c0-bd7e-e4dec9072895"
+Parent: "6a5ae340-1024-4d66-a7a9-0707728a1915"
+Template: "1689e750-4fe3-487e-872c-ab054145c590"
+Path: /sitecore/content/CHU/chu/Data/Course/Modern Egyptian History
+SharedFields:
+- ID: "52833d2e-ffaf-4bea-bc7a-e636cdb76f44"
+  Hint: OfferedBy
+  Value: "{14B7FC22-8DC7-49A4-9D97-2708691A0F04}"
+- ID: "aa901562-a703-4bab-b481-3a43ff47ca1c"
+  Hint: CreditHours
+  Value: 3
+- ID: "ba6e60dd-94e2-4e98-9411-db77ae2c3f2a"
+  Hint: CourseCode
+  Value: "HIS-210"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "210874fb-8337-48a4-96b3-60908f9b9512"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T104735Z
+    - ID: "48cf041d-9088-459c-9048-d673d6529e7c"
+      Hint: Description
+      Value: "<p>اتتبّع التحولات السياسية والاجتماعية في مصر الحديثة من خلال أحداث مختارة ومصادر أولية. قارن الصحف والخطابات والشهادات الشخصية عشان تفهم إزاي الناس عاشوا نفس الأحداث بطرق مختلفة.</p><p><strong>نواتج التعلّم:</strong> تحط الدليل في سياقه، وتفرّق بين الشهادات المعاصرة للأحداث والتفسيرات اللاحقة، وتكتب مقارنة موثقة.</p><p><strong>تقييم توضيحي:</strong> تعليقات على المصادر، ومقال مقارن، وامتحان تحريري أو عرض في المناقشة. التوصيف المعتمد بيحدد الدرجات.</p>"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: قارن المصادر الأولية التي توثّق التحوّلات السياسية والاجتماعية في مصر الحديثة.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "537e7a80-12c7-4397-8ab8-97adb8fe2c94"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "bf6533d8-e04d-4467-a591-f8ec329aec09"
+      Hint: Title
+      Value: تاريخ مصر الحديث
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235101Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T102429Z
+    - ID: "48cf041d-9088-459c-9048-d673d6529e7c"
+      Hint: Description
+      Value: "<p>Trace political and social change in modern Egypt through selected episodes and primary sources. Compare newspapers, speeches and personal accounts to see how people experienced the same events differently.</p><p><strong>Learning outcomes:</strong> Place evidence in historical context, distinguish contemporary accounts from later interpretations and write a supported comparison.</p><p><strong>Illustrative assessment:</strong> Source commentaries, a comparative essay and a written exam or seminar presentation. The approved syllabus sets grade weights.</p>"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Compare primary sources on political and social change in modern Egypt.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "f76f3e5e-abbc-4342-9003-ef4249a18029"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "bf6533d8-e04d-4467-a591-f8ec329aec09"
+      Hint: Title
+      Value: Modern Egyptian History
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235048Z

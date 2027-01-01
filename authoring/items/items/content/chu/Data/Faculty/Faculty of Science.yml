@@ -1,0 +1,111 @@
+﻿---
+ID: "4bc8d31d-c782-4929-a1a3-0c820147482d"
+Parent: "1d1df79f-3abb-405c-81bb-9d1c07a1f1b0"
+Template: "f06f3b1a-3a5d-4a75-b631-e1624afa833c"
+Path: /sitecore/content/CHU/chu/Data/Faculty/Faculty of Science
+SharedFields:
+- ID: "3440c288-d646-4072-98fe-acb31027bd16"
+  Hint: Tag
+  Value: "{9C17BF92-B50D-4E53-B429-D7D259FB5B4B}"
+- ID: "59cd668a-56f3-4f61-964a-54dc8a37f5f2"
+  Hint: IndustryPartners
+  Value: 4
+- ID: "da853af9-7df2-4255-a90a-fe7f4a4ba15b"
+  Hint: StudentNumber
+  Value: 30
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "292bdf10-59c6-4ab1-a7a2-84d5bf41395c"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0e888387-08b1-4a60-94f4-f7443a0d3d57"
+      Hint: Title
+      Value: كلية العلوم
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T103139Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "561b5dfa-734b-4cb3-885d-159ba4a29a67"
+      Hint: TeachingStaff
+      Value: 8
+    - ID: "573f2e0a-af58-4b6f-9504-2930f329e1d8"
+      Hint: Careers
+      Value: <ul><li><strong>التحليل المعملي ومراقبة الجودة</strong><p>تبدأ بتحضير العينات وفحص الأجهزة وإعداد التقارير، ثم تتجه للتحقق من طرق القياس أو الإشراف على المعمل. من جهات العمل معامل الاختبار ومصانع الأغذية والكيماويات والأدوية.</p></li><li><strong>الرصد البيئي</strong><p>تبدأ بجمع العينات وإعداد تقارير المواقع، ثم تتجه لتصميم المسوح أو الاستشارات البيئية في شركات المياه والمكاتب الاستشارية والجهات الحكومية المعنية بالبيئة.</p></li><li><strong>دعم البحث العلمي</strong><p>تساعد في متابعة التجارب وتنظيم البيانات وتوثيق الطرق في الجامعات ومراكز الأبحاث. أما إجراء أبحاث مستقلة فغالبًا يحتاج إلى دراسات إضافية.</p></li></ul>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5e278212-7799-4c34-8d80-28503b4267c1"
+      Hint: DeanMessage
+      Value: <blockquote><p>أهلًا بيكم في كلية العلوم. قيمة أي نتيجة مرتبطة بفهمنا للطريقة اللي وصلنا بيها ليها. سواء بتقيسوا تركيز محلول أو بتقارنوا ملاحظات من موقعين، هنتوقع منكم توثّقوا الطريقة، وتفكروا في تفسيرات تانية، وتوضحوا مدى ثقتكم في النتيجة. هدفنا إنكم تتعلموا تشتغلوا بدقة وتشرحوا شغلكم بوضوح، عشان غيركم يقدر يراجعه ويبني عليه.</p></blockquote><p>— د. نادية فهمي، عميدة كلية العلوم</p>
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: حلّل التفاعلات الكيميائية والنظم البيئية والبيانات المرتبطة بها.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b0244bf5-c58b-4b79-9ea6-893e10bed72b"
+    - ID: "8ed986ad-edc7-4cbc-b213-520e65414de5"
+      Hint: Departments
+      Value: <ul><li><strong>الكيمياء</strong><p>تدرس تركيب الجزيئات والتفاعلات العضوية وطرق القياس التحليلي. وتتعلم تسجيل الملاحظات المعملية ومراجعة جودة النتائج وتوضيح درجة عدم اليقين.</p></li><li><strong>العلوم البيئية</strong><p>تدرس النظم البيئية وجودة المياه والتغيرات في البيئة. وتخطط لمسوح ميدانية وتستخدم الملاحظات والبيانات عشان تقارن الظروف من موقع للتاني.</p></li></ul>
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: ادرس الكيمياء والعلوم البيئية من خلال التجارب المعملية والدراسات الميدانية.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T011133Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0e888387-08b1-4a60-94f4-f7443a0d3d57"
+      Hint: Title
+      Value: Faculty of Science
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T101052Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "561b5dfa-734b-4cb3-885d-159ba4a29a67"
+      Hint: TeachingStaff
+      Value: 8
+    - ID: "573f2e0a-af58-4b6f-9504-2930f329e1d8"
+      Hint: Careers
+      Value: <ul><li><strong>Laboratory analysis and quality control</strong><p>Begin with sample preparation, instrument checks and result reporting, then progress to method validation or laboratory supervision. Potential employers include testing laboratories and food, chemical or pharmaceutical manufacturers.</p></li><li><strong>Environmental monitoring</strong><p>Start by collecting samples and preparing site reports, then move toward survey design or environmental consulting. Look to water utilities, consultancies and public environmental bodies.</p></li><li><strong>Research support</strong><p>Help maintain experiments, organize data and document methods. Universities and research centers offer such roles; independent research positions often require further study.</p></li></ul>
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5e278212-7799-4c34-8d80-28503b4267c1"
+      Hint: DeanMessage
+      Value: <blockquote><p>Welcome to the Faculty of Science. A result is only as useful as our understanding of how it was obtained. Whether you are checking the concentration of a solution or comparing observations from two field sites, we will ask you to document your method, look for competing explanations and say how certain you are. Our aim is for you to leave able to do careful work and explain it clearly enough that someone else can build on it.</p></blockquote><p>— Dr. Nadia Fahmy, Dean of Science</p>
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Analyze chemical reactions, ecosystems, and environmental data.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "34775b59-55a4-44ee-9478-36850f0770be"
+    - ID: "8ed986ad-edc7-4cbc-b213-520e65414de5"
+      Hint: Departments
+      Value: <ul><li><strong>Chemistry</strong><p>Study molecular structure, organic reactions and analytical measurement. Learn to record laboratory observations, check the quality of results and communicate uncertainty.</p></li><li><strong>Environmental Science</strong><p>Study ecosystems, water quality and environmental change. Plan field surveys and use observations and data to evaluate how conditions differ across sites.</p></li></ul>
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: Study chemistry and environmental science through laboratory and field investigations.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20270101T011102Z

@@ -1,0 +1,70 @@
+﻿---
+ID: "e632d047-1cac-48b4-8165-7dbedcf7090b"
+Parent: "17a2405e-71c6-4e66-8db4-716f29874494"
+Template: "b3f2b594-7bb0-4eeb-88a0-fb2b438f2c70"
+Path: /sitecore/content/CHU/chu/Data/Global/Footer/Admissions/Key dates
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261229T092021Z
+    - ID: "333a71e9-6afd-4ddf-b590-37ac59eaf7b8"
+      Hint: Link
+      Value: |
+        <link text="التواريخ المهمة" linktype="external" url="/key-dates" anchor="" target="" />
+    - ID: "4a4cd69e-c434-419b-a4d5-6327839bd992"
+      Hint: Label
+      Value: التواريخ المهمة
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "f32a0033-21de-4cf6-b732-ba8219f971cf"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261229T092035Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261229T092100Z
+    - ID: "333a71e9-6afd-4ddf-b590-37ac59eaf7b8"
+      Hint: Link
+      Value: |
+        <link text="Key dates" linktype="external" url="/key-dates" anchor="" target="" />
+    - ID: "4a4cd69e-c434-419b-a4d5-6327839bd992"
+      Hint: Label
+      Value: Key dates
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0bea04a4-a275-4d04-8832-3116b2d03369"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\noraahmedcs@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261229T092115Z

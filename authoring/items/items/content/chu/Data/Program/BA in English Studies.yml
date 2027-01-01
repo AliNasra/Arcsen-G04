@@ -1,0 +1,121 @@
+﻿---
+ID: "0b2682e3-f0d7-4258-ab31-d2df76c8d8e5"
+Parent: "eb7e30e3-986e-4530-83ae-0e516e6d68b8"
+Template: "6d4c50a6-033e-448d-bbd0-977f813381e6"
+Path: /sitecore/content/CHU/chu/Data/Program/BA in English Studies
+SharedFields:
+- ID: "28b016b3-391a-4158-b553-254e7e627000"
+  Hint: StudyMode
+  Value: "{2120E560-6309-4E06-A206-AEFBAC70CC42}"
+- ID: "4a1a2d3d-c4b0-4970-9e0d-73d1501c8554"
+  Hint: InstructionLanguage
+  Value: "{B147D5BC-E4A1-47C6-9A8F-EA42EE0B89DC}"
+- ID: "73456a35-f226-4ecf-9006-b20611d48881"
+  Hint: DurationYears
+  Value: 4
+- ID: "98b8b311-07ca-4ccb-a9fa-cc8e3b09bdbf"
+  Hint: DegreeLevel
+  Value: "{D3952C1A-8061-4156-9245-CC2F32AD3901}"
+- ID: "b49d6e22-f43f-44b2-98b2-8e0a85ae4c76"
+  Hint: TuitionFeesEGP
+  Value: 43000
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "d8db6e08-980f-41d7-a06d-16ab8a3fdc17"
+- ID: "e4b6af67-5996-4a5e-a332-d7a3aa639f5b"
+  Hint: Faculty
+  Value: "{BC736276-81BB-4AC3-876A-794A3D21F527}"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0c0b0ed2-906b-439f-8343-294cffdab972"
+      Hint: EntryRequirements
+      Value: |
+        <p>جهّز شهادة الثانوية العامة المصرية أو ما يعادلها، وبيان الدرجات، والرقم القومي أو جواز السفر، وشهادة الميلاد. راجع الشعبة المقبولة وشروط التصديق أو الترجمة. اسأل عن اختبارات الإنجليزي أو درجات المدرسة أو المستندات اللي بتُقبل لإثبات المستوى في سنة تقديمك.</p><p><a href="https://knowledge.bue.edu.eg/knowledge/admission-requirements">دليل القبول بالجامعة البريطانية في مصر</a> مرجع محلي للمقارنة بين الشهادات وإثبات اللغة، مش شروط القبول الرسمية في CHU.</p>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T103226Z
+    - ID: "324edf54-6a5a-4d19-a393-6ff0d58d26f9"
+      Hint: Program Description
+      Value: |
+        <p>ادرس إزاي اللغة الإنجليزية بتشتغل وإزاي النصوص الأدبية بتصنع المعنى. مقدمة في علم اللغة بتتناول الأصوات والكلمات وتركيب الجمل والمعنى، والتحليل الأدبي بيحوّل القراءة الدقيقة لحجج عن الشعر والمسرح والقصة. الدراسة بدوام كامل، وبتجمع بين المحاضرات والمناقشات والقراءات الموجّهة وورش الكتابة.</p><p>هتتعلم تحلّل اللغة بالأدلة، وتبني تفسير للنص، وترد على قراءات مختلفة، وتراجع مقالك حسب الجمهور اللي بتكتب له.</p><p><strong>رسوم سنوية توضيحية: ٤٣٬٠٠٠ جنيه مصري.</strong> تقدير مبني على متوسط رسوم برامج لغات وترجمة مشابهة في <a href="https://tnu.edu.eg/fees.aspx">جامعة طنطا الأهلية</a> و<a href="https://sams.edu.eg/about-sams/news/flt-admission-2027">أكاديمية السادات</a> لعام ٢٠٢٦–٢٠٢٧، مش رسوم معتمدة في CHU.</p>
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: اقرأ أعمالًا من أجناس أدبية متعددة وتعلّم تحليل اللغة.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "5b7c932d-3ae6-427a-bf68-f1597aedb91e"
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: ادرس الأدب واللغة من خلال القراءة المتأنية والكتابة النقدية.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235512Z
+    - ID: "f37f9ef7-fc43-4579-977d-90e19ccdc25e"
+      Hint: Title
+      Value: ليسانس الدراسات الإنجليزية
+    - ID: "f9eab4bf-33bf-41fe-b20f-762c5a7f152d"
+      Hint: Intake
+      Value: ٢٠ سبتمبر
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "0c0b0ed2-906b-439f-8343-294cffdab972"
+      Hint: EntryRequirements
+      Value: |
+        <p>Prepare your Egyptian Thanaweya Amma certificate or recognized equivalent, statement of grades, national ID or passport and birth certificate. Verify your certificate’s eligible track and any translation or authentication requirements. Ask which English tests, school grades or other evidence the intake accepts.</p><p>The <a href="https://knowledge.bue.edu.eg/knowledge/admission-requirements">British University in Egypt admissions guide</a> is a local reference for comparing certificate and language requirements; its rules are not CHU’s admission criteria.</p>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261228T101306Z
+    - ID: "324edf54-6a5a-4d19-a393-6ff0d58d26f9"
+      Hint: Program Description
+      Value: |
+        <p>Study how English works and how stories make meaning. Introduction to Linguistics examines sounds, words, sentence structure and meaning; Literary Analysis turns close reading into arguments about poetry, drama and fiction. Full-time study combines lectures, discussion seminars, guided reading and writing workshops.</p><p>You’ll learn to analyze language using evidence, develop an interpretation, respond to alternative readings and revise an essay for a specific audience.</p><p><strong>Illustrative annual tuition: EGP 43,000.</strong> This draft benchmark is the rounded mean of comparable 2026–27 languages and translation fees at <a href="https://tnu.edu.eg/fees.aspx">Tanta National University</a> and <a href="https://sams.edu.eg/about-sams/news/flt-admission-2027">Sadat Academy</a>. It is not an approved CHU fee.</p>
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "7443d109-1fbf-4c92-89de-88c00e75f192"
+      Hint: CardSubtitle
+      Value: Read across genres and learn to analyze how language works.
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "4a93876c-b87e-4076-861f-9e0071cf5f7c"
+    - ID: "a34a1184-cdaf-4c00-bf6b-78a6f7e989c0"
+      Hint: HeroSubtitle
+      Value: Study literature and language through close reading and critical writing.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\ali.nasra1894@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261231T235454Z
+    - ID: "f37f9ef7-fc43-4579-977d-90e19ccdc25e"
+      Hint: Title
+      Value: BA in English Studies
+    - ID: "f9eab4bf-33bf-41fe-b20f-762c5a7f152d"
+      Hint: Intake
+      Value: Sept 20
