@@ -133,7 +133,7 @@
   display: none;
 }
 
-/* SideSingleColumn Variant: Vertical stack preserving each Card's exact original width & height */
+/* SideSingleColumn, EntityIncludedItems & EntityRelatedItems: Vertical stack preserving each Card's exact original width & height */
 .singleColumnList {
   display: flex;
   flex-direction: column;
@@ -155,4 +155,13 @@
 .slide > * {
   flex: 1 0 auto;
   max-width: 100%;
+}
+
+/* Editing Mode Empty Placeholder Slot (0px radius, 1px hairline dashed border, zero shadow) */
+.editingSlot {
+  width: 100%;
+  min-height: 5rem;
+  border-radius: 0;
+  border: 1px dashed var(--color-border);
+  background-color: var(--color-surface-subtle);
 }
