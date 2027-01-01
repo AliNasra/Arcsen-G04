@@ -1,21 +1,31 @@
-import { ComponentParams, ComponentRendering, Field } from '@sitecore-content-sdk/nextjs';
+import {
+  ComponentParams,
+  ComponentRendering,
+  RichTextField,
+} from '@sitecore-content-sdk/nextjs';
 
-export interface CheckListFields {
-  /** Section heading (e.g., "Careers", "Entry requirements") */
-  Title?: Field<string>;
-  /** Optional eyebrow label above the heading */
-  Eyebrow?: Field<string>;
-  /** Multi-line text field with one list item per line */
-  Items?: Field<string>;
-}
+export type ChecklistFieldKey = 'Departments' | 'Careers' | 'EntryRequirements';
 
-export type CheckListParams = ComponentParams & {
-  /** Optional rendering parameter to override the heading color/style or show a top divider */
+export type ChecklistFields = {
+  Departments?: RichTextField;
+  Careers?: RichTextField;
+  EntryRequirements?: RichTextField;
+  [key: string]: RichTextField | undefined;
+};
+
+export type ChecklistParams = ComponentParams & {
+  /** Optional: limit output to one field ("Departments", "Careers", or "EntryRequirements") */
+  FieldName?: ChecklistFieldKey | string;
+  /** Optional heading override when displaying a single field */
+  Title?: string;
   ShowDivider?: string;
-}
+  styles?: string;
+  RenderingIdentifier?: string;
+};
 
-export interface CheckListProps {
-  rendering: ComponentRendering & { params?: CheckListParams };
-  params: CheckListParams;
-  fields?: CheckListFields;
-}
+export type ChecklistProps = {
+  rendering: ComponentRendering & { params: ChecklistParams };
+  params: ChecklistParams;
+  /** Populated automatically from the Data Source item you pick in Page Builder */
+  fields: ChecklistFields;
+};
