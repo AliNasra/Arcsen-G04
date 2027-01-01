@@ -41,6 +41,23 @@ const clientResponseCache = new Map<
   { expiresAt: number; data: EntityCarouselApiResponse }
 >();
 
+function readClientCache(key: string): EntityCarouselApiResponse | undefined {
+  const cached = clientResponseCache.get(key);
+  if (!cached) return undefined;
+  if (cached.expiresAt <= Date.now()) {
+    clientResponseCache.delete(key);
+    return undefined;
+  }
+  return cached.data;
+}
+
+function writeClientCache(key: string, data: EntityCarouselApiResponse): void {
+  clientResponseCache.set(key, {
+    expiresAt: Date.now() + CLIENT_CACHE_TTL_MS,
+    data,
+  });
+}
+
 function normalizeKey(value: string): string {
   return value.replace(/[\s_-]+/g, '').toLowerCase();
 }
@@ -352,40 +369,45 @@ const CarouselBase = ({
   useEffect(() => {
     if (!shouldFetch) return;
 
-    if (!isEditing) {
-      const cached = clientResponseCache.get(requestKey);
-      if (cached && cached.expiresAt > Date.now()) {
-        setDynamicState({
-          key: requestKey,
-          items: applyLimit(
-            cached.data.items.filter(isCardableItem),
-            resolvedLimit
-          ),
-          resolvedCardVariant: cached.data.resolvedCardVariant,
-        });
-        return;
-      }
-    }
-
+    let cancelled = false;
     const controller = new AbortController();
-    const payload =
-      mode === 'datasource'
-        ? {
-            mode: 'resolveVariant',
-            locale: activeLocale,
-            cardVariant: cardVariantGuid,
-          }
-        : {
-            entityId,
-            candidateIds: candidateIdsKey ? candidateIdsKey.split(',') : [],
-            locale: activeLocale,
-            mode,
-            childTemplate: childTemplateParam,
-            cardVariant: cardVariantGuid,
-            limit: resolvedLimit,
-          };
 
     (async () => {
+      if (!isEditing) {
+        const cached = readClientCache(requestKey);
+        if (cached) {
+          await Promise.resolve();
+          if (!cancelled) {
+            setDynamicState({
+              key: requestKey,
+              items: applyLimit(
+                cached.items.filter(isCardableItem),
+                resolvedLimit
+              ),
+              resolvedCardVariant: cached.resolvedCardVariant,
+            });
+          }
+          return;
+        }
+      }
+
+      const payload =
+        mode === 'datasource'
+          ? {
+              mode: 'resolveVariant',
+              locale: activeLocale,
+              cardVariant: cardVariantGuid,
+            }
+          : {
+              entityId,
+              candidateIds: candidateIdsKey ? candidateIdsKey.split(',') : [],
+              locale: activeLocale,
+              mode,
+              childTemplate: childTemplateParam,
+              cardVariant: cardVariantGuid,
+              limit: resolvedLimit,
+            };
+
       try {
         const res = await fetch('/api/entity-carousel', {
           method: 'POST',
@@ -401,13 +423,10 @@ const CarouselBase = ({
           : [];
 
         if (!isEditing && (validItems.length > 0 || data.resolvedCardVariant)) {
-          clientResponseCache.set(requestKey, {
-            expiresAt: Date.now() + CLIENT_CACHE_TTL_MS,
-            data: { ...data, items: validItems },
-          });
+          writeClientCache(requestKey, { ...data, items: validItems });
         }
 
-        if (!controller.signal.aborted) {
+        if (!cancelled) {
           setDynamicState({
             key: requestKey,
             items: applyLimit(validItems, resolvedLimit),
@@ -419,7 +438,10 @@ const CarouselBase = ({
       }
     })();
 
-    return () => controller.abort();
+    return () => {
+      cancelled = true;
+      controller.abort();
+    };
   }, [
     shouldFetch,
     mode,
@@ -484,12 +506,11 @@ const CarouselBase = ({
 
   useEffect(() => {
     if (!isHorizontal || items.length <= 1) return;
-    let rafId = 0;
+    let rafId = requestAnimationFrame(updateScrollState);
     const onResize = () => {
       cancelAnimationFrame(rafId);
       rafId = requestAnimationFrame(updateScrollState);
     };
-    updateScrollState();
     window.addEventListener('resize', onResize, { passive: true });
     return () => {
       cancelAnimationFrame(rafId);
